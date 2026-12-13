@@ -1,0 +1,4 @@
+{
+  "commands.config.getwithtype": "%sの%s型コンフィグが%sで見つかった",
+  "commands.config.noconfig": "%sの%s型コンフィグが見つからない"
+}

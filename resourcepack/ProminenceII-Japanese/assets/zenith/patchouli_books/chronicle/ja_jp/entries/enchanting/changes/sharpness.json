@@ -1,0 +1,13 @@
+{
+  "name": "ダメージ増加",
+  "icon": "minecraft:netherite_sword",
+  "category": "zenith:enchanting/changes",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)ダメージ増加$()は、他のダメージ系エンチャントと排他ではなくなった。$(p)つまり、$(9)ダメージ増加$()と、本来は排他的なダメージ系エンチャントを1つ組み合わせて付けられる。"
+    }
+  ]
+}

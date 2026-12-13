@@ -1,0 +1,12 @@
+{
+  "name": "妨害",
+  "icon": "archon:textures/mob_effect/obstructed.png",
+  "category": "archon:effects_enchants",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "妨害のステータス効果は、対象がマナを一切使えなくなる。$(l:archon:misc/mana_leech)マナリーチ$()によって付与されるほか、コマンドでも付与できる。"
+    }
+  ]
+}

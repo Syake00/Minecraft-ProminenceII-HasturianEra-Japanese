@@ -1,0 +1,17 @@
+{
+  "name": "ケーブル作り",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:tin_wire",
+  "pages": [
+    {
+      "type": "text",
+      "text": "混合機で骸炭の粉と水を混ぜると粗合成油が得られ、それを蒸気溶鉱炉で燃やすと合成油になる。これを紙と混ぜればゴムシートの完成だ！$(br2)この工程の自動化を強くおすすめする！なお、紙は木材から木材パルプを使って作れる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/steel/wiremill_asbl",
+      "text": "ワイヤーにはワイヤーミルが必要だ！このワイヤーとゴムシートを組み合わせれば、ケーブルができる！"
+    }
+  ],
+  "sortnum": 100
+}

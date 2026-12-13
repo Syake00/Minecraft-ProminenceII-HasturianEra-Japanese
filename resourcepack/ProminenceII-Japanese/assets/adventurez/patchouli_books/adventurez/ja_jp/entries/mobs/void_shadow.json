@@ -1,0 +1,50 @@
+{
+  "name": "ヴォイドシャドウ",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "ヴォイドシャドウは、マインクラフトの最終エンドボスで、あなたがおそらく知っているものとは異なる虚無で出会う。倒すことができれば、誰もがあなたを知るところとなり、村人でさえあなたの名声を認めるだろう。ジ・アイが倒されると、そのディメンションへのポータルが出現する"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:void_shadow",
+      "scale": 0.8,
+      "offset": 0.8
+    },
+    {
+      "type": "text",
+      "title": "ヴォイドシェード",
+      "text": "ヴォイドシェードは、あなたの命を追い求めるモブだ。虚無の弾を撃ってくるが、殴ることで防げる"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:void_shade"
+    },
+    {
+      "type": "text",
+      "title": "ヴォイドフラグメント",
+      "text": "ヴォイドフラグメントは、ヴォイドシャドウとの戦闘中にスポーンする。近づきすぎないように。本書は警告したぞ！ 大きな破片はヴォイドオーブと呼ばれ、虚無の弾でしか倒せないが、シャドウにダメージを与える"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:void_fragment",
+      "scale": 0.6
+    },
+    {
+      "type": "link",
+      "title": "VoidZアドオン",
+      "text": "ヴォイドシャドウは戦闘のためだけの新しいディメンションにスポーンするため、VoidZMODをダウンロードして導入する必要がある。アドオンになっている理由は、Fabricのディメンションapiが、大型アップデートの際にすぐ更新されない場合があるためだ",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/voidz",
+      "link_text": "VoidZ Mod Page"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

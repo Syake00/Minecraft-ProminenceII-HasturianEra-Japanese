@@ -1,0 +1,64 @@
+{
+  "name": "注入の儀式",
+  "icon": "betterend:infusion_pedestal",
+  "read_by_default": true,
+  "category": "betterend:rituals",
+  "pages": [
+    {
+      "type": "text",
+      "text": "アイテムに元素の力を注ぎ込む。"
+    },
+    {
+      "type": "crafting",
+      "title": "構造の準備",
+      "text": "まず、$(bold)注入の台座$()と、$(bold)任意の$()種類の台座を8つクラフトする。",
+      "recipe": "betterend:infusion_pedestal"
+    },
+    {
+      "type": "image",
+      "text": "次に、注入の台座を中央に、ほかの台座をその周囲に配置する。",
+      "border": true,
+      "images": [
+        "betterend:textures/images/infusion_ritual/infusion_ritual_start.png",
+        "betterend:textures/images/infusion_ritual/infusion_ritual_full.png"
+      ]
+    },
+    {
+      "type": "image",
+      "title": "注入",
+      "text": "儀式の構造が完成したら、注入を開始できる。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_structure.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "主材料を$(bold)注入の台座$()に、触媒をほかの台座に置く。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_ready.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "レシピは$(l:https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)REI$(/l)で確認できる。$(br2)注入を始めるには、主材料を最後に置くか、$(bold)注入の台座$()を右クリックしよう。"
+    },
+    {
+      "type": "image",
+      "text": "あとは儀式が完了するまで待つ。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_started.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "そして、完成品を受け取ろう。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_finished.png"
+      ]
+    }
+  ]
+}

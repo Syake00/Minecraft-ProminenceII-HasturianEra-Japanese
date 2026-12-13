@@ -1,0 +1,17 @@
+{
+  "name": "高度なパイプ設定",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:config_card",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:tools/config_card",
+      "text": "設定カードは、パイプを偽装したり、アイテムパイプの設定をコピーしたりするのに使える。"
+    },
+    {
+      "type": "text",
+      "text": "カードをオフハンドに持っていると、設置するすべてのアイテムパイプに、その設定が自動的に適用される。"
+    }
+  ],
+  "sortnum": 102
+}

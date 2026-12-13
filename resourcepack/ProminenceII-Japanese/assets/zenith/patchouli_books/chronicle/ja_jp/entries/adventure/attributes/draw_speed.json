@@ -1,0 +1,13 @@
+{
+  "name": "引き速度",
+  "icon": "minecraft:bow",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)引き速度$()は、元の速度に対する、遠距離武器を引く速さだ。1 = 100%、2 = 200%、以下同様。$(p)遠距離武器に付いている。"
+    }
+  ]
+}

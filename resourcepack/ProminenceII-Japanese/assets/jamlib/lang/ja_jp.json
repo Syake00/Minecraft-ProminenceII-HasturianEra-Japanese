@@ -1,0 +1,20 @@
+{
+  "config.jamlib.selection_screen_title": "%s の設定を選択",
+  "config.jamlib.open": "開く",
+  "config.jamlib.edit_manually": "手動で編集",
+  "config.jamlib.reset": "リセット",
+  "config.jamlib.reset_tooltip": "デフォルト値にリセット",
+  "config.jamlib.matches_regex_tooltip": "値は次の正規表現に一致する必要がある: %s",
+  "config.jamlib.requires_restart_tooltip": "この変更を反映するには再起動が必要",
+  "config.jamlib.within_range_tooltip": "値は%dから%dの間でなければならない",
+  "text.jamlib.renamed_1": "次のMODファイルの名前が変更されています。これはMODが%sされている兆候であることがよくあります。",
+  "text.jamlib.renamed_1.1": "無断で再配布",
+  "text.jamlib.renamed_2": "%s %s のようなサイトは%sために利用されることがあります。MODの公式配布先は%sと%sです。",
+  "text.jamlib.renamed_2.1": "9minecraft",
+  "text.jamlib.renamed_2.2": "MOD制作者に害を与える",
+  "text.jamlib.renamed_2.3": "マルウェアを配布する",
+  "text.jamlib.renamed_2.4": "CurseForge",
+  "text.jamlib.renamed_2.5": "Modrinth",
+  "text.jamlib.renamed_3": "このメッセージは一度だけ表示されます。%s。",
+  "text.jamlib.renamed_3.1": "誤検知だと思われる場合は、MOD作者に連絡してください"
+}

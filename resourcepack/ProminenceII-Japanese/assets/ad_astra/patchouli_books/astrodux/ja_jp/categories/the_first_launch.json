@@ -1,0 +1,6 @@
+{
+  "name": "最初の打ち上げ",
+  "description": "最初のロケットを建造し、月へ安全に往復する方法。",
+  "icon": "ad_astra:launch_pad",
+  "sortnum": 0
+}

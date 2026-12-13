@@ -1,0 +1,17 @@
+{
+  "name": "分割",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/anvil",
+  "flag": "zenith:enchanting",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)分割$()は、金床専用の、まったく新しいエンチャントだ。$(p)分割の金床は、複数のエンチャントが付いたエンチャント本を、個別の本の束に「分割」できる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "分割の金床を使うには、エンチャント本をワールドに投げ入れ、本の上に金床が落ちるように設置する。$(p)ダメージ増加IIIと略奪IIが付いた本を分割すると、ダメージ増加IIIの本と略奪IIの本の2冊になる。"
+    }
+  ]
+}

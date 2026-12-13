@@ -1,0 +1,16 @@
+{
+  "name": "竹",
+  "icon": "minecraft:bamboo",
+  "category": "zenith:garden/garden",
+  "flag": "zenith:garden",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "竹は最大32ブロックの高さまで成長するようになった。$(p)ただし竹の成長は少し独特で、必ずしもぴったりこの高さになるとは限らない。$(p)この値は設定で変更でき、モッドパックによってはこれより少し高く（または低く）なっている場合がある。"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "minecraft:bamboo": 0
+  }
+}

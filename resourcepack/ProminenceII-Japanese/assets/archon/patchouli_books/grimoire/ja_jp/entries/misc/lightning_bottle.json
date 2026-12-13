@@ -1,0 +1,13 @@
+{
+  "name": "瓶詰めの雷",
+  "icon": "archon:lightning_bottle",
+  "category": "archon:misc",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:lightning_bottle",
+      "text": "瓶詰めの雷は、少し離れた場所へ投げることができ、着弾点に雷を落とす。クリーパーに使えば帯電させることもできる。$(l:archon:world/wizard)ウィザード$()の村人から入手するか、空き瓶を雷に投げ込むことで手に入る。"
+    }
+  ]
+}

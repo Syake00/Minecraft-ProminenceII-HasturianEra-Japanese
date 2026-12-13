@@ -1,0 +1,8 @@
+{
+  "name": "エンチャントテーブル",
+  "description": "この項目では、エンチャントテーブルへの変更点を解説する。",
+  "icon": "minecraft:enchanting_table",
+  "flag": "zenith:enchanting",
+  "parent": "zenith:enchanting/enchanting",
+  "sortnum": -2
+}

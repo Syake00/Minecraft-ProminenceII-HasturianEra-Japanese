@@ -1,0 +1,12 @@
+{
+  "name": "ハンバーガー",
+  "icon": "croptopia:hamburger",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:hamburger",
+      "text": "ハンバーガーのレシピ。"
+    }
+  ]
+}

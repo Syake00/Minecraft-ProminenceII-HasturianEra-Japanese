@@ -1,0 +1,17 @@
+{
+  "name": "金のブラックストーンの欠片",
+  "icon": "adventurez:gilded_blackstone_shard",
+  "category": "adventurez:item_category",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "adventurez:gilded_blackstone_shard",
+      "link_recipe": false,
+      "text": "金のブラックストーンの欠片は、ネザーの要塞で見つかるほか、ピグリンブルートがドロップする。ピグリンとの物々交換でも入手できる"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

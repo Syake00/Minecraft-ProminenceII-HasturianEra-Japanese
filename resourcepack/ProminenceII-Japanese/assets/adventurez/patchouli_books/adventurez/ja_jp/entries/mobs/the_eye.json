@@ -1,0 +1,17 @@
+{
+  "name": "ジ・アイ",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "かつて見たことのないジ・アイは、あなたが屍になるまであらゆるエネルギーを吸い取る。祠で召喚できる。VoidZが導入されている場合は、ヴォイドシャドウのディメンションへのポータルが出現する"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:the_eye",
+      "offset": 0.6
+    }
+  ]
+}

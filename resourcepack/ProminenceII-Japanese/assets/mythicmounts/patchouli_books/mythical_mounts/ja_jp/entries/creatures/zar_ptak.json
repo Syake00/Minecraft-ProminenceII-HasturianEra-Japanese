@@ -1,0 +1,47 @@
+{
+  "name": "ジャル＝プタク",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "輝く羽毛を持つ不思議な鳥で、見た者に健康と幸福と幸運をもたらす前触れとして広く知られている。$(br2)この生き物の羽根一枚だけでも、その輝きで大きな部屋を照らせるといわれる。$(br2)力ずくで捕らえようとする者には不運が降りかかる。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:firebird",
+      "title": "ジャル＝プタク",
+      "text": "$(o)作者より:この生き物の話を最初に伝えてくれた$(l)@Le flémmard$()$(o)に特別な感謝を！",
+      "scale": 0.4,
+      "offset": 0.25,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:firebird"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:firebird"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:firebird"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:firebird"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:firebird"
+    }
+  ]
+}

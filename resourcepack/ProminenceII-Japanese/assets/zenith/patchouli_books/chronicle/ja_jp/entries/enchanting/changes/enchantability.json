@@ -1,0 +1,17 @@
+{
+  "name": "エンチャント適性",
+  "icon": "minecraft:golden_sword",
+  "category": "zenith:enchanting/changes",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "バニラでは、明示的な$(l:zenith:enchanting/table/enchantability)アイテムのエンチャント適性$()を持たないアイテムは、すべて初期値がゼロになっている。$(p).zenith.はこの初期値を1に変更する。$(p)その副作用として、意図せずエンチャント可能になるアイテムが出てくる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "この調整は、明示的な値を持つアイテムのエンチャント適性には影響しない。$(p)エンチャント適性がゼロのアイテムは、決してエンチャントできない。"
+    }
+  ]
+}

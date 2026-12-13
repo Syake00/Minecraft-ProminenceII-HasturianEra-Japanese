@@ -1,0 +1,12 @@
+{
+  "name": "レーズンオートミールクッキー",
+  "icon": "croptopia:raisin_oatmeal_cookie",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:raisin_oatmeal_cookie",
+      "text": "レーズンオートミールクッキーのレシピ。"
+    }
+  ]
+}

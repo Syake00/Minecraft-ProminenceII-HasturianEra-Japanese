@@ -1,0 +1,26 @@
+{
+  "name": "スカルの強化",
+  "icon": "enchanted:chalice_filled",
+  "category": "enchanted:altars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "スカルは祭壇の容量と回復速度の両方を高めるが、効果は種類によって異なる。$(br2)$(bold)スケルトン$()：パワー容量+1倍、回復速度+1倍$(br)$(bold)ウィザー$()：パワー容量+2倍、回復速度+2倍$(br)$(bold)プレイヤー$()：パワー容量+2.5倍、回復速度+3倍"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "minecraft:skeleton_skull"
+        },
+        "pattern": [
+          [
+            " 0 "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

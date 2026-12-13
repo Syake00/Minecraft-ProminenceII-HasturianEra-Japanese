@@ -1,0 +1,38 @@
+{
+  "name": "量子ティア",
+  "category": "modern_industrialization:endgame",
+  "icon": "modern_industrialization:quantum_upgrade",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:singularity",
+      "text": "科学者たちが研究室で、ミニチュアのブラックホールを作ろうとしたら何が起こるか？$(br2)答えはシンギュラリティ。この途方もなく強力な物質の塊は、適切な安定化素材と組み合わせれば、非常に有用な量子物理学の応用を可能にする。"
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_upgrade",
+      "text": "量子アップグレードは、史上最も強力な機械アップグレードだ。自分の目で確かめてみよう。"
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_sword",
+      "text": "量子の剣は、シュレーディンガー方程式の生の力を用いて、命中した敵（や味方！）を瞬時に蒸発させる。"
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_chestplate",
+      "text": "ハイゼンベルクの不確定性原理による重力効果によって、量子防具をフルセットで装備すると、あらゆるダメージを無効化し、クリエイティブ飛行が可能になる。防具を1つ追加するごとに、受けたダメージを無効化する確率が25%ずつ上がる。"
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_barrel",
+      "text": "量子の樽は樽の最上位ティアで、1種類のアイテムを2,147,483,647スタックも保持できる！"
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_tank",
+      "text": "量子のタンクはタンクの最上位ティアで、1種類の液体を2,147,483,647バケツも保持できる！"
+    }
+  ],
+  "sortnum": 301
+}

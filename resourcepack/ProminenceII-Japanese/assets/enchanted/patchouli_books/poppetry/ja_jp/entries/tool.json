@@ -1,0 +1,18 @@
+{
+  "name": "道具",
+  "icon": "enchanted:tool_poppet",
+  "category": "enchanted:infusing_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "道具のポペットは、受益者の手にある道具が壊れるとき、それを守る。$(br2)$(bold)頑丈$() 使用回数が1回増える。$(br)$(bold)付与$() 道具の耐久値を全回復する"
+    },
+    {
+      "type": "enchanted:spinning_wheel_recipe",
+      "recipe": "enchanted:spinning/tool_poppet"
+    }
+  ],
+  "read_by_default": true,
+  "priority": false,
+  "flag": "mod:prominence_disabled_content"
+}

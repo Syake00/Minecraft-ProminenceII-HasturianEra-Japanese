@@ -1,0 +1,15 @@
+{
+  "item.onlyexcavators.wooden_excavator": "木のエクスカベーター",
+  "item.onlyexcavators.stone_excavator": "石のエクスカベーター",
+  "item.onlyexcavators.iron_excavator": "鉄のエクスカベーター",
+  "item.onlyexcavators.gold_excavator": "金のエクスカベーター",
+  "item.onlyexcavators.lapis_excavator": "ラピスラズリのエクスカベーター",
+  "item.onlyexcavators.redstone_excavator": "レッドストーンのエクスカベーター",
+  "item.onlyexcavators.diamond_excavator": "ダイヤモンドのエクスカベーター",
+  "item.onlyexcavators.emerald_excavator": "エメラルドのエクスカベーター",
+  "item.onlyexcavators.obsidian_excavator": "黒曜石のエクスカベーター",
+  "item.onlyexcavators.netherite_excavator": "ネザライトのエクスカベーター",
+  "key.category.onlyexcavators.showoutline": "OnlyExcavators",
+  "key.onlyexcavators.showoutline": "アウトラインの表示切り替え",
+  "itemGroup.onlyexcavators.onlyexcavators": "OnlyExcavators"
+}

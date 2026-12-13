@@ -1,0 +1,13 @@
+{
+  "name": "耐久力",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/anvil",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)耐久力$()を金床に付けられるようになった。$(p)耐久力のレベルが上がるごとに、金床を使用した際（や落下させた際）に金床が損傷する確率が下がる。"
+    }
+  ]
+}

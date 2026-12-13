@@ -1,0 +1,13 @@
+{
+  "name": "群れのスポナー",
+  "icon": "minecraft:spider_eye",
+  "category": "zenith:adventure/rogue_spawners",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "群れのスポナーは、ローグスポナーの邪悪な亜種で、大量のモブを非常に素早く出現させる。$(p)通常は、蜘蛛の類などの弱いモブに限られるため、恐ろしいほど圧倒的というわけではない。"
+    }
+  ]
+}

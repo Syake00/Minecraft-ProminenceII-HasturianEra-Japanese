@@ -1,0 +1,29 @@
+{
+  "name": "携帯できる資源",
+  "icon": "ad_astra:gas_tank",
+  "sortnum": 6,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "ガスタンク",
+      "item": "ad_astra:gas_tank",
+      "text": "酸素タンクを使えば、酸素を持ち運びしやすい形で貯蔵できる。名前に反して、あらゆる流体を貯蔵可能だ。右クリックを押し続けると、インベントリ内のアイテムに酸素が分配される。防具が優先される。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:gas_tank",
+      "recipe2": "ad_astra:large_gas_tank"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "電子コンデンサ",
+      "item": "ad_astra:etrionic_capacitor",
+      "text": "電子コンデンサは、エネルギーを持ち運べる形で蓄える電池のようなアイテム。機械のエネルギースロットに入れて給電でき、ガスタンクと同じく右クリックを押し続けることでインベントリ内に分配できる。「順次」と「ラウンドロビン」の2つのモードがあり、順次は1つずつ順番にエネルギーを分配し、ラウンドロビンは均等に分配する。モードはスニーク中に右クリックで切り替えられる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:etrionic_capacitor"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ボルトのクレッシェンド",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)ボルトのクレッシェンド$()は、クロスボウ用の名匠エンチャントだ。$(p)このエンチャントのレベルごとに、1回のリロードで撃てる矢が1本増える。$(p)追加の矢は弾薬を消費しない。"
+    }
+  ]
+}

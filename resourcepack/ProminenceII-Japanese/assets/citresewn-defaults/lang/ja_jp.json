@@ -1,0 +1,6 @@
+{
+  "config.citresewn-defaults.title": "CIT Resewn：デフォルト",
+  "config.citresewn-defaults.tooltip": "デフォルトの設定メニューへ移動",
+  "config.citresewn-defaults.type_enchantment_scroll_multiplier.title": "タイプ「エンチャント」：スクロール倍率",
+  "config.citresewn-defaults.type_enchantment_scroll_multiplier.tooltip": "citのエンチャント輝きがスクロールする速さの全体倍率"
+}

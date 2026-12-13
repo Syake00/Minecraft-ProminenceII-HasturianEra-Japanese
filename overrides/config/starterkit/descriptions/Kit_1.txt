@@ -1,0 +1,1 @@
+この説明文は ./config/starterkit/description/Kit_1.txt で編集できます！

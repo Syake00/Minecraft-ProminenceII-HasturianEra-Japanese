@@ -1,0 +1,11 @@
+{
+  "packAction.copyId.description": "%sを長押しでコピー",
+  "packAction.copyId.success": "コピーしました！",
+  "packAction.copyId.title": "パックIDをコピー",
+  "packAction.reloadSettings.description": "%sを長押しで再読み込み",
+  "packAction.reloadSettings.success": "再読み込みしました！",
+  "packAction.reloadSettings.title": "設定を再読み込み",
+  "packAction.toggleDebug.description": "%sを長押しで切り替え",
+  "packAction.toggleDebug.success": "切り替えました！",
+  "packAction.toggleDebug.title": "パックIDの表示を切り替え"
+}

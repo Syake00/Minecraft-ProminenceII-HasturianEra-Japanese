@@ -1,0 +1,7 @@
+{
+  "name": "アフィックス装備",
+  "description": "冒険の途中で、さまざまなボーナスを持つアイテムに出会うことがある。$(p)これらはアフィックスアイテム、すなわち様々な強さを秘めた過去の遺物だ。",
+  "icon": "minecraft:chest",
+  "flag": "zenith:adventure",
+  "parent": "zenith:adventure/adventure"
+}

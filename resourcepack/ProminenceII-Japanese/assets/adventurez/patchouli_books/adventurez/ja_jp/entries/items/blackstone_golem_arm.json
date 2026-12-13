@@ -1,0 +1,17 @@
+{
+  "name": "ゴーレムの腕",
+  "icon": "adventurez:blackblackstone_golem_arm",
+  "category": "adventurez:item_category",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "adventurez:blackstone_golem_arm",
+      "link_recipe": true,
+      "text": "ブラックストーンの腕は、ブラックストーンゴーレムの心臓を使ってクラフトする武器で、敵に岩を投げつける能力を解放する。右クリックを押し続けて赤く光るまでチャージし、ボタンを離すと岩を投げる"
+    },
+    {
+      "type": "crafting",
+      "recipe": "adventurez:blackstone_golem_arm"
+    }
+  ]
+}

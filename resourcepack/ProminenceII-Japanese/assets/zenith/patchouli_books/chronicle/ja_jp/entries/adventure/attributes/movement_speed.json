@@ -1,0 +1,13 @@
+{
+  "name": "移動速度",
+  "icon": "minecraft:leather_boots",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)移動速度$()は、プレイヤーの通常の歩行速度を基準にした移動の速さだ。$(p)このステータスは、ほぼあらゆるアイテムが提供しうる。"
+    }
+  ]
+}

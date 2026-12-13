@@ -1,0 +1,422 @@
+{
+	autofocus_id: "3D769BC0E31CF27B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "e_spell_books"
+	group: "5EA21B61C2E147CB"
+	id: "0A5ED3FF6297E59E"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&e呪文結合台はティアIの呪文書を生み出す源である。また、ティアに関係なく、すべての呪文書に呪文を付与することができる。"
+				""
+				"&7性能を最大限に引き出し、すべての呪文を解放するには、エンチャントテーブルと同様に周囲を&e本棚&7で囲む必要がある。&n&l&44つの呪文すべてを得るには本棚が18個必要。&r&r&r"
+			]
+			id: "2ACBF734342376E6"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[クリックして説明を読む]"
+			tasks: [{
+				id: "27A316975F783582"
+				item: "spell_engine:spell_binding"
+				type: "item"
+			}]
+			title: "&e呪文結合台"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2ACBF734342376E6"]
+			description: [
+				"&e最初の呪文書作りに取りかかる前に、ティアとは何を意味するのか気になるかもしれない。"
+				"&8横に記された難易度は各書の複雑さ、つまり使いこなす難しさを示している。"
+				""
+				"&eティアI：&7呪文結合台で入手できる基本クラスの書。"
+				"&6ティアII：&7ティアIの書を使ったクラフトレシピで入手するハイブリッドクラスの書。"
+				"&cティアIII：&7ティアIIの書を拡張・進化させた、あるいは高度なゲームプレイを持つ上級クラスの書。作成にはシンダーストーンのトロフィーが必要。"
+				""
+				"&7ティアが高い書だからといって&c強いわけではない&7。入手方法が異なるというだけだ。"
+			]
+			id: "3D769BC0E31CF27B"
+			rewards: [{
+				count: 8
+				id: "63E0801C38149B0D"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[クリックして説明を読む]"
+			tasks: [{
+				id: "5C2381C13E96EC72"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			title: "&e内なる力"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eウォリアーの掟書"
+				"&7ブルーザーや守護者向けの基本書。動きの遅い物理ダメージビルドに最適な中間的選択肢。"
+			]
+			id: "680CDC0CDDB2A1E7"
+			shape: "diamond"
+			subtitle: "&eティアI&7- &a簡単"
+			tasks: [{
+				id: "0CC8838FD229F0D3"
+				item: "rogues:warrior_spell_book"
+				type: "item"
+			}]
+			title: "&e狂戦士の道"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eローグの手引書"
+				"&7ローグビルド向けのユーティリティを提供する呪文書。スタックするダメージ増加からテレポート、スタン、素早いステルスまで揃う。"
+			]
+			id: "78944A4B5A1CD1EA"
+			shape: "diamond"
+			subtitle: "&eティアI &7- &a簡単"
+			tasks: [{
+				id: "420A3C82E6373505"
+				item: "rogues:rogue_spell_book"
+				type: "item"
+			}]
+			title: "&e致命の影"
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &e弓術教本"
+				"&7アーチャー向けの基本呪文書。追加のアビリティで弓のゲームプレイを強化する。射撃のパッシブ強化から、群衆制御、矢の速射まで。"
+			]
+			id: "39463E71A1709CE8"
+			shape: "diamond"
+			subtitle: "&eティアI &7- &a簡単"
+			tasks: [{
+				id: "659C0887A14C58E8"
+				item: "archers:archer_spell_book"
+				type: "item"
+			}]
+			title: "&e百発百中"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &e聖典"
+				"&7原初の神聖なる力を操り、仲間を癒やせ。"
+			]
+			id: "420BD41EBB2FCBF2"
+			shape: "diamond"
+			subtitle: "&eティアI &7- &a簡単"
+			tasks: [{
+				id: "4A76EA93FA7EBA05"
+				item: "paladins:priest_spell_book"
+				type: "item"
+			}]
+			title: "&e聖なる癒し手"
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &e秘術の魔導書"
+				"&7秘術魔法を用いて、高いクリティカルダメージを持つ非常に強力な攻撃を繰り出す遠距離詠唱型の呪文書。"
+				""
+				"- &e氷の魔導書"
+				"&7氷魔法を用いて、絶え間なく素早いダメージを与える遠距離詠唱型の呪文書。群衆制御や防御呪文といったユーティリティも備える。"
+				""
+				"- &e炎の魔導書"
+				"&7炎魔法を用いて、高いクリティカル率を持つ強力な攻撃を繰り出す遠距離詠唱型の呪文書。"
+			]
+			id: "2FE046702FE7E363"
+			shape: "diamond"
+			subtitle: "&eティアI  &7- &a簡単"
+			tasks: [
+				{
+					id: "767C8498E6F73BF4"
+					item: "wizards:arcane_spell_book"
+					type: "item"
+				}
+				{
+					id: "1645A1DF79B0CC8F"
+					item: "wizards:frost_spell_book"
+					type: "item"
+				}
+				{
+					id: "0AC2E4E46CF093ED"
+					item: "wizards:fire_spell_book"
+					type: "item"
+				}
+			]
+			title: "&e元素魔法"
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"680CDC0CDDB2A1E7"
+				"420BD41EBB2FCBF2"
+			]
+			description: [
+				"- &eパラディンのリブラム（タンク）"
+				"&7ウォリアーとプリーストを組み合わせた、神聖なる力を呼び起こして仲間を守る守護者。"
+				"- &e反抗の誓い（タンク）"
+				"&7タンクとプリーストを組み合わせた、背後にあるものを守る守護者にして、行く手を阻むものへの攻撃者。"
+				"- &e復讐の誓い（タンク）"
+				"&7タンクに古の修道僧の技をいくつか組み合わせたもの。敵を挑発し、自らの鎧の堅さを見せつけることで、仲間を守りやすくする。"
+			]
+			id: "55D2E1055E762E33"
+			shape: "pentagon"
+			subtitle: "&6ティアII &7- &e普通"
+			tasks: [
+				{
+					id: "1B0545C60E16399F"
+					item: "paladins:paladin_spell_book"
+					type: "item"
+				}
+				{
+					id: "4EC5F01ABFBED7BA"
+					item: "spellbladenext:defiance_spell_book"
+					type: "item"
+				}
+				{
+					id: "0F29E2EE6A65CD5B"
+					item: "spellbladenext:vengeance_spell_book"
+					type: "item"
+				}
+			]
+			title: "&e聖なる戦士"
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["680CDC0CDDB2A1E7"]
+			description: [
+				"&7デスナイトには3つのタイプがある"
+				""
+				"- &e永久の冬の書（氷 - DPS）"
+				"&7複数の対象へのダメージに特化。理解しやすいが、3つの中で最も極めるのが難しい。"
+				""
+				"- &e不浄なる教えの書（不浄、DPS）"
+				"&7単体への高ダメージに特化。「朽ちゆく献身」の運命のタレントとの相性が特に良い。"
+				""
+				"- &e吸血の知識の書（血 - タンク）"
+				"&7自己回復に特化し、最大体力に応じて自身を回復する呪文を持つ。"
+			]
+			id: "12369F6ACB62CBC1"
+			shape: "pentagon"
+			subtitle: "&6ティアII &7- &e普通"
+			tasks: [
+				{
+					id: "7F6EA37603A11140"
+					item: "death_knights:blood_spell_book"
+					type: "item"
+				}
+				{
+					id: "4A010BC27744790E"
+					item: "death_knights:unholy_spell_book"
+					type: "item"
+				}
+				{
+					id: "5022B3CA9933DD1B"
+					item: "death_knights:frost_spell_book"
+					type: "item"
+				}
+			]
+			title: "&e死の騎士たち"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2FE046702FE7E363"
+				"78944A4B5A1CD1EA"
+			]
+			description: [
+				"&eスペルブレードは、致命的なローグの技と魔法の力を組み合わせる。"
+				""
+				"- &e技法書"
+				"&7元素の力を宿した近接呪文を収めたシリーズ書。"
+			]
+			id: "2D6DC01DD507C1EC"
+			shape: "pentagon"
+			subtitle: "&6ティアII &7- &a簡単"
+			tasks: [
+				{
+					id: "17F3314D40F30CEE"
+					item: "spellbladenext:frost_battlemage_spell_book"
+					type: "item"
+				}
+				{
+					id: "7BABA4105E09F7BE"
+					item: "spellbladenext:fire_battlemage_spell_book"
+					type: "item"
+				}
+				{
+					id: "6CFA154E9DDFAF6B"
+					item: "spellbladenext:arcane_battlemage_spell_book"
+					type: "item"
+				}
+			]
+			title: "&eスペルブレード"
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2FE046702FE7E363"]
+			description: [
+				"&eアストラル魔法は秘術・炎・氷の魔法を組み合わせたもの。"
+				""
+				"- &eアストラル・インヴォケーション"
+				"&7アストラルの元素の力を使い、各元素につき3種類の呪文を唱える。使用した元素の組み合わせに応じて変化する究極呪文も使える。"
+				""
+				"&c使える呪文は全部で&l39&r&c種類。最も難しい呪文書である。"
+			]
+			id: "6EBA56E6576665E2"
+			shape: "hexagon"
+			subtitle: "&cティアIII &7- &c難しい"
+			tasks: [{
+				id: "6FF598197E4A5471"
+				item: "invoke:invoker_spell_book"
+				type: "item"
+			}]
+			title: "&eアストラル魔法"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["39463E71A1709CE8"]
+			description: [
+				"- &eミンタカの恐怖"
+				"&7弓術と氷魔法を組み合わせた弓術書。スタンによる群衆制御に特化している。"
+				""
+				"- &eアルニラムの視線"
+				"&7致命的なローグアーチャー向けの弓術書。スピーディーなゲームプレイに特化している。"
+				""
+				"- &eアルニタクの力"
+				"&7弓術と炎魔法を組み合わせた弓術書。炎上と爆発による高ダメージに特化している。"
+			]
+			id: "24588E0C17F50C15"
+			shape: "pentagon"
+			subtitle: "&cティアIII &7- &e普通"
+			tasks: [
+				{
+					id: "362CF726EC9049D2"
+					item: "archers_expansion:tundra_hunter_spell_book"
+					type: "item"
+				}
+				{
+					id: "3BDCCF2AA3A70E04"
+					item: "archers_expansion:deadeye_spell_book"
+					type: "item"
+				}
+				{
+					id: "09E48B2921BFBA96"
+					item: "archers_expansion:war_archer_spell_book"
+					type: "item"
+				}
+			]
+			title: "&e三人の狩人"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2D6DC01DD507C1EC"]
+			description: [
+				"&e技法書の進化版。やや上級者向け。"
+				""
+				"- &e解き放たれし残響"
+				"&7秘術の技法が謎めいた進化を遂げたもの。"
+				""
+				"- &e死の冷気の書"
+				"&7氷の技法が凍てつく進化を遂げたもの。"
+				""
+				"- &e不死鳥の儀式"
+				"&7炎の技法が火炎術的な進化を遂げたもの。"
+			]
+			id: "54865C68BCE9863A"
+			shape: "hexagon"
+			subtitle: "&cティアIII &7- &e普通"
+			tasks: [
+				{
+					id: "0C0195D29CA499EE"
+					item: "spellbladenext:runic_echoes_spell_book"
+					type: "item"
+				}
+				{
+					id: "1822DD768F03A89D"
+					item: "spellbladenext:deathchill_spell_book"
+					type: "item"
+				}
+				{
+					id: "61E0031395517090"
+					item: "spellbladenext:phoenix_spell_book"
+					type: "item"
+				}
+			]
+			title: "&e魔導師の知識"
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &e霊拳の道"
+				"&7拳での攻撃に特化した呪文書。魂ダメージと物理ダメージを駆使しながら敵に接近して戦う。"
+			]
+			id: "67895CAA675A5B43"
+			shape: "diamond"
+			subtitle: "&eティアII &7- &a普通"
+			tasks: [{
+				id: "4AB151D6D5D2485C"
+				item: "forcemaster_rpg:forcemaster_spell_book"
+				type: "item"
+			}]
+			title: "&e拳の道"
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &e調和の歌"
+				"&7仲間を支援する基本書。デバフを浄化し、回復しつつダメージも与える。ユーティリティ重視や、よりサポート寄りのバードに最適。"
+				"- &e武勇の歌"
+				"&7回復やダメージを犠牲にせず群衆制御を活用したいバード向けの基本書。タンク寄りのビルドに最適だが、サポートとしても使える。"
+			]
+			id: "46965AED1B06D22B"
+			shape: "diamond"
+			subtitle: "&eティアI&7- &a簡単"
+			tasks: [
+				{
+					id: "3F291FBC53208B35"
+					item: "bards_rpg:bard_spell_book"
+					type: "item"
+				}
+				{
+					id: "1320A2F4CE9D2A14"
+					item: "bards_rpg:bard2_spell_book"
+					type: "item"
+				}
+			]
+			title: "&e伝説の歌"
+			x: 2.5d
+			y: -0.5d
+		}
+	]
+	title: "&e 能力の解放"
+}

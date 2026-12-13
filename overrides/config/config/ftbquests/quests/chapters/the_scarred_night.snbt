@@ -1,0 +1,558 @@
+{
+	autofocus_id: "6CEAFB0EBF711698"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_scarred_night"
+	group: "1E972F135ACD3687"
+	hide_quest_until_deps_complete: true
+	icon: "chipped:anguished_carved_pumpkin"
+	id: "5F3F02C289CF3BA2"
+	images: [{
+		dependency: "48438CDCDFEB0FAE"
+		height: 1.0d
+		image: "decorative_blocks:block/bonfire_alt"
+		rotation: 0.0d
+		width: 1.0d
+		x: 7.5d
+		y: -3.1892857142857167d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&eOnly available through October 20th to November 12th"]
+			hide_until_deps_complete: true
+			id: "2A009494CC293B5B"
+			shape: "hexagon"
+			subtitle: "&cハロウィンイベント"
+			tasks: [{
+				advancement: "prominent:halloween_check"
+				criterion: ""
+				id: "5E2F23002B2F4B3B"
+				title: "&eハロウィンイベント期間中にプロミネンスをプレイする"
+				type: "advancement"
+			}]
+			title: "&e何かが空気中に漂っている……"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B74F20D9FFC44D4"]
+			description: [
+				"&7カボチャを彫るには、まずカボチャが必要だ。"
+				""
+				"&e- カラスのかかし撲滅ガイド 1ページ"
+			]
+			id: "6F84EE0AEF1A3784"
+			rewards: [{
+				id: "3013550C64755383"
+				type: "xp"
+				xp: 15
+			}]
+			subtitle: "&8[クリックしてガイドのページを読む]"
+			tasks: [{
+				id: "089D8024F1726C3C"
+				item: "minecraft:pumpkin"
+				title: "カボチャを手に入れる"
+				type: "item"
+			}]
+			title: "&e彫刻の準備（1ページ）"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2A009494CC293B5B"]
+			description: [
+				"&7かかしどもは、もう何百年もの間この世界を侵略し続けている。"
+				""
+				"&7奴らの狡猾な首領を召喚して、倒してほしい。やり遂げてくれたら、とても素敵な報酬を用意している。"
+				""
+				"&7我々の本を君に渡そう。かかしとその首領について我々が知るすべてが記されている。これがあれば奴を召喚し、我々を奴らの支配から解放できるはずだ。"
+				""
+				"&7敬具"
+				"&7カラスたちより"
+			]
+			icon: "minecraft:paper"
+			id: "2B74F20D9FFC44D4"
+			rewards: [{
+				auto: "enabled"
+				icon: "minecraft:writable_book"
+				id: "101DBC5BFEBA7FDE"
+				title: "カラスたちのかかし撲滅ガイド"
+				type: "custom"
+			}]
+			subtitle: "&8[クリックして詳細を見る]"
+			tasks: [{
+				id: "6931FBC9B9D34339"
+				title: "引き受ける"
+				type: "checkmark"
+			}]
+			title: "&c討伐依頼：&eかかしの首領"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6F84EE0AEF1A3784"]
+			description: [
+				"&7カボチャは手に入ったね。次は道具、ハサミを用意しよう。"
+				""
+				"&e- カラスのかかし撲滅ガイド 2ページ"
+			]
+			id: "2368213E35BAB69D"
+			rewards: [{
+				id: "59FFCFE5D364B693"
+				type: "xp"
+				xp: 56
+			}]
+			subtitle: "&8[クリックしてガイドのページを読む]"
+			tasks: [{
+				id: "0EE8DBCFB3154BBA"
+				item: {
+					Count: 1
+					id: "minecraft:shears"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&e道具（2ページ）"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2368213E35BAB69D"]
+			description: [
+				"&7ハサミを手に入れたら、カボチャを地面に置いてハサミを使おう。もちろん、彫るためにね。"
+				""
+				"&e- カラスのかかし撲滅ガイド 2ページ"
+			]
+			id: "6CEAFB0EBF711698"
+			rewards: [{
+				id: "1E9B13CFB8B71062"
+				type: "xp"
+				xp: 15
+			}]
+			subtitle: "&8[クリックしてガイドのページを読む]"
+			tasks: [{
+				id: "35F58113F2DC9474"
+				item: "minecraft:carved_pumpkin"
+				type: "item"
+			}]
+			title: "&e彫刻！（3ページ）"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["69982837AB51D95A"]
+			description: [
+				"&7もっと凝った彫刻をするには、もっと良い道具が必要だ。そのハサミじゃまともに切ることすらままならない。必要なのは"
+				""
+				"&7植物学者の作業台を作ろう。それを使えばジャック・オ・ランタンを彫り直して、もっと良いデザインにできる。"
+				""
+				"&e- カラスのかかし撲滅ガイド 6ページ"
+			]
+			id: "3B31610F00660E03"
+			subtitle: "&8[クリックしてガイドのページを読む]"
+			tasks: [{
+				id: "7B80824A90E215D7"
+				item: "chipped:botanist_workbench"
+				type: "item"
+			}]
+			title: "&e仕事は楽じゃない（6ページ）"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6CB0B02DE7105856"]
+			description: [
+				"&7これまでにわかっていることによると、奴らは命なき構造物から実体化するらしい。構造物の見た目が違えば、生まれるかかしも違ってくる。"
+				""
+				"&7奴らの首領は左腕に金属のフックをつけていることがわかっている。作ったマヌケが木のフェンスを切らしたせいだ。信じられるかい？？とにかく、構造はわかっているけど、顔がわからない。彫刻で工夫を凝らして、うまくいくまですべての彫り方を試してみる必要があるんだ。わかるだろ？"
+				""
+				"&e- カラス流・かかし撃滅ガイド　5ページ目"
+			]
+			icon: "minecraft:paper"
+			id: "69982837AB51D95A"
+			subtitle: "&8[クリックしてガイドのページを読む]"
+			tasks: [{
+				id: "41CF251EA1D8AE9C"
+				title: "次のページ"
+				type: "checkmark"
+			}]
+			title: "&e判明していること（5ページ目）"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6CEAFB0EBF711698"]
+			description: [
+				"&7やつらが動き出すには、カボチャに明かりが灯っている必要がある。だから松明を用意して、くり抜かれたカボチャと組み合わせて「ジャック・オ・ランタン」を作ろう。"
+				""
+				"&e- カラス流・かかし撃滅ガイド　5ページ目"
+			]
+			id: "6CB0B02DE7105856"
+			rewards: [{
+				id: "132F55FD69F45E5B"
+				type: "xp"
+				xp: 67
+			}]
+			subtitle: "&8[クリックしてガイドのページを読む]"
+			tasks: [{
+				id: "64633DE25FF7C024"
+				item: "minecraft:jack_o_lantern"
+				type: "item"
+			}]
+			title: "&e明かりを灯せ！（4ページ目）"
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3B31610F00660E03"]
+			description: [
+				"&7例の作業台が手に入ったなら、さっそく彫り始めよう！"
+				""
+				"&7好きなデザインを彫ってみよう。それを構造物で試して、やつらのリーダーを召喚できるか確かめるんだ。"
+				""
+				"&e- カラス流・かかし撃滅ガイド　7ページ目"
+			]
+			id: "015A49544148F653"
+			rewards: [{
+				id: "6E1396ACD8EC0E58"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [{
+				id: "3BEAC1491E82917D"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "chipped:squished_cute_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:nether_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:kitty_faced_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:overjoyed_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:owo_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:slight_smile_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:smiling_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:suspicious_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:tiny_smug_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:upside_down_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:wide_eyed_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:silly_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:anguished_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:bad_time_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:boo_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:creepy_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:devious_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:end_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:end_purple_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:horrified_jack_o_lantern"
+							}
+						]
+					}
+				}
+				title: "&e凝ったやつを彫れ"
+				type: "item"
+			}]
+			title: "&e凝った彫刻（7ページ目）"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["015A49544148F653"]
+			description: [
+				"&7次のステップとして、不気味なかかしを作ってみよう！"
+				""
+				""
+				"&7それから、あの野郎が姿を現すまで、彫ったジャック・オ・ランタンをできるだけたくさん試してみてくれ。あのマヌケは何か&o悪巧み（Devious）&r&7を企んでいる。"
+				""
+				"&e- カラス流・かかし撃滅ガイド　8ページ目"
+			]
+			icon: "minecraft:hay_block"
+			id: "3D69B78F6275C119"
+			rewards: [{
+				advancement: "prominent:carved_up"
+				auto: "enabled"
+				criterion: ""
+				id: "3C400491D666AF72"
+				type: "advancement"
+			}]
+			subtitle: "&8[クリックしてガイドのページを読む]"
+			tasks: [
+				{
+					id: "64F7BE1E85FCB99E"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5ED4C8292E1CF2B7"
+					item: { Count: 2, id: "minecraft:oak_fence" }
+					type: "item"
+				}
+				{
+					id: "337AEC275737ECA0"
+					item: "minecraft:iron_bars"
+					type: "item"
+				}
+			]
+			title: "&eあの野郎を召喚せよ（8ページ目）"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D69B78F6275C119"]
+			description: [
+				"&7かかしたちのリーダー、「サー・スカークロウ」。かつてカラス（クロウ）に傷（スカー）を負わされたことと、スケアクロウ（かかし）と韻を踏むから、という理由で名付けられたらしい。"
+				""
+				"&7こいつはちょっとした臆病者で、こちらから逃げ回りながら遠距離から攻撃してくる。しかもアンデッドを召喚して襲わせてくるぞ。"
+			]
+			id: "48438CDCDFEB0FAE"
+			rewards: [{
+				id: "6BD27EF90B8936F1"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "sbprom:scarecrow"
+				icon: "chipped:devious_jack_o_lantern"
+				id: "0590D18F6093F64C"
+				title: "サー・スカークロウを倒せ"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &e&lサー・スカークロウ"
+			x: 7.5d
+			y: -2.1428571428571423d
+		}
+		{
+			dependencies: ["48438CDCDFEB0FAE"]
+			description: [
+				"&7ありがとう、フレイムボーン。ついにあの野郎を始末する手助けをしてくれて。"
+				""
+				"&7報酬として、やつの武器を君にあげよう。数年前にまったくの幸運でやつから盗み出したものだ。あれを持ったやつはとんでもなく危険だから、その状態で戦わずに済んだのは運が良かったな。"
+				""
+				"&e君の作物は食べないと誓って、"
+				"&e- カラスたちより"
+			]
+			icon: "minecraft:paper"
+			id: "078928DAA8041116"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "413E519C74789AA4"
+				table_id: 572401419304168382L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "760397317E5B8523"
+				title: "続ける"
+				type: "checkmark"
+			}]
+			title: "&eカラスたちからの手紙"
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["48438CDCDFEB0FAE"]
+			id: "0BCE118F9416B437"
+			ignore_reward_blocking: true
+			optional: true
+			rewards: [
+				{
+					id: "0F09D3D14421B867"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 10
+					id: "03EC2DF14E8F17F1"
+					item: "croptopia:pumpkin_spice_latte"
+					type: "item"
+				}
+				{
+					id: "5C4AC7FF195BC64B"
+					item: "mcwholidays:scarecrow"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "sbprom:scarecrow"
+				icon: "chipped:devious_jack_o_lantern"
+				id: "075C3705F25AEE23"
+				title: "このクソったれなかかしどもを倒せ"
+				type: "kill"
+				value: 3L
+			}]
+			x: 9.5d
+			y: -2.1d
+		}
+		{
+			dependencies: ["0BCE118F9416B437"]
+			description: [
+				"&7ちょっとしたお楽しみをどうぞ！"
+				""
+				"&7これらはトランスモグ台であらゆる武器に適用できる。詳しくはこちら&r"
+				""
+				"[ \"こちら：\", { \"text\": \"このクエスト\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1F3A415DDF6355EE\" } } ]"
+			]
+			hide_until_deps_complete: true
+			icon: "prominent:xmog_excalibur"
+			id: "2D967AE6EC4A2CA0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5372EFE0DD39398F"
+					table_id: 572401419304168382L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55F7C5BB00C8833F"
+					table_id: 572401419304168382L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "406298A9EF655A59"
+					table_id: 1877317905884575919L
+					type: "choice"
+				}
+			]
+			tasks: [{
+				id: "0D7C63F972793256"
+				type: "checkmark"
+			}]
+			title: "やったね！"
+			x: 9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["078928DAA8041116"]
+			description: ["&7Kill mythic Scarcrow inside of the mythic challenges."]
+			id: "761B36B26BD29164"
+			rewards: [
+				{
+					id: "10200C8BA6102054"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 3
+					id: "1F209C60A697D4C7"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"汚染のチェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:corruption_items_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "sbprom:scarecrow_mythic"
+				icon: "mcwholidays:scarecrow"
+				id: "013FA60F7CDBE96D"
+				title: "もう一度あの野郎を倒せ"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4神話級チャレンジ：神話級のかかしを倒せ"
+			x: 7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["761B36B26BD29164"]
+			description: ["&7You have defeated him in the hourglass!"]
+			id: "3835E61640C18A50"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "369E81310F5BE514"
+					table_id: 572401419304168382L
+					type: "choice"
+				}
+				{
+					id: "56D54F820DFCDA18"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "19B2953640F27D85"
+				title: "ナイス！"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -8.0d
+		}
+	]
+	title: " &c傷跡の夜"
+}

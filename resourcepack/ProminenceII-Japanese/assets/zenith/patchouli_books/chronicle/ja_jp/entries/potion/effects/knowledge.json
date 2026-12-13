@@ -1,0 +1,17 @@
+{
+  "name": "古代の知識",
+  "icon": "minecraft:experience_bottle",
+  "category": "zenith:potion/effects",
+  "flag": "zenith:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)古代の知識$()のポーションは良い効果を持つ。$(p)効果中は、倒したモブから得られる経験値がすべて増加する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "レベルIでは経験値のドロップが4倍になる。$(p)レベルIIでは8倍になる。"
+    }
+  ]
+}

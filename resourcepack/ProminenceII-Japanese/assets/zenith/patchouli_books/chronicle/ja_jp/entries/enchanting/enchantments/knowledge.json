@@ -1,0 +1,17 @@
+{
+  "name": "時代の知識",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)時代の知識$()は、剣に付けられる$(br)名匠エンチャントだ。$(p)モブを倒すと、すべてのドロップが経験値に変換される。$(p)アイテム1個ごとの価値は同じ経験値量だ。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "このため、大量のアイテムをドロップするモブを倒すのが最も効率的だ。$(p)アイテム1個あたりの経験値は、エンチャントレベルとともに増える。$(p)念のため、プレイヤーを倒しても、そのアイテムは変換されない。"
+    }
+  ]
+}

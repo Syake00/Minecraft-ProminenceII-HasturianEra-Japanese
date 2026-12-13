@@ -1,0 +1,32 @@
+{
+  "name": "レベル80〜100",
+  "icon": "zenith:endshelf",
+  "category": "zenith:enchanting/progression",
+  "flag": "zenith:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "レベル90に到達",
+      "item": "zenith:infused_breath",
+      "text": "最後から2番目のティアに到達するには、レベル80のテーブルと$(9)ドラゴンのブレス$()の入手が必要だ。$(p)これらがあれば、$(9)エンドシェルフ$()の中核となる$(9)注入されたドラゴンのブレス$()を作れる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "レベル90に到達",
+      "recipe": "zenith:endshelf",
+      "recipe2": "zenith:pearl_endshelf"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "レベル100に到達",
+      "item": "minecraft:dragon_head",
+      "text": "エンチャントテーブルが到達できる最高レベルは100だが、これほどの力を与えられる棚は1つだけだ。$(p)そのような棚を作るには、外縁のエンドへ赴いて$(9)ドラゴンの頭$()を入手する必要がある。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "レベル100に到達",
+      "recipe": "zenith:draconic_endshelf",
+      "text": "$(9)ドラコニック・エンドシェルフ$()を1つ置くだけで、テーブルをレベル90から100へ引き上げるのに十分な素の力が得られる。$(p)ただし、他のステータスボーナスは一切もたらさない。"
+    }
+  ]
+}

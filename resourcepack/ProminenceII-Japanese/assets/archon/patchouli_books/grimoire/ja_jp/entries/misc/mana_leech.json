@@ -1,0 +1,16 @@
+{
+  "name": "マナリーチ",
+  "icon": "archon:mana_leech_spawn_egg",
+  "category": "archon:misc",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "マナリーチは弱いが素早い生物だ。プレイヤーに$(l:archon:effects_enchants/obstructed)妨害$()エフェクトを与え、$(l:archon:world/spires)尖塔$()の中に出現する。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "archon:mana_leech"
+    }
+  ]
+}

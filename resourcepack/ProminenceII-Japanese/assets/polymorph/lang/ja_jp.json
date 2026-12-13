@@ -1,0 +1,4 @@
+{
+  "commands.polymorph.conflicts.starting": "レシピの競合を検索中...",
+  "commands.polymorph.conflicts.success": "%d件の競合の可能性が見つかった。詳細は logs/conflicts.log を確認してください。"
+}

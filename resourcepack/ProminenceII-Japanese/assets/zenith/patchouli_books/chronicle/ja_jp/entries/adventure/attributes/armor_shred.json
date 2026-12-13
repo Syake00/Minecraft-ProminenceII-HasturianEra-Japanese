@@ -1,0 +1,13 @@
+{
+  "name": "防具粉砕",
+  "icon": "zenith:textures/mob_effect/sundering.png",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)防具粉砕$()は、攻撃時に対象の防具の一定割合を無視できる。$(p)$(9)防具粉砕$()は$(9)防具貫通$()より先に適用される。"
+    }
+  ]
+}

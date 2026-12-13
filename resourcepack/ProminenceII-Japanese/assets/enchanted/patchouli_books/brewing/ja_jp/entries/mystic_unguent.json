@@ -1,0 +1,16 @@
+{
+  "name": "神秘の軟膏",
+  "icon": "enchanted:mystic_unguent",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "神秘の軟膏は、物体に思考を形として与える奇妙な調合物だ。$(br2)神秘の枝の付与に使われる。摂取すると弱体化する。"
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/mystic_unguent"
+    }
+  ],
+  "read_by_default": true
+}

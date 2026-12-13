@@ -1,0 +1,13 @@
+{
+  "name": "リーチ距離",
+  "icon": "minecraft:iron_pickaxe",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)リーチ距離$()は、物に手が届く最大距離だ。手が届けば、それに干渉したり、ブロックなら壊したりできる。$(p)武器には役に立たないため、通常はブロックを壊す道具に付いている。"
+    }
+  ]
+}

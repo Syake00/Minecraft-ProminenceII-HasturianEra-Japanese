@@ -1,0 +1,22 @@
+{
+  "name": "大型タンク",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:large_tank",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/large_tank_asbl",
+      "text": "大型タンクは、蒸気などの液体を大量に貯蔵できるマルチブロックだ。構造内のブロック（側面を含む）1つにつき、64バケツ分の液体を貯蔵できる。"
+    },
+    {
+      "type": "text",
+      "text": "大型タンクは、必要な貯蔵量に応じて多くのサイズに対応する。コントローラーのボタンをクリックすると、サイズ設定パネルを開ける。$(br2)タンクにアクセスできるのはパイプだけで、コントローラーまたは大型タンクハッチ（次のページ参照）を経由する。$(br2)コントローラーを壊すと、貯蔵した液体がすべて失われるので注意！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/large_tank_hatch_asbl",
+      "text": "大型タンクハッチは、大型タンクブロックの拡張として機能する。右クリックで大型タンクのメニューを開け、接続されたパイプは大型タンクの貯蔵庫に直接アクセスする。"
+    }
+  ],
+  "sortnum": 101
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ムタンディス",
+  "icon": "enchanted:mutandis",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ムタンディスは、通常は入手できない別の種へと植物を変異させる変異原だ。草、苗木、花などの小さな植物にこの物質を使うと、別の植物に変異する。$(br2)$(br2)$(br)$(bold)入手方法：$()$(br)大釜の調合で作る。"
+    },
+    {
+      "type": "enchanted:cauldron_recipe",
+      "recipe": "enchanted:witch_cauldron/mutandis"
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

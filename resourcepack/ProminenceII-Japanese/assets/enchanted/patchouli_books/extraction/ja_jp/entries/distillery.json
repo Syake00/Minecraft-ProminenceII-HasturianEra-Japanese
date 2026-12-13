@@ -1,0 +1,34 @@
+{
+  "name": "蒸留器",
+  "icon": "enchanted:distillery",
+  "category": "enchanted:distillation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "蒸留器を使えば、沸点と凝縮点の違いを利用して、素材をその成分に分離できる。$(br2)十分な力を持つ祭壇の近くに設置しよう。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:distillery[facing=north,lit=true]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:distillery"
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "シールドバッシュ",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)シールドバッシュ$()は、盾用のエンチャントだ。$(p)その盾での近接攻撃が追加ダメージを与える。$(p)ただし、$(9)シールドバッシュ$()で攻撃すると、耐久値の消耗が増える。"
+    }
+  ]
+}

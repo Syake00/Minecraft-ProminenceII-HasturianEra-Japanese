@@ -1,0 +1,21 @@
+{
+  "screen.modpack-update-checker.editor.reload.info": "設定を再読み込みし、オンライン情報とホットフィックスを再取得する。",
+  "screen.modpack-update-checker.scrollable-flow.title": "スクロール可能なフロー",
+  "screen.modpack-update-checker.changelog.modpackInfo": "モッドパック情報",
+  "screen.modpack-update-checker.changelog.modpackAuthors": "作者：%s",
+  "screen.modpack-update-checker.select-world.incompatible-modpack-version": "このワールドは現在のモッドパックと互換性がない。",
+  "screen.modpack-update-checker.missing-mods.title": "MODが不足している！",
+  "screen.modpack-update-checker.missing-mods.auto-download": "自動ダウンロード",
+  "screen.modpack-update-checker.missing-mods.downloaded.client-launch": "自動ダウンロード済み",
+  "screen.modpack-update-checker.missing-mods.downloaded.automatic": "自動ダウンロード済み",
+  "screen.modpack-update-checker.missing-mods.downloaded.manual": "発見！",
+  "fancymenu.modpack-update-checker.helper.ui.dynamicvariabletextfield.categories.modpack-update-checker": "Modpack Update Checker",
+  "fancymenu.modpack-update-checker.placeholder.current-modpack-version": "現在のモッドパックバージョン",
+  "fancymenu.modpack-update-checker.placeholder.current-modpack-version.description": "現在インストールされているモッドパックのバージョン。",
+  "fancymenu.modpack-update-checker.placeholder.latest-modpack-version": "最新のモッドパックバージョン",
+  "fancymenu.modpack-update-checker.placeholder.latest-modpack-version.description": "利用可能な最新のモッドパックバージョン。",
+  "modpack-update-checker.markdown.renderer.builtin.basic.title": "基本",
+  "modpack-update-checker.markdown.renderer.builtin.basic.description": "URLとMarkdownリンクに対応する基本レンダラー",
+  "modpack-update-checker.markdown.renderer.builtin.mpuc_lavendermd.title": "ラベンダー",
+  "modpack-update-checker.markdown.renderer.builtin.mpuc_lavendermd.description": "画像や見出しなどに対応するLavender Markdownレンダラー。"
+}

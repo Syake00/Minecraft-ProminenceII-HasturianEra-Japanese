@@ -1,0 +1,7 @@
+{
+  "name": "属性",
+  "description": "バニラの属性に加えて、Zenithは多数の新たな属性を追加する。$(p)この項目では、そのすべてを解説する。",
+  "icon": "minecraft:diamond_chestplate",
+  "flag": "zenith:adventure",
+  "parent": "zenith:adventure/adventure"
+}

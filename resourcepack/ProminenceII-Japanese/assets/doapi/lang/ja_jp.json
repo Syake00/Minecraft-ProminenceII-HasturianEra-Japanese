@@ -1,0 +1,23 @@
+{
+  "block.doapi.standard": "完璧主義者の旗",
+  "block.doapi.wall_standard": "完璧主義者の壁掛け旗",
+  "sound.doapi.cabinet_close": "戸棚を閉める音",
+  "sound.doapi.cabinet_open": "戸棚を開ける音",
+  "sound.doapi.drawer_close": "引き出しを閉める音",
+  "sound.doapi.drawer_open": "引き出しを開ける音",
+  "sound.doapi.cake_cut": "ケーキを切る音",
+  "sound.doapi.typewriter": "タイプライターを打つ音",
+  "sound.doapi.dinner_bell": "ディナーベルが鳴る音",
+  "sound.doapi.brewstation_ambient": "醸造台の唸り",
+  "sound.doapi.brewstation_oven": "オーブンのパチパチ音",
+  "sound.doapi.brewstation_timer": "タイマーのカチカチ音",
+  "sound.doapi.brewstation_kettle": "泡のポコポコ音",
+  "sound.doapi.brewstation_whistle": "笛のピーッという音",
+  "sound.doapi.breath": "息",
+  "sound.doapi.beer_elemental_death": "ブーズの死亡音",
+  "sound.doapi.beer_elemental_ambient": "ブーズの環境音",
+  "sound.doapi.beer_elemental_hurt": "ブーズの被ダメージ音",
+  "sound.doapi.beer_elemental_attack": "ブーズの攻撃音",
+  "sound.doapi.timer_ticking": "タイマーのカチカチ音",
+  "pack.source.builtinMod": "内蔵：%s"
+}

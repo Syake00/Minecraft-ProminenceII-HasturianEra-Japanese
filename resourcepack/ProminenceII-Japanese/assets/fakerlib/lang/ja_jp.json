@@ -1,0 +1,12 @@
+{
+  "key.categories.fakerlib": "FakerLib",
+  "fakerlib.toggleTrails": "Patreonトレイルの切り替え",
+  "fakerlib.toggleWings": "Patreonウィングの切り替え",
+  "fakerlib.toggleTrailsOn": "Patreonトレイルをオンにする",
+  "fakerlib.toggleWingsOn": "Patreonウィングをオンにする",
+  "fakerlib.toggleTrailsOff": "Patreonトレイルをオフにする",
+  "fakerlib.toggleWingsOff": "Patreonウィングをオフにする",
+  "fakerlib.cmd.serialize_success": "%sを%sに保存した。",
+  "fakerlib.cmd.serialize_failure": "シリアライズ処理中にエラーが発生した。",
+  "fakerlib.cmd.not_found": "%sが見つからなかった。"
+}

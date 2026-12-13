@@ -1,0 +1,16 @@
+{
+  "name": "食べ物の煮込み",
+  "icon": "minecraft:cooked_beef",
+  "category": "enchanted:cauldron",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔女の大釜には、燃料なしで食べ物を煮て調理するという用途もある。効率のよい調理法で、あらゆる食べ物に対応する。$(br2)現在はバニラの食べ物にのみ対応しており、今後さらに追加予定。"
+    },
+    {
+      "type": "enchanted:cauldron_recipe",
+      "recipe": "enchanted:witch_cauldron/cooked_beef"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "凶暴なスポナー",
+  "icon": "minecraft:zombie_head",
+  "category": "zenith:adventure/rogue_spawners",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "凶暴なスポナーは、ローグスポナーの亜種で、通常より強力なモブを出現させる。$(p)これらのモブは通常の個体より体力、防具、ダメージが高く、炎への耐性も持つ。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "唯一の救いは、このスポナーは増援を召喚するまでにかなりの間があることだ。"
+    }
+  ]
+}

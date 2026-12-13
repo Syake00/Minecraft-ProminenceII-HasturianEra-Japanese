@@ -1,0 +1,12 @@
+{
+  "name": "バナナナッツブレッド",
+  "icon": "croptopia:banana_nut_bread",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:banana_nut_bread",
+      "text": "バナナナッツブレッドのレシピ（開発中）。"
+    }
+  ]
+}

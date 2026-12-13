@@ -1,0 +1,13 @@
+{
+  "name": "ライセンス情報",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:about",
+  "read_by_default": true,
+  "pages": [
+    {
+      "title": "ライセンス情報",
+      "type": "patchouli:text",
+      "text": "プロジェクトのソースコードとアセットはすべての権利を留保する。"
+    }
+  ]
+}

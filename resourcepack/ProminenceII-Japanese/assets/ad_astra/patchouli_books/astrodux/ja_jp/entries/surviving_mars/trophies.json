@@ -1,0 +1,20 @@
+{
+  "name": "トロフィー",
+  "icon": "ad_astra:mars_globe",
+  "sortnum": 0,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "地球儀",
+      "item": "ad_astra:earth_globe",
+      "text": "地球儀はダンジョンの最奥で報酬として見つかるトロフィーブロック。実用的な機能はなく、装飾ブロックとして使う。右クリックで回転させられ、レッドストーンで給電すると回り続ける。現時点でサバイバルで入手できるのは月の地球儀だけだ。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "宇宙の絵画",
+      "item": "ad_astra:space_painting",
+      "text": "宇宙の絵画はダンジョン各所のチェストで見つかる。通常の絵画とまったく同じように使えるが、設置されるのはこのMODの絵画のみ。探すべき作品は14種類ある。"
+    }
+  ]
+}

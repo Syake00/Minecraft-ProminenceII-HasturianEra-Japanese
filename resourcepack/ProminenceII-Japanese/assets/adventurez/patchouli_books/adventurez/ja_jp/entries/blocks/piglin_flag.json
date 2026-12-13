@@ -1,0 +1,17 @@
+{
+  "name": "ピグリンの旗",
+  "icon": "adventurez:piglin_flag",
+  "category": "adventurez:block_category",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "adventurez:piglin_flag",
+      "link_recipe": false,
+      "text": "ピグリンの旗は、ピグリン・ビーストがドロップする希少なブロック。プレイヤーが近づいたとき、周囲のピグリンを鎮める。チャージ時間は2分。"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

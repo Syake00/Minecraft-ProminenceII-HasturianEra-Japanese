@@ -1,0 +1,19 @@
+{
+  "name": "宝石のカット",
+  "icon": "zenith:gem_cutting_table",
+  "category": "zenith:adventure/affix_loot",
+  "flag": "zenith:adventure",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:gem_cutting_table",
+      "text": "$(9)宝石カット台$()は$(l:zenith:adventure/affix_loot/gems)宝石$()のアップグレードに使う。$(p)宝石のアップグレードには、$(9)宝石の粉$()、$(9)レアリティ素材$()、そして同じレアリティの宝石がもう1つ必要になる。"
+    },
+    {
+      "title": "アップグレード費用",
+      "type": "patchouli:text",
+      "text": "宝石のアップグレード費用はレアリティが上がるほど増える。$(p)強力な宝石ほど、より多くの$(9)宝石の粉$()と、上位の$(9)レアリティ素材$()が必要になる。$(p)正確な費用はGUIに表示される。"
+    }
+  ]
+}

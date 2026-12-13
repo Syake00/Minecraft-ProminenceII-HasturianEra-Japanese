@@ -1,0 +1,42 @@
+{
+  "name": "空の呪文",
+  "icon": "archon:gust_tome",
+  "category": "archon:spells",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "空の呪文は、村で見つかる。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "プロペル",
+      "text": "使用者を空中へ短距離打ち上げる（呪文威力が高いほど飛距離が伸びる）。$(li)マナ消費：10"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ガスト",
+      "text": "突風を放ち、対象を押し戻す。$(li)マナ消費：20"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "サンダーストライク",
+      "text": "対象の頭上に雷を落とす。$(li)マナ消費：30 $(li)射程：15"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "クラウドショット",
+      "text": "高ダメージの呪文の雲を撃ち出す。$(li)マナ消費：30"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "クリアリング・ブリーズ",
+      "text": "使用者が天候を晴れにできる。$(li)マナ消費：90"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "バキューム",
+      "text": "対象を素早く自分の方へ引き寄せる。$(li)マナ消費：50"
+    }
+  ]
+}

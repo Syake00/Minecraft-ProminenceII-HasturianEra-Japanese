@@ -1,0 +1,16 @@
+{
+  "name": "耳当て",
+  "icon": "enchanted:earmuffs",
+  "category": "enchanted:tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "耳当ては、悲鳴などの音を用いた敵の攻撃をある程度防いでくれる。マンドレイクやバンシーを相手にするなら、必須とも言えるだろう。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:earmuffs"
+    }
+  ],
+  "read_by_default": true
+}

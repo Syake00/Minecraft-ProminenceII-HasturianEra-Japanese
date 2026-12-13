@@ -1,0 +1,8 @@
+{
+  "unrestr_ench.config_screen.title": "制限なしエンチャント",
+  "unrestr_ench.config_screen.category.allowed": "許可する互換性",
+  "unrestr_ench.config_screen.category.restricted": "制限する互換性",
+  "unrestr_ench.config_screen.op_required": "\n§4§l警告：§r §cこれを編集するにはサーバーオペレーターである必要がある。§r",
+  "unrestr_ench.config_screen.allowed.description": "以下のエンチャントID §7（例：§6minecraft:sharpness§7）§fを、選択したエンチャントと§a併用可能§fにする。",
+  "unrestr_ench.config_screen.restricted.description": "以下のエンチャントID §7（例：§6minecraft:sharpness§7）§fを、選択したエンチャントと§c併用不可§fにする。§6デフォルトおよび許可する互換性のリスト§fより優先される。"
+}

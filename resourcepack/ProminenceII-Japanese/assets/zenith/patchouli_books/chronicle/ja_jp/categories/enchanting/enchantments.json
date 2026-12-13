@@ -1,0 +1,7 @@
+{
+  "name": "新たなエンチャント",
+  "description": "この項目の各エントリでは、このモジュールが追加する新たなエンチャントを1つずつ解説する。$(p)ほかのモジュールが追加するエンチャントは、ここでは扱わない。",
+  "icon": "minecraft:enchanted_book",
+  "flag": "zenith:enchanting",
+  "parent": "zenith:enchanting/enchanting"
+}

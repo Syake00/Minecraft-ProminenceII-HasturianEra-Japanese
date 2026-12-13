@@ -1,0 +1,13 @@
+{
+  "name": "騎乗のコツ",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:care",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "テイム済みのマウントに乗るには、まず鞍を装備させ、空の手で左クリックする。$(br2)飛行できるマウントは、連続してジャンプするよう指示すると、飛び立って高度を上げる。$(br2)水棲のマウントも同様に、泳いでいる間にジャンプを指示すると前方へダッシュする。"
+    }
+  ],
+  "sortnum": 2
+}

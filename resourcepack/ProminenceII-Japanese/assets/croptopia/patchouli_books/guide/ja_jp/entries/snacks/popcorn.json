@@ -1,0 +1,12 @@
+{
+  "name": "ポップコーン",
+  "icon": "croptopia:popcorn",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:popcorn_from_corn",
+      "text": "ポップコーンの作り方。"
+    }
+  ]
+}

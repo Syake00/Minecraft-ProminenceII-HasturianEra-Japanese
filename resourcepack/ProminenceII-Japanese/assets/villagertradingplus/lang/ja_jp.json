@@ -1,0 +1,4 @@
+{
+  "_comment_short_labels": "操作列またはカタログパネルが狭く、通常のラベルを表示できない場合（小さいGUIスケール）に使用。",
+  "condition.villagertradingplus.villager_type": "村人の種類：%s"
+}

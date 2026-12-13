@@ -1,0 +1,9 @@
+{
+  "fwaystones.gui.contains_subsequence": "部分列の文字で検索",
+  "fwaystones.gui.dimension_tooltip": "ディメンション：%s",
+  "fwaystones.config.tooltip.lock_search": "検索を自動選択しない",
+  "fwaystones.config.tooltip.unlock_search": "検索を自動選択する",
+  "fwaystones.config.tooltip.make_global": "ウェイストーンをグローバルにする",
+  "fwaystones.config.tooltip.make_non_global": "ウェイストーンを非グローバルにする",
+  "text.config.fwaystones/config.option.worldgen.unbreakable_generated_waystones": "生成されたウェイストーンを破壊不可にするか？"
+}

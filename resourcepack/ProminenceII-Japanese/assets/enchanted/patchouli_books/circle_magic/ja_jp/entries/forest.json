@@ -1,0 +1,17 @@
+{
+  "name": "森",
+  "icon": "minecraft:oak_sapling",
+  "category": "enchanted:world",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Forest",
+      "text": "詠唱中に円の内側へ落とした苗木を使い、円の周囲に木々の森を作り出す。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:forest"
+    }
+  ],
+  "read_by_default": true
+}

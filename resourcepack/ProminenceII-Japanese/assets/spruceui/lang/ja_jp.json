@@ -1,0 +1,12 @@
+{
+  "spruceui.reset": "リセット",
+  "spruceui.gui.unbind": "割り当て解除",
+  "spruceui.narrator.separator": "%s の区切り",
+  "spruceui.narration.toggle_switch": "切り替えスイッチ：%s、状態：%s",
+  "spruceui.options.generic": "%s: %s",
+  "spruceui.options.generic.fancy": "描画優先",
+  "spruceui.options.generic.fast": "処理優先",
+  "spruceui.options.generic.fastest": "最速",
+  "spruceui.options.generic.simple": "シンプル",
+  "spruceui.widget.separator": "区切り"
+}

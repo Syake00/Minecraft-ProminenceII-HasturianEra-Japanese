@@ -1,0 +1,31 @@
+{
+  "name": "大型蒸気ボイラー",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:large_steam_boiler",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/large_steam_boiler_asbl",
+      "text": "大型蒸気ボイラーは、小型の青銅や鋼のボイラーのアップグレード版だ。かまどの8倍の速さで燃料を消費するが、完全に加熱されると蒸気を256 mb/t生産する。"
+    },
+    {
+      "type": "text",
+      "text": "単一ブロック版とは違い、大型蒸気ボイラーでは、消費されなかった熱の80%が失われる。つまり、出力が最大を下回ると、消費した燃料あたりのエネルギー生産比率が大幅に低下する。これは、ボイラーを常に最大出力で使い続けない場合に起こる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/casing/bronze_plated_bricks_asbl",
+      "text": "必要になるメインのブロックは青銅メッキのレンガだが、青銅パイプ機械ケーシングと耐熱機械ケーシングも必要になる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/bronze/casing_pipe_asbl",
+      "recipe2": "modern_industrialization:electric_age/casing/heatproof_machine_casing_asbl"
+    },
+    {
+      "type": "text",
+      "text": "大型蒸気ボイラーは、耐熱機械ケーシングの層が1つと、青銅メッキのレンガの層が3つで構成される。$(br2)コントローラーは2層目（つまり青銅メッキのレンガの最初の層）に置く。$(br2)中央の2ブロックは青銅パイプ機械ケーシングにする。$(br2)ハッチは最下層に置く必要がある。"
+    }
+  ],
+  "sortnum": 103
+}

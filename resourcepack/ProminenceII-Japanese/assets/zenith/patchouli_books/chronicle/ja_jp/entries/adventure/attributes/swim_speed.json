@@ -1,0 +1,13 @@
+{
+  "name": "水泳速度",
+  "icon": "minecraft:kelp",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)水泳速度$()は、実際の泳ぐ速さへの補正だ。水泳速度が200%なら、2倍の速さで泳げる。$(p)ブーツにのみ付いている。"
+    }
+  ]
+}

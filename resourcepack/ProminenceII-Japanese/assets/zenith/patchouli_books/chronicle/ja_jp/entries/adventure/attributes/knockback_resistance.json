@@ -1,0 +1,13 @@
+{
+  "name": "ノックバック耐性",
+  "icon": "minecraft:shulker_shell",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)ノックバック耐性$()は、攻撃で吹き飛ばされることへの耐性だ。最大値では、ノックバックを完全に無効化する。$(p)通常は防具や盾が提供する。"
+    }
+  ]
+}

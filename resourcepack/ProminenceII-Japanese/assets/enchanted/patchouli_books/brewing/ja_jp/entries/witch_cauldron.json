@@ -1,0 +1,36 @@
+{
+  "name": "魔女の大釜",
+  "icon": "enchanted:witch_cauldron",
+  "category": "enchanted:cauldron",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔女の大釜は、魔術的な物質やカスタムの調合薬を作るための強化された大釜だ（開発中）。$(br2)沸かすには熱源の上に設置する必要があり、祭壇の力が必要になることもある。$(br2)大釜の熱や力が不足していると、調合薬は茶色くなって傷んでしまうため、取り除く必要がある。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:witch_cauldron",
+          "1": "minecraft:campfire[lit=true]"
+        },
+        "pattern": [
+          [
+            " 0 "
+          ],
+          [
+            " 1 "
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:anointing_paste",
+      "text": "塗布用ペーストを普通の大釜に使うと、魔女の大釜に変わる。$(br2)大釜に水を入れ、正しいアイテムを正しい順番で投入すれば、調合薬を作れる。"
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

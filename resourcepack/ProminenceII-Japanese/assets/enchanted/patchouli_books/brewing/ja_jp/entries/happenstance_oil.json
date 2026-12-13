@@ -1,0 +1,16 @@
+{
+  "name": "偶然のオイル",
+  "icon": "enchanted:happenstance_oil",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "偶然のオイルは、ウィッチが未来を見通せるようにすると言われ、そのため水晶玉の付与に使われる。$(br2)これを摂取すると、しばらくの間暗視を得られる。"
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/happenstance_oil"
+    }
+  ],
+  "read_by_default": true
+}

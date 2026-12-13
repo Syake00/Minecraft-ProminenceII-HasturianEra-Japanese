@@ -1,0 +1,18 @@
+{
+  "name": "フラッグ",
+  "icon": "ad_astra:blue_flag",
+  "sortnum": 1,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "フラッグ",
+      "item": "ad_astra:lime_flag",
+      "text": "フラッグは16色が揃った装飾ブロック。設置すると、デフォルトではフラッグの所有者の顔が表示される。右クリックしてGUIにURLを入力すれば、そのURLのカスタム画像を表示するよう設定でき、ネット上の画像をフラッグに映せる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:black_flag"
+    }
+  ]
+}

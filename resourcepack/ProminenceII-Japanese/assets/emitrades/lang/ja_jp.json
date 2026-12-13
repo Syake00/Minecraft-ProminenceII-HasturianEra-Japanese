@@ -1,0 +1,13 @@
+{
+  "emi.category.emitrades.villager_trades": "村人の取引",
+  "emi.emitrades.random_colored": "ランダムな色",
+  "emi.emitrades.random_structure": "ランダムな構造物",
+  "emi.emitrades.random_effect": "ランダムなステータス効果",
+  "emi.emitrades.enchantments.possible": "付与される可能性のあるエンチャント",
+  "emi.emitrades.profession.lvl.1": "新米",
+  "emi.emitrades.profession.lvl.2": "見習い",
+  "emi.emitrades.profession.lvl.3": "一人前",
+  "emi.emitrades.profession.lvl.4": "熟練者",
+  "emi.emitrades.profession.lvl.5": "達人",
+  "emi.emitrades.placeholder.wandering_trader": "行商人"
+}

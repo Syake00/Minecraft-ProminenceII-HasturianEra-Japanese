@@ -1,0 +1,13 @@
+{
+  "name": "成長の血清",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)成長の血清$()は、ハサミ用の名匠エンチャントだ。$(p)羊が50%の確率で即座に羊毛を生やし直す。"
+    }
+  ]
+}

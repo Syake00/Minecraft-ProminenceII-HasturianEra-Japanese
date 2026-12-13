@@ -1,0 +1,47 @@
+{
+  "name": "ダイアウルフ",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "現代のオオカミの祖先とされ、伝承では、荷馬ほどもある巨体が深い森の奥地に潜んでいるという。$(br2)昔は道に迷った旅人の前に現れ、安全な場所まで付き添ったという。$(br2)絶滅したとされるが、特に人里離れた地域の羊飼いたちは、放牧地近くの森で巨大な足跡を見つけることがあるという……"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:direwolf",
+      "title": "ダイアウルフ",
+      "text": "$(br)ダイアウルフ。",
+      "scale": 0.75,
+      "offset": 0.25,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:direwolf"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:direwolf"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:direwolf"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:direwolf"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:direwolf"
+    }
+  ]
+}

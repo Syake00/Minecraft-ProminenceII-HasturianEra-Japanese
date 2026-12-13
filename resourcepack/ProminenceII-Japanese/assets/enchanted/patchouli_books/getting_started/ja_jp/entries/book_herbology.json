@@ -1,0 +1,17 @@
+{
+  "name": "魔女術：薬草学",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔女は様々な魔法の植物や身近な植物を必要とする。その入手方法や特性は『魔女術：薬草学』に詳しく記されている。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_herbology"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 0
+}

@@ -1,0 +1,17 @@
+{
+  "name": "漁り屋",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)漁り屋$()は、剣用の名匠エンチャントだ。$(p)モブを倒したとき、レベルごとに2.5%の確率で戦利品を2回抽選する。$(p)成功すると、同じエンティティを2体倒したかのようになる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "このエンチャントは、$(8)ウィザー$()のようなボスを含むすべてのエンティティに有効だ。$(p)$(9)略奪$()とも重複する。"
+    }
+  ]
+}

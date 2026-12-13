@@ -1,0 +1,17 @@
+{
+  "name": "ウィッチクラフト：調合",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "調合はウィッチやウォーロックにとって不可欠な技術だが、この本で扱うには奥が深すぎる。クラフトレシピに示されている「ウィッチクラフト：調合」の本を参照してほしい。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_brewing"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 2
+}

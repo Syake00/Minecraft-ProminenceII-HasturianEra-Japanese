@@ -1,0 +1,16 @@
+{
+  "name": "柳細工の束",
+  "icon": "enchanted:wicker_bundle",
+  "category": "enchanted:crafting_materials",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "苗木を束ねると、柳細工の束を作れる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:wicker_bundle"
+    }
+  ],
+  "read_by_default": true
+}

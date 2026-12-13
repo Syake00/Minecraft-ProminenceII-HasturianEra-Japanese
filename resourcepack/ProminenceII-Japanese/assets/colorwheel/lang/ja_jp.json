@@ -1,0 +1,23 @@
+{
+  "colorwheel.fallback_mode": "フォールバックモード",
+  "colorwheel.fallback_mode.enable": "フォールバックモードを有効化",
+  "colorwheel.alert.incompatible_pack": "シェーダーパック%1$sは正常に動作しない可能性がある",
+  "colorwheel.alert.incompatible_pack.patch_available": "代わりにシェーダーパックのメニューで%1$sを選択することをおすすめする",
+  "colorwheel.alert.incompatible_pack.warning": "このシェーダーパックはMODに対応していない。表示の不具合やその他のグラフィックの問題が発生する可能性がある。\n問題が発生した場合は、シェーダーパックの開発者への連絡を検討してほしい。",
+  "colorwheel.alert.incompatible_pack.disable": "この警告を非表示にする",
+  "colorwheel.alert.broken_pack": "現在のシェーダーパックには壊れたシェーダーが含まれている。グラフィックの問題に注意",
+  "colorwheel.alert.broken_pack.disable": "この警告を非表示にする",
+  "command.colorwheel.alert_incompatible_pack.get.on": "非互換シェーダーパックの警告は有効",
+  "command.colorwheel.alert_incompatible_pack.get.off": "非互換シェーダーパックの警告は無効",
+  "command.colorwheel.alert_incompatible_pack.set.on": "非互換シェーダーパックの警告を有効化した",
+  "command.colorwheel.alert_incompatible_pack.set.off": "非互換シェーダーパックの警告を無効化した",
+  "command.colorwheel.alert_broken_pack.get.on": "破損シェーダーパックの警告は有効",
+  "command.colorwheel.alert_broken_pack.get.off": "破損シェーダーパックの警告は無効",
+  "command.colorwheel.alert_broken_pack.set.on": "破損シェーダーパックの警告を有効化した",
+  "command.colorwheel.alert_broken_pack.set.off": "破損シェーダーパックの警告を無効化した",
+  "command.colorwheel.fallback_mode.get.on": "フォールバックモードは有効",
+  "command.colorwheel.fallback_mode.get.off": "フォールバックモードは無効",
+  "command.colorwheel.fallback_mode.set.on": "フォールバックモードを有効化した。ここから先は危険だ！",
+  "command.colorwheel.fallback_mode.set.off": "フォールバックモードを無効化した",
+  "colorwheel.click_here": "ここをクリック"
+}

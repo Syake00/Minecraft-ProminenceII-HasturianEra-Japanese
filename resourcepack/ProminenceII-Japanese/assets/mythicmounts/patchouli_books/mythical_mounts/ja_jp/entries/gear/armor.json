@@ -1,0 +1,13 @@
+{
+  "name": "防具",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:gear",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "戦闘用のマウントには、防御力を高めるために防具を装備できる。$(br2)標準的な馬鎧のほとんどは、伝説の生き物に合わせて使用できる。"
+    }
+  ],
+  "sortnum": 1
+}

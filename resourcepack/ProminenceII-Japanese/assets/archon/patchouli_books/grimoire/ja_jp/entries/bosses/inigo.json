@@ -1,0 +1,17 @@
+{
+  "name": "イニゴ",
+  "icon": "archon:charred_eye",
+  "category": "archon:bosses",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "イニゴは高威力のレーザーを放つ炎のボスだ。倒すと焦げた目をドロップする。召喚に必要なアイテムは次のページにある。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "archon:inigo",
+      "text": "マグマクリーム、ブレイズパウダー、ファイアエッセンス2個"
+    }
+  ]
+}

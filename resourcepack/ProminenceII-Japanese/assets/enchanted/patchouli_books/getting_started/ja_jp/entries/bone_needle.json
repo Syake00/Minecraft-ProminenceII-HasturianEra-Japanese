@@ -1,0 +1,16 @@
+{
+  "name": "骨の針",
+  "icon": "enchanted:bone_needle",
+  "category": "enchanted:crafting_materials",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "骨の針は、他の多くの便利な道具を作るのに使われる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:bone_needle"
+    }
+  ],
+  "read_by_default": true
+}

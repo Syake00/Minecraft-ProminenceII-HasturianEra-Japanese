@@ -1,0 +1,6 @@
+{
+  "text.cloth-config.disabled_tooltip": "無効（要件を満たしていません）",
+  "text.cloth-config.testing.1": "あなたはMod開発者で %1$s を使いたいですか？%2$s で始め方を確認しましょう。%3$s こともできます。",
+  "text.cloth-config.testing.2": "Cloth Config Wiki",
+  "text.cloth-config.testing.3": "特に理由もなくMinecraftのオプションファイルを開くにはここをクリック"
+}

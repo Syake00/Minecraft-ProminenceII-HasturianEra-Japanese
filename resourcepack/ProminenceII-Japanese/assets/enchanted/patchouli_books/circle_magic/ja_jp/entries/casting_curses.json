@@ -1,0 +1,24 @@
+{
+  "name": "呪いの執行",
+  "icon": "minecraft:wither_rose",
+  "category": "enchanted:curses",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Casting Curses",
+      "text": "呪いの本質は他の魔法円と変わらないが、呪いの強さは術者の技量によって高まる。猫の使い魔を連れたウィッチやウォーロック、あるいは魔女集会（コヴン）と共に儀式を行う者は、より巧みに他者を呪える。"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Removing Curses",
+      "text": "呪われた者から呪いを解く方法は、適切な呪い解除の儀式を行うか、像を通じて女神の神意にすがるしか知られていない。"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Mitigating Curses",
+      "text": "魔女狩人の着る衣服は、呪いによる効果のほとんどを軽減することが知られている。"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 1
+}

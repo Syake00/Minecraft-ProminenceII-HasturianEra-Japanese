@@ -1,0 +1,13 @@
+{
+  "name": "マウントへの指示",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:care",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "乗り手と絆を結ぶと、マウントは基本的な指示を理解して従うようになる。$(br2)召喚の杖などの指示用アイテムでマウントを右クリックすると、おすわり、うろうろ、飼い主についてくる、の状態を切り替えられる。$(br2)注意:マウントに自分についてくるよう指示できるのは、その飼い主だけだ。"
+    }
+  ],
+  "sortnum": 1
+}

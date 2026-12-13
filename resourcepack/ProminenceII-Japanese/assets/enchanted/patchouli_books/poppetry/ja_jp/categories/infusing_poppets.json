@@ -1,0 +1,7 @@
+{
+  "name": "ポペットの付与",
+  "description": "このセクションでは、基本のポペットに使えるあらゆるアップグレードと、その効果について記す。",
+  "icon": "enchanted:infused_fire_poppet",
+  "sortnum": 1,
+  "flag": "mod:prominence_disabled_content"
+}

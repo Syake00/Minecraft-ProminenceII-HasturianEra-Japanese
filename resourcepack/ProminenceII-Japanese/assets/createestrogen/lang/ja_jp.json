@@ -1,0 +1,18 @@
+{
+  "block.createestrogen.centrifuge": "遠心分離機",
+  "block.createestrogen.moth_seat": "ローズィーメープルモスのシート",
+  "create.tooltip.speedRequirement.max": "最大",
+  "createestrogen.ponder.basic.header": "遠心分離機の使い方",
+  "createestrogen.ponder.basic.text_1": "遠心分離機自体にはインベントリがない。動作させるには、周囲に液体コンテナを設置する必要がある！",
+  "createestrogen.ponder.basic.text_2": "液体は下から入力できる",
+  "createestrogen.ponder.basic.text_3": "そして上から出力できる",
+  "createestrogen.ponder.intro.header": "遠心分離機の動作条件",
+  "createestrogen.ponder.intro.text_1": "遠心分離機を動かすには最大速度（256 RPM）が必要だ！",
+  "createestrogen.recipe.centrifuging": "遠心分離",
+  "emi.category.createestrogen.centrifuging": "遠心分離",
+  "item.createestrogen.incomplete_estrogen_patches": "未完成のエストロゲンパッチ",
+  "item.createestrogen.incomplete_uwu": "未完成のUwU",
+  "item.createestrogen.package": "エストロゲン錠の小包",
+  "item.createestrogen.used_filter": "使用済みフィルター",
+  "itemGroup.createestrogen.createestrogen": "Create: Estrogen"
+}

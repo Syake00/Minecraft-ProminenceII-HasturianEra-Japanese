@@ -1,0 +1,16 @@
+{
+  "name": "ネザーウォート",
+  "icon": "minecraft:nether_wart",
+  "category": "enchanted:cauldron",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高価ではあるが、通常の手段でネザーウォートが見つからないウィッチは、大釜でネザーウォートを合成できる。$(br2)高価なうえに効率も悪いため、おすすめはしない。"
+    },
+    {
+      "type": "enchanted:cauldron_recipe",
+      "recipe": "enchanted:witch_cauldron/nether_wart"
+    }
+  ],
+  "read_by_default": true
+}

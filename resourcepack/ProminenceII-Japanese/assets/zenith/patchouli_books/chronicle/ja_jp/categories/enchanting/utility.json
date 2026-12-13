@@ -1,0 +1,7 @@
+{
+  "name": "ユーティリティアイテム",
+  "description": "この項目では、エンチャントを楽にするためのさまざまな道具を解説する。",
+  "icon": "zenith:library",
+  "flag": "zenith:enchanting",
+  "parent": "zenith:enchanting/enchanting"
+}

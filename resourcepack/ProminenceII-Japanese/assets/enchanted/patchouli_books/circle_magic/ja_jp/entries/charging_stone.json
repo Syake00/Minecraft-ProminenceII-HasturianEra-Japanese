@@ -1,0 +1,17 @@
+{
+  "name": "調律された石",
+  "icon": "enchanted:attuned_stone_charged",
+  "category": "enchanted:charging",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Attuned Stone",
+      "text": "力を集めて、調律された石に魔力を込めよう。この石は、祭壇の代用にしたり、魔術的な物品を作ったりと、さまざまな用途に使える。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:charging_stone"
+    }
+  ],
+  "read_by_default": true
+}

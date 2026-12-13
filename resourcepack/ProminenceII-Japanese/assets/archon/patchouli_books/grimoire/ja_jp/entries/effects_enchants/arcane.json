@@ -1,0 +1,12 @@
+{
+  "name": "アルカンエンチャント",
+  "icon": "minecraft:enchanted_book",
+  "category": "archon:effects_enchants",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "アルカンエンチャントは、エンチャントのレベルごとに武器のマナ消費を$(#2895CB)10%$()減少させる（例：アルカンIIなら20%）。チャネラーや$(l:archon:necromancy/undead_staff)アンデッドの杖$()などの特殊なアイテムには付与できない。アルカンは$(l:archon:world/wizard)ウィザード$()、司書の村人、またはエンチャントテーブルから入手できる。"
+    }
+  ]
+}

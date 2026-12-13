@@ -1,0 +1,30 @@
+{
+  "name": "ハーベスター",
+  "icon": "archon:warping_harvester",
+  "category": "archon:misc",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ハーベスターは通常の武器として機能するが、ドロップ品にボーナスが付く。ハーベスターの各属性は、その属性に関連するモブからのドロップ品を与える。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)ロッキーハーベスター：ゾンビ -> 腐った肉、スケルトン -> 骨、スライム -> スライムボール$(li)ワーピングハーベスター：エンダーマン -> エンダーパール、シュルカー -> シュルカーの殻、エンダーマイト -> 黒曜石$(li)フレイミングハーベスター：ブレイズ -> ブレイズロッド、マグマキューブ -> マグマクリーム、ゾンビピグリン -> 金インゴット$(li)ブリージーハーベスター：ガスト -> ガストの涙、ファントム -> ファントムの皮膜、ヴェックス -> エメラルド$(li)ソーキングハーベスター：イカ -> イカスミ、ドラウンド -> 銅インゴット、ガーディアン -> プリズマリンの欠片"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:rocky_harvester",
+      "recipe2": "archon:warping_harvester"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:flaming_harvester",
+      "recipe2": "archon:breezy_harvester"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:soaking_harvester"
+    }
+  ]
+}

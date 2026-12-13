@@ -1,0 +1,12 @@
+{
+  "name": "麺",
+  "icon": "croptopia:noodle",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:noodle",
+      "text": "麺のレシピ。"
+    }
+  ]
+}

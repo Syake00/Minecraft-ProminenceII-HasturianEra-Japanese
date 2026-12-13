@@ -1,0 +1,13 @@
+{
+  "name": "自然の祝福",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)自然の祝福$()は、クワ用のエンチャントだ。$(p)耐久値を消費して、クワを骨粉のように使える。$(p)エンチャントレベルが高いほど、耐久値の消費が減る。"
+    }
+  ]
+}

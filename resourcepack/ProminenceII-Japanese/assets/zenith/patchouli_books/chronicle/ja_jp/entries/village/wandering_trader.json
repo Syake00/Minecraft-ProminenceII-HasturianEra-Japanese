@@ -1,0 +1,21 @@
+{
+  "name": "行商人",
+  "icon": "minecraft:emerald",
+  "category": "zenith:village/village",
+  "flag": "zenith:village",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "芝生の上に突然現れる、あの怪しげな商人に会ったことはあるだろうか？$(p)彼らは$(9)行商人$()と呼ばれる。$(p)普段は、ガラクタ同然の品しか売っていない。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "しかしZenithでは、取引リストに大量の新しい品が加わり、関わる価値のある存在になっている。$(p)$(9)ビーコン$()や$(9)不死のトーテム$()、高度にエンチャントされたダイヤモンドの装備などが取引に含まれる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Zenithは行商人の出現率も向上させ、地表だけでなく地下にも出現できるようにする。"
+    }
+  ]
+}

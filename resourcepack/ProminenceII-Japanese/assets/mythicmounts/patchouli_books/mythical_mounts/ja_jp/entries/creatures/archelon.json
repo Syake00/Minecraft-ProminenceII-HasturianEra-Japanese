@@ -1,0 +1,47 @@
+{
+  "name": "アルケロン",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "太古の存在であるこの海ガメは、原初の海の深みを巡り、カルシウムに富む無脊椎動物を探し求めていた。$(br2)その甲羅は極めて頑丈で、古の世界の海を巡回していた巨大な海洋捕食者と渡り合わねばならなかった時代の名残である。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:archelon",
+      "title": "アルケロン",
+      "text": "$(o)作者より:第1回Patreonモブ投票の優勝作品。投稿者は$(l)@Zura!",
+      "scale": 0.65,
+      "offset": 0,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:archelon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:archelon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:archelon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:archelon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:archelon"
+    }
+  ]
+}

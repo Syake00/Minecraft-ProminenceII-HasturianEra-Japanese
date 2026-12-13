@@ -1,0 +1,13 @@
+{
+  "name": "冷気ダメージ",
+  "icon": "minecraft:blue_ice",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)冷気ダメージ$()は、近接攻撃に加わる追加の魔法ダメージだ。ダメージの強さに応じた鈍足も与える。$(p)近接武器に付いている。"
+    }
+  ]
+}

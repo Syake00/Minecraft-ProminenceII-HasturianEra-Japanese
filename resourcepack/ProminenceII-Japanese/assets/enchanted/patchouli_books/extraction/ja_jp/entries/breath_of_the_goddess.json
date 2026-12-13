@@ -1,0 +1,18 @@
+{
+  "name": "女神の息吹",
+  "icon": "enchanted:breath_of_the_goddess",
+  "category": "enchanted:collecting_fumes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "カバノキは癒やしと守護の木だ。銀色に輝く外見から「森の白き貴婦人」と呼ばれることがあり、女神ブリギッドと結びつけられている。"
+    },
+    {
+      "type": "enchanted:witch_oven_recipe_single",
+      "recipe": "enchanted:byproduct/breath_of_the_goddess_birch_sapling",
+      "itemIn": "minecraft:birch_sapling",
+      "resultItem": "enchanted:wood_ash"
+    }
+  ],
+  "read_by_default": true
+}

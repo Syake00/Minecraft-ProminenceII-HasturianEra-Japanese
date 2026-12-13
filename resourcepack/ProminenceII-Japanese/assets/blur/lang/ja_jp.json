@@ -1,0 +1,15 @@
+{
+  "blur.midnightconfig.title": "ぼかし設定",
+  "blur.midnightconfig.category.style": "スタイル",
+  "blur.midnightconfig.category.screens": "画面",
+  "blur.midnightconfig.blurExclusions": "ぼかしの除外対象",
+  "blur.midnightconfig.fadeTimeMillis": "フェード時間（ミリ秒）",
+  "blur.midnightconfig.fadeOutTimeMillis": "フェードアウト時間（ミリ秒）",
+  "blur.midnightconfig.ease": "イージングアニメーション",
+  "blur.midnightconfig.radius": "半径",
+  "blur.midnightconfig.gradientStart": "グラデーション開始色",
+  "blur.midnightconfig.gradientEnd": "グラデーション終了色",
+  "blur.midnightconfig.gradientStartAlpha": "グラデーション開始アルファ値",
+  "blur.midnightconfig.gradientEndAlpha": "グラデーション終了アルファ値",
+  "blur.midnightconfig.showScreenTitle": "画面タイトルをログに記録"
+}

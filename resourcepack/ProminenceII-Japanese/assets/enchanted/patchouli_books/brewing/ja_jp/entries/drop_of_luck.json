@@ -1,0 +1,16 @@
+{
+  "name": "幸運の雫",
+  "icon": "enchanted:drop_of_luck",
+  "category": "enchanted:cauldron",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "幸運の雫は、飲んだ者の幸運を高める液体で、儀式や魔術的な物品の作成にも使える。主な用途は調合薬だ。"
+    },
+    {
+      "type": "enchanted:cauldron_recipe",
+      "recipe": "enchanted:witch_cauldron/drop_of_luck"
+    }
+  ],
+  "read_by_default": true
+}

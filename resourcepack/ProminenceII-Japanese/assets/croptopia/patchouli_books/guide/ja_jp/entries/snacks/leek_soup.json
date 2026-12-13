@@ -1,0 +1,12 @@
+{
+  "name": "リーキスープ",
+  "icon": "croptopia:leek_soup",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:leek_soup",
+      "text": "リーキスープの作り方。"
+    }
+  ]
+}

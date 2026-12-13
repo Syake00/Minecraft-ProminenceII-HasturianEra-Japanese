@@ -1,0 +1,19 @@
+{
+  "name": "採掘速度上昇",
+  "icon": "minecraft:textures/mob_effect/haste.png",
+  "category": "zenith:potion/recipes",
+  "flag": "zenith:potion",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)採掘速度上昇$()は、バニラではレシピのない、もう1つの有用な効果だ。$(p)1レベルにつき採掘速度が+20%される。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "醸造レシピ",
+      "item": "minecraft:mushroom_stew",
+      "text": "このポーションは、奇妙なポーションとキノコシチューでクラフトできる。$(p)通常の材料で、効果時間の延長、効果の強化、スプラッシュポーション化が可能だ。"
+    }
+  ]
+}

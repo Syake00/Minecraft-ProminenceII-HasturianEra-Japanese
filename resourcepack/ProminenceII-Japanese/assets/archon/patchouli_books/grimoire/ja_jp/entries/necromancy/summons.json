@@ -1,0 +1,37 @@
+{
+  "name": "召喚",
+  "icon": "archon:textures/gui/book/skelt_head.png",
+  "category": "archon:necromancy",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "次のページでは、$(l:archon:necromancy/undead_staff)アンデッドの杖$()で作り出せるすべての召喚を一覧にしている。「基本持続時間」は、ソウルパワーが0のときに召喚が持続する秒数を表す。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "猟犬の群れ",
+      "text": "怒れる5匹のオオカミの群れを召喚し、共に戦わせる。基本持続時間：20"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "タイタン",
+      "text": "高速で動き、強烈な攻撃を放つゴーレム「タイタン」を召喚する。基本持続時間：25"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "双子の騎士",
+      "text": "ランダムにエンチャントされた剣と盾を持つアンデッドの騎士を2体召喚する。基本持続時間：20"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "銀の群れ",
+      "text": "敵に襲いかかる、生命力を吸い取るシルバーフィッシュの群れを召喚する。基本持続時間：10"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "アーチャー",
+      "text": "ソウルパワーでダメージが増加する強力な炎の弓を持つアンデッドのアーチャーを召喚する。基本持続時間：15"
+    }
+  ]
+}

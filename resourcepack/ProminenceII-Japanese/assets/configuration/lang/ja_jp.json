@@ -1,0 +1,23 @@
+{
+  "text.configuration.value.true": "True",
+  "text.configuration.value.false": "False",
+  "text.configuration.value.edit": "編集",
+  "text.configuration.value.back": "戻る",
+  "text.configuration.value.revert.default": "デフォルト設定を使用",
+  "text.configuration.value.revert.default.dialog": "設定をデフォルト値に戻してもよろしいですか？",
+  "text.configuration.value.revert.changes": "変更をロールバック",
+  "text.configuration.value.revert.changes.dialog": "現在行った変更を破棄してもよろしいですか？",
+  "text.configuration.value.add_element": "要素を追加",
+  "text.configuration.screen.select_config": "設定を選択",
+  "text.configuration.screen.dialog.confirm": "確認",
+  "text.configuration.screen.dialog.cancel": "キャンセル",
+  "text.configuration.screen.color_dialog": "色を選択",
+  "text.configuration.screen.color.red": "赤: %s",
+  "text.configuration.screen.color.green": "緑: %s",
+  "text.configuration.screen.color.blue": "青: %s",
+  "text.configuration.screen.color.alpha": "アルファ: %s",
+  "text.configuration.error.character_value_empty": "文字欄を空にすることはできません！",
+  "text.configuration.error.nan": "値「%s」は有効な数値ではありません！",
+  "text.configuration.error.num_bounds": "値「%s」は範囲 <%s;%s> に含まれていません！",
+  "text.configuration.error.pattern_mismatch": "値「%s」はパターン \\%s\\ に一致しません！"
+}

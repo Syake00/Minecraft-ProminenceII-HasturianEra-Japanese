@@ -1,0 +1,12 @@
+{
+  "name": "ソース付きポテトチップス",
+  "icon": "croptopia:saucy_chips",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:saucy_chips",
+      "text": "ディップやソースを添えたポテトチップスの作り方。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ほうきの付与",
+  "icon": "enchanted:enchanted_broomstick",
+  "category": "enchanted:infusion",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Broom Infusion",
+      "text": "普通のほうきに飛行の力を宿し、ウィッチやウォーロックが乗れるようにする。$(br2)初期の操作は WASD、Space/左Ctrl、C/V。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:infusion_broom"
+    }
+  ],
+  "read_by_default": true
+}

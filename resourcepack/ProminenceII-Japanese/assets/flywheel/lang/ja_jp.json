@@ -1,0 +1,14 @@
+{
+  "argument.flywheel_backend.id.unknown": "不明なバックエンド「%s」",
+  "command.flywheel.backend.get": "現在のFlywheelバックエンドは「%s」",
+  "command.flywheel.backend.set": "Flywheelバックエンドを「%s」に設定した",
+  "command.flywheel.backend.set.unavailable": "指定されたバックエンド「%s」は利用できない",
+  "command.flywheel.limit_updates.get.off": "更新制限は現在無効",
+  "command.flywheel.limit_updates.get.on": "更新制限は現在有効",
+  "command.flywheel.limit_updates.set.off": "更新制限を無効にした",
+  "command.flywheel.limit_updates.set.on": "更新制限を有効にした",
+  "command.flywheel.use_light_directions.get.off": "ライト方向を使用していない",
+  "command.flywheel.use_light_directions.get.on": "ライト方向を使用している",
+  "command.flywheel.use_light_directions.set.off": "ライト方向をオフに設定した",
+  "command.flywheel.use_light_directions.set.on": "ライト方向をオンに設定した"
+}

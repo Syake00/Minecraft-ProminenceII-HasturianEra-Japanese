@@ -1,0 +1,25 @@
+{
+  "name": "キノコ",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "赤と茶色のキノコは、珍しいキノコ島で見つかり、普段はおとなしい。ときどき、キノコをうんちとして出す"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:red_fungus"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:brown_fungus"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

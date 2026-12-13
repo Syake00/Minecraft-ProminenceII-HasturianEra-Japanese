@@ -1,0 +1,7 @@
+{
+  "name": "金床",
+  "description": "この項目では、金床に関するあらゆる変更を解説する。$(p)金床はエンチャントできるようになり、レベルの上限がなくなり、鉄ブロックで（金床上で）修理できるようになった。",
+  "icon": "minecraft:anvil",
+  "flag": "zenith:enchanting",
+  "parent": "zenith:enchanting/enchanting"
+}

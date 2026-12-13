@@ -1,0 +1,18 @@
+{
+  "name": "検知",
+  "icon": "ad_astra:oxygen_sensor",
+  "sortnum": 7,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "酸素センサー",
+      "item": "ad_astra:oxygen_sensor",
+      "text": "酸素センサーは、酸素を検知するとレッドストーン信号を出力するブロック。Shift＋右クリックで信号を反転できる。名前に反して、レンチで右クリックすれば検知の種類も変更できる。酸素、安全な温度、通常の重力を検知するよう設定可能だ。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:oxygen_sensor"
+    }
+  ]
+}

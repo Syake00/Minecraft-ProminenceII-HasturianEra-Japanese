@@ -1,0 +1,47 @@
+{
+  "name": "アセンシア",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "俊敏で捉えどころのないこのヒョウに似たネコ科の獣は、切り立った壁面を登り、何も知らない獲物の上に飛び降りる。$(br2)野生のアセンシアは擬態の達人で、その能力で獲物にも侵入者にも気づかれずに身を潜める。$(br2)単独で暮らす性質だが、信頼を得られればとても甘えん坊になる。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:acencia",
+      "title": "アセンシア",
+      "text": "$(o)作者より:第1回コミュニティ投票モブの優勝作品。投稿者は$(l)@God!",
+      "scale": 0.75,
+      "offset": 0.1,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:acencia"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:acencia"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:acencia"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:acencia"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:acencia"
+    }
+  ]
+}

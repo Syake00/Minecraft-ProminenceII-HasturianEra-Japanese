@@ -1,0 +1,17 @@
+{
+  "name": "鉱夫の熱意",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(5)鉱夫の熱意$()は、すべての道具に付けられる歪んだエンチャントだ。$(p)ブロックを非常に素早く壊せるが、瞬間的に壊れることはない。$(p)$(9)効率強化$()とは排他だ。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "速度に上限はあるものの、レベルごとの上昇幅は$(9)効率強化$()よりはるかに高い。$(p)そのため、基本速度の遅い道具に最適だ。"
+    }
+  ]
+}

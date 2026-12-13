@@ -1,0 +1,12 @@
+{
+  "name": "魂の書",
+  "icon": "archon:hound_pack_soul_tome",
+  "category": "archon:necromancy",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魂の書は、アンデッドの杖に召喚を追加するための鍵だ。ピグリンの砦やエンシェントシティのチェストから見つかることがあり、$(l:archon:world/wither_tombs)ウィザーの墓$()では確実に見つかる。作業台でアンデッドの杖と組み合わせると、その召喚が杖に追加される。"
+    }
+  ]
+}

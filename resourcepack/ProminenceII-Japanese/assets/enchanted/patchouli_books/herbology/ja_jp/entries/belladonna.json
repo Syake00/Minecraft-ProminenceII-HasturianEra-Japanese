@@ -1,0 +1,29 @@
+{
+  "name": "ベラドンナの花",
+  "icon": "enchanted:textures/item/belladonna_flower.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "アトロパ・ベラドンナ、通称デッドリー・ナイトシェードは、ナス科に属する有毒植物だ。$(br2)この植物の葉と実は人間にとって極めて有毒なため、取り扱いには注意が必要だ。$(br2)$(bold)入手方法：$()$(br)背の高い草からドロップする"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:belladonna[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

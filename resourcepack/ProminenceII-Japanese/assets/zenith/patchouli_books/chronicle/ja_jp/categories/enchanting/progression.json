@@ -1,0 +1,8 @@
+{
+  "name": "レベルの進行",
+  "description": "この項目では、エンチャントテーブルを強化する方法の概要を解説する。",
+  "icon": "zenith:dormant_deepshelf",
+  "flag": "zenith:enchanting",
+  "parent": "zenith:enchanting/enchanting",
+  "sortnum": -1
+}

@@ -1,0 +1,19 @@
+{
+  "name": "工業用ランプ",
+  "icon": "ad_astra:lime_industrial_lamp",
+  "sortnum": 2,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "工業用ランプ",
+      "item": "ad_astra:small_blue_industrial_lamp",
+      "text": "工業用ランプは16色すべてがあり、小型と大型の2サイズが存在する。デフォルトではすべて通常の白い光を放つが、$(l:https://modrinth.com/mod/shimmer!)Shimmer$(/l)を導入していれば、それぞれの色の光を放つ。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:magenta_industrial_lamp",
+      "recipe2": "ad_astra:small_red_industrial_lamp"
+    }
+  ]
+}

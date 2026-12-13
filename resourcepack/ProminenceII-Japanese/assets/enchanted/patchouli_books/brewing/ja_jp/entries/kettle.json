@@ -1,0 +1,37 @@
+{
+  "name": "ケトル",
+  "icon": "enchanted:kettle",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ケトルは魔女の大釜に似た調合器具の一種で、主に煎じ薬を作るために使うが、他の用途もある。$(br2)ケトルの動作には祭壇の力と十分な熱源が必要だ。$(br2)力や熱が不足すると調合薬は傷んでしまうため、ケトルを再び使う前に取り除く必要がある。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:kettle[type=2,facing=east]",
+          "1": "minecraft:campfire[lit=true]",
+          "f": "minecraft:cobblestone_wall"
+        },
+        "pattern": [
+          [
+            "f0f"
+          ],
+          [
+            "f1f"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:kettle",
+      "text": "水を入れたケトルに、正しいアイテムを正しい順番で投げ入れると、調合薬や煎じ薬を作れる。完成した調合薬は、空のガラス瓶で回収できる。"
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

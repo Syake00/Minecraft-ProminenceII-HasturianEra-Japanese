@@ -1,0 +1,47 @@
+{
+  "name": "ナイトメア",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ネザーの平原に生息するこの燃え盛る牡馬は、溶岩湖の表面を駆け抜け、スケルトンを追う姿が見られる。$(br2)深い魔力を宿した生き物で、生まれつきソウルスピードのエンチャントの加護を受けており、火とウィザー効果にも耐性がある。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:nightmare",
+      "title": "グリフォン",
+      "text": "$(br)ナイトメア。",
+      "scale": 0.75,
+      "offset": 0.4,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:nightmare"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:nightmare"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:nightmare"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:nightmare"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:nightmare"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "杖",
+  "icon": "archon:water_wand",
+  "category": "archon:spells",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "杖は呪文を唱えるための中核となる道具だ。杖は、その属性に一致する呪文しか唱えられない。杖を使うには、少なくとも1つの呪文を習得している必要がある。シフト＋右クリックで呪文を切り替えられる。現在の呪文とそのマナ消費は、杖のツールチップに表示される。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:fire_wand",
+      "recipe2": "archon:water_wand"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:earth_wand",
+      "recipe2": "archon:sky_wand"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:end_wand"
+    }
+  ]
+}

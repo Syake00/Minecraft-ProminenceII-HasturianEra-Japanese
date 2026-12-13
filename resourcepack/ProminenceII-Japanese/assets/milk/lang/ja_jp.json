@@ -1,0 +1,9 @@
+{
+  "block.milk.milk_cauldron": "牛乳の大釜",
+  "item.milk.milk_bottle": "牛乳のポーション",
+  "item.milk.splash_milk_bottle": "牛乳のスプラッシュポーション",
+  "item.milk.lingering_milk_bottle": "牛乳の残留ポーション",
+  "block.milk.milk_fluid_block": "ミルク",
+  "fluid.milk.still_milk": "ミルク",
+  "fluid.milk.flowing_milk": "ミルク"
+}

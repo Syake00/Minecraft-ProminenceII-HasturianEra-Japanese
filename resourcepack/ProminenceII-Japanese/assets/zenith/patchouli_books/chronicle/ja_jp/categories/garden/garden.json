@@ -1,0 +1,6 @@
+{
+  "name": "ガーデンモジュール",
+  "description": "ガーデンモジュールは、植物にまつわるさまざまな細かな点を変更する。",
+  "icon": "minecraft:sugar_cane",
+  "flag": "zenith:garden"
+}

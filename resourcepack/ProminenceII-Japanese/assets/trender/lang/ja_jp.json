@@ -1,0 +1,13 @@
+{
+  "text.trender.name": "Trender",
+  "text.trender.tab.general_options": "オプション",
+  "text.trender.style": "UIスタイル",
+  "text.trender.style.tooltip": "tr7zw製のすべてのMODのUIスタイルを変更する。",
+  "text.trender.style.MODERN": "モダン",
+  "text.trender.style.MODERN_DARK": "モダンダーク",
+  "text.trender.style.VANILLA_OLD": "旧バニラ",
+  "text.trender.style.VANILLA_MODERN": "モダンバニラ",
+  "text.trender.sendstacktraces": "スタックトレースを送信",
+  "text.trender.sendstacktraces.tooltip": "有効にすると、ログやゲームのクラッシュに含まれるtr7zw製MODに関するスタックトレースが、バグ修正を早めるためにSentry（Sentry.io）経由でMOD作者へ送信される。個人情報は収集も送信もされない。（有効にした後はゲームを再起動すること）",
+  "modmenu.descriptionTranslation.trender": "CottonMC LibGuiをベースにした、複数バージョン対応のレンダリングライブラリ"
+}

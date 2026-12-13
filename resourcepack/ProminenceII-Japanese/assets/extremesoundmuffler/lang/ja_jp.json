@@ -1,0 +1,8 @@
+{
+  "log.warn.loadAnchorList": "ESM: アンカーリストが見つかりません。空のアンカーリストを作成します",
+  "log.error.loadAnchorList": "ESM: アンカーリストの読み込みエラー:\\n %s",
+  "log.error.saveAnchorList": "ESM: アンカーリストの保存エラー\\n %s",
+  "log.warn.loadMuffledList": "ESM: ミュートリストが見つかりません。空のミュートリストを作成します",
+  "log.error.loadMuffledList": "ESM: ミュートした音のリストの読み込みエラー:\\n %s",
+  "log.error.saveMuffledList": "ESM: ミュートした音のリストの保存エラー\\n %s"
+}

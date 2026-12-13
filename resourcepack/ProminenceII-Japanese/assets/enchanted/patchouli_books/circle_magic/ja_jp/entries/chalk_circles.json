@@ -1,0 +1,17 @@
+{
+  "name": "儀式の執行",
+  "icon": "enchanted:textures/block/glyph_gold.png",
+  "category": "enchanted:performing_rites",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "儀式を行うには、まず正しいチョークの円を構築する必要がある。儀式には、儀式のチョーク、地獄のチョーク、異界のチョークの3種類が使われ、金のチョークで描いたハートのグリフの周囲に配置する。$(br2)各儀式には、祭壇からの適量の力と焦点アイテムが必要で、これは図に示されている。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:charging_stone"
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

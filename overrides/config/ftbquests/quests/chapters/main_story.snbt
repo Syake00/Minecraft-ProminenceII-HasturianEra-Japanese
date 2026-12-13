@@ -1,0 +1,2242 @@
+{
+	autofocus_id: "103203350DABF6BB"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "main_story"
+	group: "3DBADFFDA1FDAD84"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "eldritch_end:textures/icon/corruption.png"
+		}
+	}
+	id: "33AB3D787DE6F0E5"
+	images: [
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "minecraft:block/campfire_fire"
+			rotation: 0.0d
+			width: 2.5d
+			x: -12.240476190476194d
+			y: 1.928571428571452d
+		}
+		{
+			dependency: "7CBAFED315D614C3"
+			height: 2.0d
+			image: "minecraft:block/cobweb"
+			rotation: 0.0d
+			width: 2.0d
+			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 1.5d
+			image: "betterend:textures/particle/jungle_spore_1.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "endrem:block/ancient_portal_frame_top"
+			rotation: 0.0d
+			width: 2.0d
+			x: -9.470068027210893d
+			y: 2.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "bosses_of_mass_destruction:textures/particle/magic_circle_23.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.648639455782323d
+			y: 2.0535714285714164d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "betternether:block/blackstone_furnace_front_on"
+			rotation: 0.0d
+			width: 2.0d
+			x: -11.970068027210893d
+			y: 4.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "minecells:textures/mob_effect/frozen.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: -9.470068027210893d
+			y: 5.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 1.4954166666666664d
+			image: "prominent:textures/text/dimensionalthreats.png"
+			rotation: 0.0d
+			width: 9.7d
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "endrem:textures/backgrounds/advance_back.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.612585034013591d
+			y: 2.0535714285714306d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_rose"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.647108843537431d
+			y: 5.17738095238095d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_day_stalker"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.055272108843546d
+			y: 6.218197278911568d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_white"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.647108843537431d
+			y: 7.17738095238095d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 20.0d
+			image: "prominent:textures/other/tear_in_space.png"
+			rotation: 0.0d
+			width: 24.48979591836735d
+			x: -7.5d
+			y: 10.5d
+		}
+		{
+			dependency: "245E77F81FB78B58"
+			height: 4.901960784313726d
+			image: "eldritch_end:textures/icon/faceless_head.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.6869047619047635d
+			y: 14.392857142857153d
+		}
+		{
+			dependency: "7CBAFED315D614C3"
+			height: 2.0d
+			image: "prominent:item/demonic_essence"
+			rotation: 0.0d
+			width: 2.0d
+			x: -10.948979591836732d
+			y: -1.392857142857146d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7023C0EC0A4686E2"]
+			description: [
+				"&e推奨レベル：15"
+				""
+				"&7&oかつてネザーを見守りし番人にして第一の使者たるガントレットは、今や虚無の闇の抱擁に堕ちたり。虚無の使者の一つとして隷属せしその者は、今や己が領域に破滅をもたらさんとす。"
+				""
+				"&7&o汝、巨石の牢獄に囚われしガントレットを見出すであろう。その眼を砕かば、汝は今や堕落せしその存在を解き放たん。"
+				""
+				""
+				"&8日本語"
+				"{@pagebreak}"
+				"&eNivel Recomendado: 15"
+				""
+				"&7&oEl Guantelete, una vez el vigilante y primer heraldo del Nether, ahora ha caído por el oscuro abrazo del Vacío. Esclavizado como uno de sus heraldos, amenaza con la destrucción de su propio reino, el Nether."
+				""
+				"&7&oPuedes encontrar el Guantelete encerrado dentro de una prisión monolítica. Rompe su ojo y desatarás a la bestia ahora corrompida."
+				""
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			id: "1B76F8D3B54F3FE6"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "466ECA697E5C8AD1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D169777B9E97386"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "3E8C67962908DCE1"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"ティア3の装飾品チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:t3_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02C6DBCB367222B8"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"資源チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat"
+					auto: "invisible"
+					criterion: ""
+					id: "483BB4591A5E3C91"
+					title: "ガントレットを突破せよ"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/guantlet.png"
+					}
+				}
+				id: "0F843C913D775125"
+				title: "ネザーのガントレットを倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &cネザーの第一の使者、ガントレット"
+			x: -12.204761904761916d
+			y: 2.3214285714285765d
+		}
+		{
+			dependencies: ["7CBAFED315D614C3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&e推奨レベル：10"
+				"&c遠距離攻撃向き"
+				""
+				"&7&oリレル王国の歴代の王たちの、とうに逝きし魂は、未知なる力によって蘇らされ穢されたり。今やそれは、ナイトリッチと呼ばれる一体の怪物となりぬ。"
+				""
+				"&7&oナイトリッチはオーバーワールドの地上に棲まう。寒冷なるバイオームにて、崩れし塔の残骸の内に彼を探せ。"
+				""
+				"&7&oその塔を見出すには、アンデッドの魔物が落とすソウルスターを用いよ。それが汝を塔へと導かん。"
+				""
+				"&eヒント：&7遠距離攻撃型のボスだ。近接職なら飛行マウントを使うか、サブ武器として弓を持っていこう！"
+				""
+				"&8日本語"
+				"{@pagebreak}"
+				"&eNivel Recomendado: 10"
+				"&cRecomendado para Arqueros y Magos."
+				""
+				"&7&oLas almas de los antiguos reyes del Reino de Ly'rell, quienes han fallecido hace mucho tiempo, han sido resucitadas y corruptas una fuerza desconocida, formando un gran monstruo ahora conocido como el Liche Nocturno."
+				""
+				"&7&oEn los biomas más fríos, en la cima de los restos de una gran torre rota, yacen ellos atrapados."
+				""
+				"&7&oPara encontrar esta estructura, usa las Estrellas de Alma, caídas de criaturas no muertas, que te guiarán hasta la torre."
+				""
+				"&eTip: &7Este jefe es rango, usa una montura voladora si eres melee, o un arco como arma secundaria!"
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/boss_icons/night_lich.png"
+				}
+			}
+			id: "49C9DC2F3D131A14"
+			rewards: [
+				{
+					id: "347448D4FD9CD997"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "5F09631C2FF6849A"
+					item: "things:hardening_catalyst"
+					type: "item"
+				}
+				{
+					id: "5B17EB28419D8EE6"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"マリウムの武器チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:mariums_weaponry_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat"
+					auto: "invisible"
+					criterion: ""
+					id: "28AB4863E6771A96"
+					title: "夜を討つ者"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [
+				{
+					count: 4L
+					id: "3B40E2130DDD7AD3"
+					item: "bosses_of_mass_destruction:soul_star"
+					title: "&dソウルスターを4つ以上入手してナイトリッチの塔を探し、台座に使おう"
+					type: "item"
+				}
+				{
+					entity: "bosses_of_mass_destruction:lich"
+					icon: "bosses_of_mass_destruction:mob_ward"
+					id: "3B2643FC0AFF3B8B"
+					title: "&9ナイトリッチを倒す"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&f &9王の中の王、ナイトリッチ"
+			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48AADA398DC4E940"]
+			description: [
+				"&e推奨レベル：25"
+				""
+				"&7ネザー最後の使者であるブラックストーンゴーレムは、ネザーで儀式を行うことで召喚できる手強い怪物だ。"
+				""
+				"&7任意の種類のブラックストーンで9x9の足場を作り、各辺の中央に模様入りの磨かれたブラックストーンのホルダーを設置しよう。"
+				"&7各ホルダーにきらめくブラックストーンの欠片を置くと、儀式が始まる。"
+				""
+				"[ \"詳しくは次を参照：\", { \"text\": \"ネザータブ\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C67FB6AB484E924\" } } ]"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 25"
+				""
+				"&7El Gólem de Piedra Negra, el último Heraldo del Nether, es un formidable golem que puede ser invocado a través de su propio ritual dentro del Nether."
+				""
+				"&7Construye una plataforma de 9x9 utilizando cualquier tipo de Piedra Negra, con soportes de Piedra Negra Pulida Cincelada en el medio de cada lado."
+				"&7Coloca un fragmento de piedra negra dorada sobre cada soporte para comenzar el ritual."
+				""
+				"&8Español"
+			]
+			id: "5063E49140A8BB20"
+			rewards: [
+				{
+					id: "692FA0E0AC7B298F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "365D3A6A691F099B"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"回復チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "624F3B98F9A601A1"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"回復チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "104172CD740809C7"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"資源チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "adventurez:blackstone_golem_advancement"
+					auto: "invisible"
+					criterion: ""
+					id: "52E6EEDE66A8A92E"
+					title: "ブラックストーンゴーレム"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "adventurez:blackstone_golem"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/blackstone_golem.png"
+					}
+				}
+				id: "5663873E5843130D"
+				title: "ブラックストーンゴーレムを倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &cブラックストーンゴーレム"
+			x: -11.949829931972808d
+			y: 4.00595238095238d
+		}
+		{
+			dependencies: ["383590146CEEB423"]
+			description: [
+				"&e推奨レベル：35"
+				""
+				"&7古の王者の遺品は、オーバーワールドの地下に隠されたその墓で見つかる。かつて偉大な王者であったこの骸骨のような姿は、今や別の存在に取り憑かれている。"
+				""
+				"&8彼の攻撃はガードしているかどうかで変化し、防御の構えと攻撃を切り替えながら戦う。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 35"
+				""
+				"&7Los Restos del Viejo Campeón se encuentran en su tumba, oculta bajo tierra en el Supramundo. Esta figura esquelética, que alguna vez fue un gran campeón, ha sido poseída por otro ser."
+				""
+				"&8Sus ataques giran en torno a si está protegido, alternando entre posturas defensivas y ataques."
+				""
+				"&8Español"
+			]
+			id: "759AA6DD39277704"
+			rewards: [
+				{
+					id: "09826DC6C54E3B82"
+					item: {
+						Count: 1
+						id: "simplyswords:runic_greataxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E37D66FCBBFD2D7"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "52BC5C50CEF6CA0F"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"回復チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "soulsweapons:draugr_boss"
+					auto: "invisible"
+					criterion: ""
+					id: "5E0A639DFB387CD5"
+					title: "安らげぬ夢遊者"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "soulsweapons:draugr_boss"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/the_fallen_icon.png"
+					}
+				}
+				id: "2C3EE780FC4E8C0E"
+				title: "&7古の王者の遺品を倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9古の王者の遺品"
+			x: -7.470068027210893d
+			y: 4.0d
+		}
+		{
+			dependencies: ["759AA6DD39277704"]
+			description: [
+				"&e推奨レベル：40"
+				""
+				"&7生ける巨石オブシディリスは、エンドにおける虚無の影響の柱である。"
+				""
+				"&7エンドに浮かぶ巨大で異様な構造物、その専用の足場に鎮座している。出現させるには、足場の頂上でエンダーアイを使おう。"
+				""
+				"&eヒント：&7ツルハシを持っていこう！"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 40"
+				""
+				"&7Obsidilith, el monolito viviente, es el pilar de la influencia del vacío en El End."
+				""
+				"&7Ubicado en su propia plataforma, una estructura gigantesca y extraña, que se encuentra flotando en El End. Para invocarlo, usa un ojo de ender en la cima de su plataforma."
+				""
+				"&eTip: &7Trae un pico!"
+				""
+				"&8Español"
+			]
+			id: "103203350DABF6BB"
+			rewards: [
+				{
+					id: "0BCA9A9F79729399"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "40F2B08C36A0CE8B"
+					item: "bosses_of_mass_destruction:mob_ward"
+					type: "item"
+				}
+				{
+					id: "0570B3A44D8F91AA"
+					item: "bosses_of_mass_destruction:levitation_block"
+					type: "item"
+				}
+				{
+					id: "2DDF9907F58C329F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
+					auto: "enabled"
+					criterion: ""
+					id: "4E14B5077DDF90C9"
+					title: "黒曜石の破壊者"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/obsidilith.png"
+					}
+				}
+				id: "722BFEAA5498B1FC"
+				title: "&5オブシディリスを倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &d虚無の柱、オブシディリス"
+			x: -7.470068027210893d
+			y: 2.0d
+		}
+		{
+			dependencies: ["103203350DABF6BB"]
+			description: [
+				"&e推奨レベル：50"
+				""
+				"&7エンドの純粋なるエッセンス「エンダーアイ」は虚無の存在によって穢され、恐ろしい怪物へと変貌した。今や荒廃したこの次元に均衡を取り戻すため、それを虚無の影響から救い出さねばならない。"
+				""
+				"&7ジ・アイは「アイの祠」でのみ召喚できる。祠は5×5の黒曜石の土台の中央に、3×3の泣く黒曜石の層を重ねて作る。四隅にはエンドロッドを設置すること。祠の上でドラゴンの卵を生贄に捧げよ。ジ・アイはエンドの次元でしか呼び出せない。"
+				""
+				"{image:a_overrides:textures/quests/indication/eye_shrine.png width:200 height:120 align:1}"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 50"
+				""
+				"&7La esencia pura del End; el \"Ojo del Ender\", ha sido corrompida por la presencia del vacío y transformada en una criatura horrorosa. Ahora debe ser salvado de esa maligna influencia para restablecer el equilibrio en la ahora desolada dimensión."
+				""
+				"&7El Ojo solo puede ser invocado en un Santuario del Ojo. El Santuario se construye sobre una plataforma de obsidiana de 5x5 y una capa central de obsidiana llorosa de 3x3. En cada uno de los cuatro bordes se debe colocar una vara del end. En la cima del santuario, deberás tú sacrificar el huevo de dragón. El Ojo solo puede ser invocado en la dimensión del End."
+				""
+				"{image:a_overrides:textures/quests/indication/eye_shrine.png width:200 height:120 align:1}"
+				""
+				"&8Español"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "a_overrides:textures/quests/icon/the_eldritch_eye.png"
+				}
+			}
+			id: "0E567E587E669BED"
+			rewards: [
+				{
+					id: "5E60883C821CB3E5"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "73120B643C6ABF1C"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "169BCF5304D7C2A1"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "397707E437B10320"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"ティア4の装飾品チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:t4_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "prominent:voids_invasion/killed_eye"
+					auto: "invisible"
+					criterion: ""
+					id: "0E1DE38FD263B0DE"
+					title: "最後の眼"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "eldritch_end:eye"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "a_overrides:textures/quests/icon/the_eldritch_eye.png"
+					}
+				}
+				id: "5A3673477EA57892"
+				title: "エルドリッチの眼を倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dエルドリッチの眼"
+			x: -3.6384353741496867d
+			y: 2.030612244897938d
+		}
+		{
+			dependencies: ["5063E49140A8BB20"]
+			description: [
+				"&e推奨レベル：30"
+				""
+				"&7この巨大な眼は「呪われし者の監獄」の永遠の番人であり、監獄の奥深くにある自らの巣窟に棲んでいる。"
+				""
+				"&7これに挑むには、まず「死刑囚の遊歩道」で蔦のルーンを入手せねばならない。このルーンで巣窟へ入り、眼と対決しよう。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 30"
+				""
+				"&7Este ojo gigante sirve como el vigilante eterno de la Prisión de los Condenados, residiendo en su propia Guarida, a las profundidades de la Prisión."
+				""
+				"&7Para desafiarlo, primero debes obtener una Runa de Vid, obtenida en Paseo de los Condenados. Con esta runa, accede a su Guarida y enfréntate al ojo en batalla."
+				""
+				"&8Español"
+			]
+			id: "383590146CEEB423"
+			rewards: [
+				{
+					id: "74C32AE494757CF7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1F3AF87B2C2E9CB1"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "7237C0B7606FEE11"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"資源チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "minecells:conjunctivius"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/conjuctivius.png"
+					}
+				}
+				id: "009152F0C0BE39FA"
+				title: "コンジャンクティヴィウスを倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9監獄の番人、コンジャンクティヴィウス"
+			x: -9.470068027210893d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1B76F8D3B54F3FE6"]
+			description: [
+				"&e推奨レベル：20"
+				""
+				"&7&oかつて気高く偉大なるエメラルドの竜であったジャンは、虚無の闇の触手に屈したり。今や虚無の憤怒に穢され呑まれし彼女は、エンダードラゴンの名でエンドの中心に棲まう。"
+				""
+				"&7&o彼女は容易ならざる相手なり。虚無は彼女に恐るべき力を授けたもうた。その力は、エンダーと呼ばれる烈しく癒えることなき憤怒に駆り立てられしものなり。"
+				""
+				"&7&oエンドへの古の門を開かんとすれば、汝は十六ある固有の眼のうち十二を探し求めねばならぬ。それらの眼はオーバーワールドの広大なる地と、ネザーの燃え盛る深淵に散らばりたり。"
+				""
+				"&8日本語"
+				"{@pagebreak}"
+				"&eNivel Recomendado: 20"
+				""
+				"&7&oJean, la noble y gran dragona esmeralda, ha sucumbido a las oscuras garras del Vacío. Ahora corrupta y consumida por la ira del mismo, ronda por el corazón del End, conocida ahora como la Dragona del Ender."
+				""
+				"&7&oElla no es un reto sencillo, pues el Vacío le ha otorgado poderes formidables, impulsados por una furia fuerte e insaciable conocida como el Ender."
+				""
+				"&7&oPara desbloquear el antiguo portal al End, debes buscar doce de los dieciséis ojos únicos. Estos ojos están esparcidos a lo largo de la vasta extensión del Overworld y las ardientes profundidades del Nether."
+				""
+				"&8Español"
+			]
+			id: "48AADA398DC4E940"
+			rewards: [
+				{
+					id: "544D6EE6AB75D837"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3437FBE6631BF571"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "39AAC0CCD8746B5F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "05C94CD2F3BBBF9B"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"ティア4の装飾品チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:t4_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "71E0F64FB8098A44"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"回復チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "minecraft:end/kill_dragon"
+					auto: "enabled"
+					criterion: ""
+					icon: "prominent:knowledge_scroll"
+					id: "22CAB1338EDA493A"
+					title: "&eレベル21〜50を解放"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/dragon.png"
+					}
+				}
+				id: "028D2778B20852AA"
+				title: "エンダードラゴンを倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &d堕ちし竜、ジャン"
+			x: -9.470068027210893d
+			y: 2.5d
+		}
+		{
+			dependencies: ["214E47AB3004E7D3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&o&7「フレイムボーンよ、この未知なる地への汝の旅路に幸運のあらんことを。"
+				""
+				"&o&7新たなことがあれば、この書を通じて汝に伝えよう。先代のフレイムボーンたちが記した他の手引きや情報にも目を通すことを忘れるな。"
+				""
+				"&o&7すぐに奴らを追ってはならぬ。十分に備えを整えよ。奴らの力は我らにも計り知れぬのだ。"
+				""
+				"&o&7両者を追う必要はない。どちらか一方の情報を持ち帰れば、真に何が起きているかを知るには十分である。」"
+				""
+				"&7&8- スケラク"
+			]
+			hide_until_deps_complete: false
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "7CBAFED315D614C3"
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "&8[クリックして続きを読む]"
+			tasks: [{
+				id: "444189B4E513644B"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&6&lプロローグ：&e&l堕ちし王たち"
+			x: -12.234693877551024d
+			y: -3.464285714285708d
+		}
+		{
+			dependencies: ["0E567E587E669BED"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&eヴァーズへ赴き、玉座の間でスケラクに会おう"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eViaja a Vaaz y encuentrate con S'kellak en la sala de Trono."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:item/skellak_spawn_egg"
+				}
+			}
+			id: "63A18694A9470D66"
+			rewards: [{
+				advancement: "prominent:molten_core"
+				auto: "enabled"
+				criterion: ""
+				icon: "prominent:molten_core"
+				id: "1D40A53ECB061059"
+				title: "&6溶融コア"
+				type: "advancement"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&8[クリックして続きを読む]"
+			tasks: [{
+				icon: "prominent:flameborn_stone"
+				id: "10A54494875097FE"
+				title: "フレイムボーンの石を使ってスケラクを探そう"
+				type: "custom"
+			}]
+			title: "&eスケラクの報酬"
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0E567E587E669BED"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7エンダーのエッセンスは倒されたが、その本質は空虚なる虚無から逃れ、エンドに裂け目が生じた。何かが来ようとしている。"
+				""
+				"&7エンドの深奥で、奇妙な声が囁いている――&8&o「黄衣の王は近い」&r。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&7La Esencia del Ender ha sido derrotada, pero su esencia escapó del vacío vacío, y una grieta se ha formado en el End. Algo se acerca."
+				""
+				"&7En lo profundo del End, extrañas voces ahora susurran &8&o\"El Rey en Amarillo se aproxima\"&r."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "18E337BC1F3F75FD"
+			rewards: [{
+				id: "2C782D1FC3BF8165"
+				item: "prominent:music_disc_festivities"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承を読む]"
+			tasks: [{
+				id: "25E42BD5FCDFACD1"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&6&l第二章：&e新たなるエンド"
+			x: -2.4676870748299393d
+			y: 5.377380952380989d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&e侵攻は食い止められた――今のところは。&r"
+				""
+				"&6「我らは来たるべきものに備えねばならぬ――『汚染』と呼ばれる、我らの知らぬ新たな魔法に。我はそれに対抗しうる新たな素材を見つけ出す旅に出る。"
+				""
+				"&6そして汝よ、その溶融コアはただの器に過ぎぬ。古の存在たちのエッセンスが必要となろう。それらを取り込めば、エッセンスがコアに力を与え、強大なアーティファクトを鍛えられるようになる。それらを手に入れるのが汝の使命である」&e&oとスケラクは説いた。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eLa invasión ha sido detenida, por ahora.&r"
+				""
+				"&6\"Debemos prepararnos para lo que se avecina — una nueva forma de magia que desconocemos, conocida como la corrupción. Iré en busca de un nuevo material que podría darnos una oportunidad contra ella."
+				""
+				"&6En cuanto a ti, ese Núcleo Fundido no es más que un recipiente. Necesitarás las esencias de seres antiguos. Una vez dominadas, estas esencias lo empoderarán para forjar armas de artefacto. Tu misión es obtenerlas.\" &e&oexplicó S'kellak."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "spell_power:textures/mob_effect/critical_damage.png"
+				}
+			}
+			id: "777FC868034D4BA5"
+			rewards: [{
+				id: "14BC34CA5ACF9748"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[クリックして伝承を読む]"
+			tasks: [{
+				id: "308FF619B83911E7"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&e未知なる力"
+			x: -3.6511904761904717d
+			y: 6.250000000000007d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&e推奨レベル：50"
+				""
+				"&7あらゆる災厄の源たる混沌の支配者は、強力な悪魔のエッセンスを宿している。"
+				""
+				"&7支配者を召喚するには、未知の欠片を入手し、ブラックストーンの台座で使おう。"
+				""
+				"&7その性質ゆえ、予測不能な攻撃を繰り出し、あなたや周囲に予測不能な効果をもたらす。"
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:demon_essence"
+			id: "45A926EF078F465E"
+			rewards: [
+				{
+					id: "4FF3029DF16C29F1"
+					item: "prominent:demon_essence"
+					type: "item"
+				}
+				{
+					id: "79CB012999BF6FF3"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7憎悪と汚染に満ちしもの"
+			tasks: [
+				{
+					entity: "soulsweapons:chaos_monarch"
+					icon: {
+						Count: 1
+						id: "soulsweapons:chaos_crown"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "277B6B1BC747DB9D"
+					title: "&c混沌の支配者&7を倒す"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "75385D410EEB02D4"
+					item: "soulsweapons:blackstone_pedestal"
+					title: "ブラックストーンの台座を入手"
+					type: "item"
+				}
+				{
+					id: "42B1D124D2C1C05C"
+					item: "soulsweapons:shard_of_uncertainty"
+					title: "未知の欠片を入手"
+					type: "item"
+				}
+			]
+			title: "&c悪魔のエッセンス"
+			x: -5.186904761904778d
+			y: 5.285714285714285d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&e推奨レベル：50"
+				""
+				"&7古月の祭壇でイーブンタイドのエッセンスを使うと、真の継承者を本来の肉体へと還すことになる。その結果、帰還の騎士の強化版であり、素早く危険な第二形態を持つ獰猛な「堕落した象徴」が召喚される。召喚されると、周囲にいる者全員に弱体化、吐き気、移動速度低下を与える。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 50"
+				""
+				"&7Al usar la Essence of Eventide en el Antiguo Altar Lunar, devolverás al verdadero heredero a su cuerpo original. Esto resultará en la invocación del Ícono Caído, una versión feroz y más fuerte del Antiguo Campeón, con una segunda fase rápida y peligrosa. Al ser invocado, dará Debilidad, Náuseas y Lentitud a quienes estén cerca."
+				""
+				"&8Español"
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:glory_essence"
+			id: "7C7838CB12D2C972"
+			rewards: [
+				{
+					id: "114FBE48AC53C28D"
+					item: "prominent:glory_essence"
+					type: "item"
+				}
+				{
+					id: "301A8E41E98B7A3D"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7かつて王者であった者より"
+			tasks: [{
+				entity: "soulsweapons:moonknight"
+				icon: "soulsweapons:iron_skull"
+				id: "433CB31E80566625"
+				title: "&d堕落した象徴を倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6栄光のエッセンス"
+			x: -5.579761904761909d
+			y: 6.214285714285722d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&e推奨レベル：50"
+				""
+				"&7凍った深海で見つかるシェルホーンを使う必要がある。氷の迷宮の水辺で彼女を呼び出そう。"
+				""
+				"&7戦う際は彼女を弱らせよ。さもなくば彼女は死なぬであろう。&r"
+				""
+				"[ \"先へ進むには\", { \"text\": \"こちらのクエストの詳しい手順\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"60DC316BF3D62742\" } }, \"に従おう。\" ]"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 50"
+				""
+				"&7Debes usar el Cuerno encontrado en el Profundo Océano Congelado. Llámala en el Laberinto de Hielo, cerca del agua."
+				""
+				"&7Al luchar, debe ser debilitada, o de lo contrario no caerá."
+				""
+				"&8Español"
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:wrath_essence"
+			id: "569B422A5AE03E53"
+			rewards: [
+				{
+					id: "15234597F3615533"
+					item: "prominent:wrath_essence"
+					type: "item"
+				}
+				{
+					id: "4D3FB39B7963C4F1"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7偉大なる指導者の魂より"
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				icon: "aquamirae:shell_horn"
+				id: "0A7FC00545E75EB6"
+				title: "&dコーネリア船長の幽霊&7を倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&b憤怒のエッセンス"
+			x: -5.1869047619047635d
+			y: 7.142857142857146d
+		}
+		{
+			dependencies: ["5472D472A72B4DB9"]
+			description: [
+				"&7創造の原初の種子たる&9原初の深淵&7は、宇宙的恐怖の影響を最も強く受けている。そこは汚染された地であり、&9異形&7と呼ばれる独自の汚染された生命が棲んでいる。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&7La semilla primitiva de la creación, el &9Abismo Primordial&7, tiene la mayor influencia de los horrores cósmicos. Es una tierra corrompida con su propia forma de vida corrupta, conocidas como las &9aberraciones&7."
+				""
+				"&8Español"
+			]
+			hide_until_deps_visible: true
+			icon: "eldritch_end:abysmal_fronds"
+			id: "601BDBA6DF073CB0"
+			rewards: [
+				{
+					id: "20AF3FB04172CD7D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D147DFCB62331BF"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				biome: "eldritch_end:primordial_abyss"
+				icon: "eldritch_end:abysmal_fronds"
+				id: "5849FCE25177F4E9"
+				title: "原初の深淵を訪れる"
+				type: "biome"
+			}]
+			title: "&9原初の深淵"
+			x: 0.276360544217674d
+			y: 5.945238095238103d
+		}
+		{
+			dependencies: ["5472D472A72B4DB9"]
+			description: [
+				"&7ハスターの荒野は、&e尖塔の棘&7と呼ばれる棘に覆われた荒涼たる地だ。その棘の一部には、ハスターに祝福された未知の金属が含まれている。汚染に対抗する最善の手段となるかもしれない。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&7El desierto hasturiano es una tierra desolada llena de picos que son conocidos como los &ePinchos de Espiral&7. Algunos de estos picos contienen un metal desconocido, bendecido por Hastur. Podría ser la mejor manera de luchar contra la corrupción."
+				""
+				"&8Español"
+			]
+			hide_until_deps_visible: true
+			icon: "eldritch_end:hasturian_moss"
+			id: "2500331DBBD67515"
+			rewards: [
+				{
+					id: "652F23E5179D282C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "26BC7C66C6002DA0"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				biome: "eldritch_end:hasturian_wastes"
+				icon: "eldritch_end:hasturian_moss"
+				id: "3C7ECD7B595CB560"
+				title: "ハスターの荒野を訪れる"
+				type: "biome"
+			}]
+			title: "&6ハスターの荒野"
+			x: 0.2916666666666643d
+			y: 7.034523809523826d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&7ジ・アイが倒されたことで、エンドは虚無のさらに上位の力、&d宇宙的恐怖&7の影響を受けた。その血管に純粋な汚染を宿す、異界の存在たちだ。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				""
+				"&7Con la derrota de El Ojo, el End ha sido afectado por las fuerzas superiores del vacío, &dlos horrores cósmicos&7. Seres ancestrales que llevan corrupción pura en sus venas."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "eldritch_end:aberration_heart"
+			id: "5472D472A72B4DB9"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[クリックして伝承を読む]"
+			tasks: [{
+				id: "07CED6DB48113EC0"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&e虚無の影響"
+			x: -1.0440476190476247d
+			y: 6.250000000000007d
+		}
+		{
+			dependencies: ["601BDBA6DF073CB0"]
+			description: [
+				"&e異形。&7原初の深淵に棲む恐ろしい怪物たちだ。気をつけよう。攻撃を受けると&9汚染&7が付与され、これは重複する。何度も攻撃を受けるのは避けたいところだ。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eLas Aberraciones.&7 Son criaturas horribles que habitan en el Abismo Primordial. Ten cuidado con ellas, cuando te golpean, te aplican &9corrupción&7, la cual es acumulable. No querrás que te golpeen varias veces."
+				""
+				"&8Español"
+			]
+			id: "250AEC20271670DC"
+			rewards: [
+				{
+					id: "74384560D55D0246"
+					item: "eldritch_end:aberration_heart"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7F7158B6AE0A9C1E"
+					item: "eldritch_end:aberration_limb"
+					type: "item"
+				}
+				{
+					id: "6B18659A64643BC2"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "eldritch_end:aberration"
+				icon: "eldritch_end:aberration_limb"
+				id: "5320BD9556152B9B"
+				title: "&8異形を一掃する"
+				type: "kill"
+				value: 50L
+			}]
+			title: "&e異形の一掃"
+			x: 1.577380952380942d
+			y: 5.932482993197297d
+		}
+		{
+			dependencies: ["2500331DBBD67515"]
+			description: [
+				"&7尖塔の棘から採れる金属&2エティル&7には、&2汚染への耐性&7という特異な性質がある。この金属を使えば、宇宙的恐怖がエンドを汚染するのを防げるかもしれない。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&7El metal de los Picos de Agujas, &2Etyr&7, tiene una propiedad única: es &2resistente a la corrupción&7. Podríamos usar este metal para evitar que los horrores cósmicos corrompan el End."
+				""
+				"&8Español"
+			]
+			hide_until_deps_visible: true
+			id: "40BF64AA85FF6010"
+			rewards: [
+				{
+					id: "4C9534C42B2996FE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1CDAA49449A21A15"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				id: "3E1F65C1ABAE9FCB"
+				item: "eldritch_end:etyr_ingot"
+				type: "item"
+			}]
+			title: "&2汚染との戦い"
+			x: 1.577380952380942d
+			y: 7.054931972789134d
+		}
+		{
+			dependencies: ["6EEFBD329C02E34A"]
+			description: [
+				"&6「召喚の準備を始めよう。"
+				""
+				"&6まずは召喚の台座が必要だ」&e&oとスケラクは説いた。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&6\"Comencemos los preparativos para la invocación."
+				""
+				"&6Primero, necesitaremos un pedestal de invocación.\" &e&oexplicó S'kellak."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "4AEBBAD5C5474582"
+			rewards: [
+				{
+					id: "4FEB878C30483E7D"
+					type: "xp"
+					xp: 175
+				}
+				{
+					id: "0C41207DC801BC52"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				id: "09F7148E11D7AB38"
+				item: "archon:summoning_pedestal"
+				type: "item"
+			}]
+			title: "&e虚無の幽閉"
+			x: -3.9700680272108926d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4AEBBAD5C5474582"]
+			description: [
+				"&6「これに用いるなら、ヴァーズの深淵より直に鍛えられしシンダーストーンに勝る頑丈なものはない。そのエッセンスを封じるにはこれで足りるはずだが、その過程で汝が何を解き放つことになるか、我にもわからぬ」&e&oとスケラクは言った。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&6\"No hay nada más duradero para esto que la piedraceniza, forjada directamente en las profundidades de Vaaz. Esto debería ser suficiente para atrapar su esencia, pero me temo que no sé lo que podrías desatar en el proceso.\" &e&oDijo S'kellak."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			icon: "prominent:empty_vessel"
+			id: "3FEF5FC9AB6C6AAE"
+			rewards: [{
+				id: "471E486F532A0EEA"
+				item: "prominent:empty_vessel"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				id: "28BE3CCC9574A4ED"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&e器"
+			x: -6.970068027210893d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3FEF5FC9AB6C6AAE"]
+			description: [
+				"&6「それは汝を待っている。その台座をエンドへ運び、エンドのエッセンスを二つ――エンダーパールとエンドクリスタルを置け。備えを怠るな、そして封じることを忘れるな。我が祝福を授けよう、我が子よ」&e&oとスケラクは言った。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&6\"Te está esperando. Lleva ese pedestal al End y coloca dos esencias del End, una perla de ender y un cristal del End. Prepárate, y no olvides atraparlo. Tienes mi bendición, mi joven.\" &e&oDijo S'kellak."
+				""
+				"&8Español"
+			]
+			icon: "archon:end_essence"
+			id: "173314BDF690683E"
+			rewards: [
+				{
+					id: "0C4C0CE22BAC24C1"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "08148C17CC7568EA"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [
+				{
+					count: 2L
+					id: "1920BD6A823B9D7E"
+					item: "archon:end_essence"
+					type: "item"
+				}
+				{
+					id: "38594AAF825AD872"
+					item: "minecraft:end_crystal"
+					type: "item"
+				}
+				{
+					id: "6F816197EE03C601"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			title: "&e不気味な儀式"
+			x: -9.470068027210893d
+			y: 11.0d
+		}
+		{
+			dependencies: ["173314BDF690683E"]
+			description: [
+				"&7エンドの裂け目の奥深くで、人ほどの大きさの存在が未知の呪文を唱えているのが見える。儀式によってそれを中断させ、こちらへ引きずり出せるだろう。"
+				""
+				"&7ヌルは強力かつ俊敏なボスで、攻撃を当てるたびにテレポートし、手下を召喚して襲いかかってくる。攻撃の手を決して緩めないこと。さもないと回復されてしまう。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&7En lo profundo de la grieta del End, se puede ver una figura del tamaño de un humano lanzando un hechizo desconocido. Tu ritual podrá interrumpirlo y obligarlo a enfrentarte."
+				""
+				"&7Null es un jefe poderoso y ágil; se teletransportará cada vez que lo golpees y convocará esbirros para atacarte. Asegúrate de no dejar de atacarlo, o de lo contrario se curará."
+				""
+				"&8Español"
+			]
+			icon: "mcda:upgrade_core_void"
+			id: "67DD847F1737097C"
+			rewards: [
+				{
+					id: "14CE356155EABB81"
+					item: "prominent_ost:music_disc_time_flows"
+					type: "item"
+				}
+				{
+					id: "4B3C8DF6DCE47A91"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "77D96FCD6F20B4E8"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"資源チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.45d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "archon:null"
+				icon: "powah:ender_core"
+				id: "1A0B9A7E5B466268"
+				title: "&dヌルを召喚して倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &d虚無のエッセンス、ヌル"
+			x: -11.570068027210892d
+			y: 9.975d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&6「まだ終わってはおらぬ。あれは影に過ぎなかった。そしてこの裂け目がある今、我らの力では及ばぬのではないかと恐れている。"
+				""
+				"&r&6ただし……奴ら自身の力を奴らに向けるなら話は別だ。虚無の使者の一体を器に封じ、その力を集めるのだ。だがまずは、より優れた武器を自ら作るがよい。器は我が作ろう」&e&oとスケラクは言った。"
+				""
+				"&e&cスケラクの炉&eのクエストラインで、アーティファクト武器の鍛造について詳しく確認しよう。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&6\"Esto aún no ha terminado. Eso no era más que una sombra, y ahora, con esta grieta, temo que no podramos hacerlo."
+				""
+				"&r&6A menos que... usemos su propio poder contra ellos. Podríamos atrapar a uno de los heraldos del vacío dentro de un recipiente, y con él, obtener su poder. Pero primero, fabrícate una mejor arma, yo haré el recipiente.\"&e&o dijo S'kellak."
+				""
+				"&eSigue la línea de misiones de la &cS'kellak's Forge&e para más información sobre la creación de armas artefacto."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "6EEFBD329C02E34A"
+			rewards: [
+				{
+					id: "0C0D89333847D8F0"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "17C60BE7957D6B9B"
+					item: "prominent_ost:music_disc_iv"
+					type: "item"
+				}
+				{
+					id: "3C0A05193B0CF55D"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				id: "27B44E04748B6582"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "prominent:artifacts"
+					}
+				}
+				title: "&6アーティファクトを鍛える"
+				type: "item"
+			}]
+			title: "&eエンドの裂け目"
+			x: -2.4700680272108926d
+			y: 8.5d
+		}
+		{
+			dependencies: ["67DD847F1737097C"]
+			description: [
+				"&7&oヌルが幽閉される寸前、それは呪文を唱え終えていた。裂け目から巨大で醜悪な怪物が姿を現した。"
+				""
+				"&6「顔なき者が来た。虚無の使者の一体にして、汚染の根源だ」&e&oとスケラクは言った。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&7&oJusto antes del encarcelamiento de Null, logró lanzar el hechizo con éxito. Una gran criatura monstruosa apareció desde la grieta."
+				""
+				"&6\"El Ignoto está aquí, otro de los heraldos del vacío, y el origen de la corrupción\" &e&oDijo S'kellak."
+				""
+				"&8Español"
+			]
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "245E77F81FB78B58"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				id: "55B2EEFDAFAC3D0C"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&6&l第三章：&e虚無の顔"
+			x: -14.5d
+			y: 10.483333333333348d
+		}
+		{
+			dependencies: ["7CD3D2757242817B"]
+			description: [
+				"&e推奨レベル：50"
+				""
+				"&7虚無の影響の中心たる原初の深淵にて、中央にある異形の心臓を砕けば、闇の儀式とともに虚無の使者――唸り声を上げる顔なき存在を召喚できる。"
+				""
+				"&6「気をつけよ。弱らせるだけでよい。我がそれをヴァーズへ引きずり下ろし、永遠に封じてみせよう。諸界の命運は汝に懸かっている」&eとスケラクは言った。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 50"
+				""
+				"&7En el corazón de la influencia del vacío, el Abismo Primordial, puedes invocar al heraldo del vacío, el ser ignoto, con su oscuro ritual, rompiendo el corazón de una aberración en el centro."
+				""
+				"&6\"Ten cuidado, solo debilítalo, y yo intentaré llevarlo a Vaaz para atraparlo por la eternidad. El destino de los reinos está en tus manos.\" &eDijo S'kellak."
+				""
+				"&8Español"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "eldritch_end:textures/icon/faceless_head.png"
+				}
+			}
+			id: "69574BA63A9F05E8"
+			rewards: [
+				{
+					count: 5
+					id: "1F536D989D554373"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "12A95E19A6DDC894"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21B6E7DC9CD2B786"
+					table_id: 8008058263494883425L
+					title: "虚無に触れしトランスモグ"
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "eldritch_end:the_faceless"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "eldritch_end:textures/icon/faceless_head.png"
+					}
+				}
+				id: "1FC4C638A5DF2AC0"
+				title: "&9顔なき者を召喚して戦う"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9&l顔なき者"
+			x: -4.758333333333333d
+			y: 15.607142857142861d
+		}
+		{
+			dependencies: ["245E77F81FB78B58"]
+			description: [
+				"&e推奨レベル：50"
+				""
+				"&7ヘックスの首領メイガスは、虚無がオーバーワールドへ侵入するための鍵の一つだ。彼は汚染されてはいないが、己の利益のために動き、虚無と盟約を結んだ。"
+				""
+				"&7彼は強力な魔術師だ。そのバリアは特定の属性に弱い場合があるが、アンデッド特効のエンチャントもバリアの破壊に役立つ。"
+				""
+				"&e魔法や能力を使うとヘックスの注意を引く。ヘックスブレードを彼らのポータルに使ってガラスの海へ渡り、プリズマティックパールを使って彼を召喚しよう。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 50"
+				""
+				"&7Magus, el líder de los Hex, es una de las claves para que el vacío llegue al Overworld. No ha sido corrompido, pero está impulsado por sus propios intereses y ha hecho un pacto con el vacío."
+				""
+				"&7Es un poderoso mago, su barrera puede ser débil ante ciertos elementos, pero el encantamiento Golpeo también ayudará a romperla."
+				""
+				"&eUsar magia o habilidades va a atraer la atención de los Hex. Usa una Hexblade en su portal para viajar al Océano de Cristal, y usa una Perla Prismatica para invocarlo."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "spellbladenext:item/magus_chest"
+				}
+			}
+			id: "3A8C4B633BAF1EFF"
+			rewards: [
+				{
+					count: 3
+					id: "16E3270F0CFB0F91"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "7E5B66C9E08C7507"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [
+				{
+					entity: "spellbladenext:magus"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "spellbladenext:item/magus_head"
+						}
+					}
+					id: "0B213F812EBAA325"
+					title: "&b大魔術師メイガスを倒す"
+					type: "kill"
+					value: 1L
+				}
+				{
+					dimension: "spellbladenext:glassocean"
+					icon: "archon:water_essence"
+					id: "781DD5C7F6F464F1"
+					title: "&bガラスの海を訪れる"
+					type: "dimension"
+				}
+			]
+			title: "&f &b大魔術師、メイガス"
+			x: -13.18690476190477d
+			y: 12.714285714285708d
+		}
+		{
+			dependencies: ["3A8C4B633BAF1EFF"]
+			description: [
+				"&6「最後の使者を召喚するには、奴ら自身の闇の魔法を通らねばならぬ。真の汚染より生まれし武器、ドレッドタイドを鍛えよ。それによって自らを狂気に染め、虚無より闇の思念――全てを見通す眼を引き寄せるのだ。儀式にはそれが4つ必要となる。"
+				""
+				"&6その間に、我は儀式についてさらなる知識を探るとしよう。ただし心せよ、狂気に堕ちてはならぬ。一度堕ちれば、もはや後戻りはできぬのだから」&e&oスケラクはそう言った。"
+				""
+				""
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&6\"Para invocar al último heraldo, tendrás que utilizar su propia magia oscura. Deberías forjar un arma nacida de la verdadera corrupción, la Dreadtide, para enloquecer y atraer los pensamientos más oscuros del vacío, los Ojos Omniscientes; necesitaremos 4 de ellos para el ritual."
+				""
+				"&6Mientras haces esto, buscaré más conocimiento sobre el ritual. Solo ten cuidado, no caigas en la locura, ya que no hay vuelta atrás.\" &e&oDijo S'kellak."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:ominous_eye"
+			id: "0A5F7ABD54251511"
+			rewards: [{
+				id: "50729E9131DFED4A"
+				item: "prominent:molten_remnant"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [
+				{
+					count: 4L
+					id: "0EA07F48C91B6FBF"
+					item: "eldritch_end:ominous_eye"
+					title: "&e全てを見通す眼から不吉な眼を4つ入手する"
+					type: "item"
+				}
+				{
+					id: "1224AAF728FE4299"
+					item: {
+						Count: 1
+						id: "simplyswords:dreadtide"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "ドレッドタイドをクラフトして手に持つ"
+					type: "item"
+				}
+			]
+			title: "&e汚染への道：全てを見通す眼"
+			x: -9.970068027210893d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"0A5F7ABD54251511"
+				"734EDDD8FFBE8BC9"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6「ネクロノミコンの失われし頁の一枚を見つけた。これが儀式の助けとなろう」&e&oスケラクはそう言った"
+				"{image:eldritch_end:textures/pages/ritual.png width:250 height:175 align:1}"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&6\"He encontrado una de las páginas perdidas del Necronomicón, esto debería ayudarte con el ritual.\" &e&oDijo S'kellak."
+				"{image:eldritch_end:textures/pages/ritual.png width:250 height:175 align:1}"
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:eldritch_pedestal"
+			id: "7CD3D2757242817B"
+			rewards: [{
+				id: "5ADEB6806C96F673"
+				item: "prominent:molten_remnant"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [
+				{
+					id: "1415FEE0A0DB5355"
+					item: "eldritch_end:eldritch_pedestal"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "49221E02C7030B22"
+					item: "eldritch_end:abysmal_pedestal"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "184864F46C22A6B7"
+					item: "minecraft:black_candle"
+					type: "item"
+				}
+				{
+					biome: "eldritch_end:primordial_abyss"
+					icon: "eldritch_end:abysmal_fronds"
+					id: "25D8F3A16A5D171E"
+					optional_task: true
+					title: "原初の深淵で儀式を組み上げる"
+					type: "biome"
+				}
+			]
+			title: "&e汚染への道：破滅の儀式"
+			x: -8.470068027210893d
+			y: 15.0d
+		}
+		{
+			dependencies: ["69574BA63A9F05E8"]
+			description: [
+				"&7顔なき者は捕らえられ、ヴァーズの内に幽閉された。スケラクはそれを尋問した。"
+				""
+				"&9「C' mgepmgah, llll h', c'den ephaiagl ot e'enhe, ymg' ahorna mgah ahf''s nog, ymg' ahorna mgah uh'eog ph'nglui turor」&e&o顔なき者は、未知の言葉でそう語った"
+				""
+				"&6「我が子よ、こやつの言うことが真ならば、我らの戦はまだ始まったばかりだ」&e&oスケラクは憂いを帯びてそう言った。"
+				""
+				"&8&oエンドの奥深くで裂け目が閉じ、闇の門が開く。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&7El Ignoto ha sido capturado y atrapado dentro de Vaaz, S'kellak lo interrogó."
+				""
+				"&9\"C' mgepmgah, llll h', c'den ephaiagl ot e'enhe, ymg' ahorna mgah ahf''s nog, ymg' ahorna mgah uh'eog ph'nglui turor\" &e&oDijo el Ignoto, en una lengua desconocida."
+				""
+				"&6\"Mi joven, si lo que dice es cierto, entonces nuestra guerra apenas comienza.\" &e&oDijo S'kellak, preocupado."
+				""
+				"&8&oEn lo profundo del End, la grieta se cierra, y un portal oscuro se abre."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:writable_book"
+			id: "04AF2E026BB918AE"
+			rewards: [
+				{
+					id: "6E74EE6FA0B3D926"
+					item: "prominent_ost:music_disc_convergence"
+					type: "item"
+				}
+				{
+					advancement: "prominent:end_of_voids_invasion"
+					auto: "enabled"
+					criterion: ""
+					id: "085A183D10962F5D"
+					type: "advancement"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[クリックして伝承を読む]"
+			tasks: [{
+				id: "6CD2D01CFB2304DD"
+				title: "続ける"
+				type: "checkmark"
+			}]
+			title: "&e侵攻の終わり"
+			x: -3.008333333333347d
+			y: 15.678571428571402d
+		}
+		{
+			dependencies: ["7CBAFED315D614C3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&e推奨レベル：10"
+				"&c近接戦闘向き。"
+				""
+				"&7ネザーで見出された彼は、味方だと信じていた者たちに呪われた。王国は包囲されて溶岩の海に沈み、王は自らの心と体がゆっくりと朽ちていくのを、ただ無力に見つめることしかできなかった。"
+				""
+				"&7今、未知の力によって蘇ったかつての王の頭にあるのは、ただ復讐のみ。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&eNivel Recomendado: 10"
+				"&cRecomendado para Melee."
+				""
+				"&7Encontrado en el Nether, fue maldecido por quienes pensaba que eran sus aliados. Su reino fue sitiado y cayó bajo el mar de lava, y el Rey solo pudo observar impotente mientras su mente y cuerpo se desmoronaban lentamente."
+				""
+				"&7Ahora resucitado por una fuerza desconocida, el que fue una vez rey solo puede pensar en vengarse."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "5B31D4D4029F1891"
+			rewards: [
+				{
+					id: "79B0D3F4FFF9781D"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "46825316B1A4F7BC"
+					item: "things:hardening_catalyst"
+					type: "item"
+				}
+				{
+					id: "295AB7155070AA62"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"マリウムの武器チェスト\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:mariums_weaponry_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "soulsweapons:end_of_reigns"
+					auto: "invisible"
+					criterion: ""
+					id: "04B95AE7147438F2"
+					title: "ああ、なんと惨めな"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [{
+				entity: "soulsweapons:accursed_lord_boss"
+				icon: "soulsweapons:withered_demon_heart"
+				id: "0F20389F505FF2D8"
+				title: "&c朽ち果てた王を倒す"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &c朽ち果てた王"
+			x: -11.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"&eキャンペーンのボスには、あなたと同じく固有のレベルがある。自分のレベルはインベントリの上部で確認できる。"
+				""
+				"&cつまり、レベルが十分でなければ、ボスを倒せるだけのダメージを与えられないということだ。"
+				""
+				"&7レベル差1につき&c与ダメージが10%減少&7する。たとえば自分がレベル45でボスがレベル50なら、本来与えるはずのダメージの50%しか与えられない。"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "214E47AB3004E7D3"
+			rewards: [{
+				auto: "enabled"
+				icon: "ftbquests:book"
+				id: "73B06E8111436D07"
+				title: "&e第I章を解放"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[クリックして情報を読む]"
+			tasks: [{
+				id: "3A4B95414CAC2233"
+				title: "OK、理解した！"
+				type: "checkmark"
+			}]
+			title: "&c重要な情報：&eボスのレベル"
+			x: -12.234693877551024d
+			y: -4.803571428571431d
+		}
+		{
+			dependencies: [
+				"49C9DC2F3D131A14"
+				"5B31D4D4029F1891"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&eMeet S'kellak at Vaaz to discuss the events after the Fallen Kings."]
+			hide_until_deps_complete: true
+			icon: "prominent:skellak_spawn_egg"
+			id: "7907D42E7950D773"
+			rewards: [{
+				advancement: "prominent:level_10"
+				auto: "no_toast"
+				criterion: ""
+				icon: "prominent:knowledge_scroll"
+				id: "5E6DFE7BBF431E38"
+				title: "&eレベル11～20を解放"
+				type: "advancement"
+			}]
+			subtitle: "&8[クリックして続きを読む]"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:item/flameborn_stone"
+					}
+				}
+				id: "1A9CFBDF10D14168"
+				title: "フレイムボーンの石を使い、スケラクを探す"
+				type: "custom"
+			}]
+			title: "&e不穏な再会"
+			x: -12.222789115646236d
+			y: -0.1964285714285623d
+		}
+		{
+			dependencies: ["7907D42E7950D773"]
+			description: [
+				"&o&7スケラクは諸界の内に不均衡の源を見出せり。今や全ての次元は、虚無のおぞましき気配に穢されてあり。"
+				""
+				"&o&7かつて穏やかなりし生き物らは、その腐敗の手により強大なる異形へと歪められたり。諸界の命運は、汝の双肩に懸かれり。"
+				""
+				"&8日本語"
+				""
+				""
+				"{@pagebreak}"
+				"&o&7S'kellak descubrió una fuente de desequilibrio en los reinos. Todas las dimensiones ahora llevan la mancha de la horrenda presencia del Vacío."
+				""
+				"&o&7Las criaturas que antes eran serenas han sido retorcidas en poderosas aberraciones por su toque corruptor. El destino de los reinos descansa sobre ti."
+				""
+				"&8Español"
+			]
+			hide_until_deps_complete: true
+			icon: "ftbquests:book"
+			id: "7023C0EC0A4686E2"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[クリックして続きを読む]"
+			tasks: [{
+				id: "74DFFCA773E3AF47"
+				title: "続ける"
+				type: "checkmark"
+			}]
+			title: "&6&l第I章：&e虚無の侵攻"
+			x: -12.225170068027204d
+			y: 0.9880952380952479d
+		}
+		{
+			dependencies: ["63A18694A9470D66"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7スケラクの力に照らされしこの賜物は、英雄の勝利の証であると同時に、諸界を守り続けるという誓いでもある。"
+				""
+				"&8日本語"
+				""
+				"{@pagebreak}"
+				"&7Este regalo, iluminado por el poder de S'kellak, significa tanto el triunfo del héroe, y una promesa de protección continua por los reinos."
+				""
+				"&8Español"
+			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "prominent:molten_core"
+			id: "45437B8E9AEEF2E5"
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "&8[クリックして手引きを読む]"
+			tasks: [{
+				id: "40A7C0F467FA6D01"
+				item: "prominent:molten_core"
+				type: "item"
+			}]
+			title: "&e溶融コア"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A8C4B633BAF1EFF"]
+			description: [
+				"&7異形のおよそ125体に1体は、何らかの形で変異しているという知らせを受けた。確率は低いが、これも不吉な眼を手に入れる別の方法になるかもしれない。"
+				""
+				"注意！これは繰り返し可能なクエストだ！必要なだけ、好きなだけ何度でも繰り返すことができる！"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:aberration_limb"
+			id: "734EDDD8FFBE8BC9"
+			rewards: [
+				{
+					id: "75B1DFBED2F09A2F"
+					item: "eldritch_end:ominous_eye"
+					type: "item"
+				}
+				{
+					id: "16BCCE18B98B0D5C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "&8[クリックして伝承と手引きを読む]"
+			tasks: [
+				{
+					entity: "eldritch_end:aberration"
+					icon: "eldritch_end:aberration_spawn_egg"
+					id: "35AF671A9BE7DA4E"
+					title: "&e異形を倒す"
+					type: "kill"
+					value: 125L
+				}
+				{
+					biome: "eldritch_end:primordial_abyss"
+					icon: "eldritch_end:aberration_limb"
+					id: "55CE199477957984"
+					optional_task: true
+					title: "原初の深淵を訪れ、異形と戦う"
+					type: "biome"
+				}
+			]
+			title: "&eこの眼で間に合わせるしかない…"
+			x: -11.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["6EEFBD329C02E34A"]
+			description: ["&7Resetting the Artifact skill tree can be done with the Primordial Scroll, similar to the Knowledge Scroll. You will need to buy this item from &6S'kellak&7 himself using a Cinderstone Trophy."]
+			id: "70718BBE282CD31E"
+			rewards: [{
+				id: "3907E20CB6E46FB3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "&8[クリックして手引きを読む]"
+			tasks: [{
+				consume_items: false
+				icon: "prominent:primordial_scroll"
+				id: "6A356B39F61C978E"
+				item: "prominent:primordial_scroll"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "&eアーティファクトの知識をリセットする"
+			x: -1.5d
+			y: 9.5d
+		}
+	]
+	title: " 虚無の侵攻"
+}

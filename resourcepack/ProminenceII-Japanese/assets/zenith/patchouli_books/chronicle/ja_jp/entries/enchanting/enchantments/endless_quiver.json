@@ -1,0 +1,17 @@
+{
+  "name": "無限の矢筒",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)無限の矢筒$()は、弓用の名匠エンチャントだ。$(p)弓を撃つとき、矢の種類を問わず消費されない。$(p)$(9)無限$()の直接の上位互換とされる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "このエンチャントは、他のMODの矢でさえ無限にするはずだ。"
+    }
+  ]
+}

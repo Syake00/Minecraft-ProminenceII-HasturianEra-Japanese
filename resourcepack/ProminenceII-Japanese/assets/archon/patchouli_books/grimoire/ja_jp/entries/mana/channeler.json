@@ -1,0 +1,17 @@
+{
+  "name": "チャネラー",
+  "icon": "archon:channeler",
+  "category": "archon:mana",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:channeler",
+      "text": "チャネラーは、マナをブロックに注ぎ込み、特定のアイテムを生み出すための中核アイテムだ。チャネリングに必要なマナ量はレシピごとに異なり、生み出されるアイテムの用途もさまざまだ。チャネリングのレシピをすべて確認するには、REIの利用をおすすめする。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:channeler"
+    }
+  ]
+}

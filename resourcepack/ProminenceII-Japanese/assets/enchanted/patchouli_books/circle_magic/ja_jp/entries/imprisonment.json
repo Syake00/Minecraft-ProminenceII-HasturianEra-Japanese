@@ -1,0 +1,17 @@
+{
+  "name": "幽閉",
+  "icon": "minecraft:iron_bars",
+  "category": "enchanted:creature",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Imprisonment",
+      "text": "モンスターが円から出られないようにする。$(br2)効果は高いが、この結界は決して破れないわけではない。高速移動やテレポートでモンスターが脱出することがある。$(br2)毎ティック追加で3の力が必要"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:imprisonment"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,19 @@
+{
+  "name": "耐性",
+  "icon": "minecraft:textures/mob_effect/resistance.png",
+  "category": "zenith:potion/recipes",
+  "flag": "zenith:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)耐性$()は、バニラではレシピのない、かなり有用な効果だ。$(p)1レベルにつき、あらゆる原因のダメージを20%軽減する。$(p)$(l:zenith:potion/effects/sundering)破砕$()のポーションをクラフトするのにも必要になる。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "醸造レシピ",
+      "item": "minecraft:shulker_shell",
+      "text": "このポーションは、奇妙なポーションとシュルカーの殻でクラフトできる。$(p)通常の材料で、効果時間の延長、効果の強化、スプラッシュポーション化が可能だ。"
+    }
+  ]
+}

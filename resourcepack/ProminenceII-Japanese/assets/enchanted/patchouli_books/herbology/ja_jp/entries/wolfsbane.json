@@ -1,0 +1,29 @@
+{
+  "name": "トリカブトの花",
+  "icon": "enchanted:textures/item/wolfsbane_flower.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "トリカブト（アコニツム）は、ヨーロッパ、北アメリカ、アジアの山岳地帯に自生する多くの顕花植物の総称だ。$(br2)トリカブトの根には、強力な神経毒かつ心臓毒であるアコニチンが大量に含まれている。$(br2)$(bold)入手方法：$()$(br)背の高い草からドロップする"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:wolfsbane[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

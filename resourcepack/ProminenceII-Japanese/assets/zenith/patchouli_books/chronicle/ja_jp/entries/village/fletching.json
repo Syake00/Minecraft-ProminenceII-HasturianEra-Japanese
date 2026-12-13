@@ -1,0 +1,44 @@
+{
+  "name": "矢細工",
+  "icon": "minecraft:fletching_table",
+  "category": "zenith:village/village",
+  "flag": "zenith:village",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Zenithは、$(9)矢細工$()という新しいクラフトを導入する。$(p)これにより、矢をより効率的に作れる。$(p)このクラフトとともに、新しい矢も追加される。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:obsidian_arrow",
+      "link_recipe": true,
+      "text": "$(9)黒曜石の矢$()は通常の矢の純粋な上位版だ。$(p)すべての遠距離攻撃のダメージが20%増加する。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:broadhead_arrow",
+      "anchor": "broadhead",
+      "link_recipe": true,
+      "text": "$(9)ブロードヘッドの矢$()は、長期戦に最適だ。$(p)命中するたびに出血を与える。命中が重なるごとに持続時間が更新され、対象の出血レベルが上昇する。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:explosive_arrow",
+      "link_recipe": true,
+      "text": "$(9)爆発する矢$()は、集団戦に最適だ。$(p)着弾時に爆発を起こす。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:iron_mining_arrow",
+      "link_recipe": true,
+      "text": "$(9)鉄の採掘矢$()は、空飛ぶツルハシのような矢だ。$(p)この矢が当たったブロックは、鉄のツルハシで壊したかのように採掘される。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:diamond_mining_arrow",
+      "link_recipe": true,
+      "text": "$(9)ダイヤモンドの採掘矢$()は、さらに優れた空飛ぶツルハシだ！$(p)この矢が当たったブロックは、ダイヤモンドのツルハシで壊したかのように採掘される。"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "充填の儀式",
+  "description": "魔術を使って付与された物体に力を与えることを充填と呼ぶ。これはプレイヤー、生物、無生物のいずれにも有効だ。",
+  "icon": "enchanted:attuned_stone_charged",
+  "sortnum": 0
+}

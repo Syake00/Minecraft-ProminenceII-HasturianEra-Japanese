@@ -1,0 +1,17 @@
+{
+  "key.category.amecs.skin_layers": "Amecs スキンレイヤー",
+  "key.amecs.toggle_auto_jump": "オートジャンプの切り替え",
+  "key.amecs.toggle_cape": "ケープの切り替え",
+  "key.amecs.toggle_hat": "帽子の切り替え",
+  "key.amecs.toggle_jacket": "ジャケットの切り替え",
+  "key.amecs.toggle_left_pants_leg": "左ズボンの切り替え",
+  "key.amecs.toggle_left_sleeve": "左袖の切り替え",
+  "key.amecs.toggle_right_pants_leg": "右ズボンの切り替え",
+  "key.amecs.toggle_right_sleeve": "右袖の切り替え",
+  "key.amecs.alternative_escape": "Escape（代替キー）",
+  "amecs.toggled.on": "%sを有効化",
+  "amecs.toggled.off": "%sを無効化",
+  "amecs.toggled.auto_jump": "オートジャンプ",
+  "amecs.search.placeholder": "検索... （=でキー検索、=%%で競合を検索）",
+  "amecs.search.no_results": "結果が見つかりません"
+}

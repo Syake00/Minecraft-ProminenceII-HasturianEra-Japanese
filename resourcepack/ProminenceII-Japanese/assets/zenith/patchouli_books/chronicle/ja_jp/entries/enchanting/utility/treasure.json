@@ -1,0 +1,19 @@
+{
+  "name": "宝物エンチャント",
+  "icon": "zenith:treasure_shelf",
+  "category": "zenith:enchanting/utility",
+  "flag": "zenith:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "宝物エンチャントは、通常エンチャントテーブルでは入手できない特別なエンチャントだ。$(p)しかし、$(9)秘術の宝物のディープシェルフ$()でこれを解決できる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:treasure_shelf",
+      "title": "秘術の宝物",
+      "text": "この本棚を有効なスロットに置くと、エンチャント時に宝物エンチャントが出現するようになる。$(p)ほとんどの$(4)呪い$()は宝物エンチャントであることを覚えておこう。"
+    }
+  ]
+}

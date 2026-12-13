@@ -1,0 +1,41 @@
+{
+  "name": "ブラックストーンの祭壇",
+  "icon": "minecraft:dragon_egg",
+  "category": "adventurez:block_category",
+  "pages": [
+    {
+      "type": "text",
+      "title": "ブラックストーンの祭壇",
+      "text": "この祭壇はネザーの深部で見つかるブラックストーンで作られている。ネザー内で組み上げれば、これまで見たこともない最凶の怪物を召喚できる。"
+    },
+    {
+      "type": "multiblock",
+      "text": "台座部分はどの種類のブラックストーンでも組み立てられる",
+      "multiblock": {
+        "pattern": [
+          [
+            "     S     ",
+            " PPPPPPPPP ",
+            " PCCCCCCCP ",
+            " PCPPPPPCP ",
+            " PCPOOOPCP ",
+            "SPCPO0OPCPS",
+            " PCPOOOPCP ",
+            " PCPPPPPCP ",
+            " PCCCCCCCP ",
+            " PPPPPPPPP ",
+            "     S     "
+          ]
+        ],
+        "mapping": {
+          "S": "adventurez:chiseled_polished_blackstone_holder",
+          "P": "minecraft:polished_blackstone",
+          "O": "minecraft:polished_blackstone_bricks",
+          "C": "minecraft:cracked_polished_blackstone_bricks",
+          "0": "minecraft:polished_blackstone"
+        },
+        "symmetrical": true
+      }
+    }
+  ]
+}

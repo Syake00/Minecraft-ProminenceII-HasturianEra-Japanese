@@ -1,0 +1,13 @@
+{
+  "name": "誘惑",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)誘惑$()は、クワ用のエンチャントだ。$(p)このエンチャントが付いたクワを持つと、すべての動物が繁殖用のアイテムを持っているかのようについてくる。"
+    }
+  ]
+}

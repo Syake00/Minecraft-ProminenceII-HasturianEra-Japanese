@@ -1,0 +1,42 @@
+{
+  "name": "エンドの呪文",
+  "icon": "archon:ender_tome",
+  "category": "archon:spells",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "エンドの呪文は、エンドシティやストロングホールドの書庫で見つかる。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ダークボール",
+      "text": "虚無のビームを放ち、モブに命中するとドラゴンブレスのゾーンを生み出す。$(li)マナ消費：10"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "スワップ",
+      "text": "対象と位置を入れ替える。$(li)マナ消費：40 $(li)射程：20"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "エンダー",
+      "text": "使用者のエンダーチェストのインベントリを即座に開く。$(li)マナ消費：20"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "影",
+      "text": "使用者を影に変え、10秒間（呪文威力1ごとに＋2秒）飛行と壁のすり抜けを可能にする。$(li)マナ消費：50"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ワープ",
+      "text": "見ている方向へ8ブロック（呪文威力1ごとに＋1ブロック）テレポートする。$(li)マナ消費：10"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "アストロフォール",
+      "text": "対象の頭上に流星を生み出し、落下して着弾すると爆発する。$(li)マナ消費：80"
+    }
+  ]
+}

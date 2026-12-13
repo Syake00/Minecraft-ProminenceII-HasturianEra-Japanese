@@ -1,0 +1,17 @@
+{
+  "name": "出血",
+  "icon": "zenith_attributes:textures/mob_effect/bleeding.png",
+  "category": "zenith:potion/effects",
+  "flag": "zenith:potion",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)出血$()は、$(l:zenith:village/fletching#broadhead)ブロードヘッドの矢$()によって付与される悪い効果だ。$(p)2秒ごとにダメージを受ける。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ダメージは$(c)出血$()のレベルが上がるほど増加する。$(p)$(c)出血$()によるダメージは防具を貫通する。"
+    }
+  ]
+}

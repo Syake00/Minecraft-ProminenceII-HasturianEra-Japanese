@@ -1,0 +1,19 @@
+{
+  "name": "衰弱",
+  "icon": "minecraft:textures/mob_effect/wither.png",
+  "category": "zenith:potion/recipes",
+  "flag": "&zenith:potion,!zenith:wstloaded",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)衰弱$()は通常クラフトできない敵対的な効果だ。$(p)かかっている間は、毎ティックダメージを受ける。$(p)毒と違い、このダメージは致死性だ。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "醸造レシピ",
+      "item": "minecraft:wither_skeleton_skull",
+      "text": "このポーションは、奇妙なポーションとウィザースケルトンの頭蓋骨でクラフトできる。$(p)通常の材料で、効果時間の延長、効果の強化、スプラッシュポーション化が可能だ。"
+    }
+  ]
+}

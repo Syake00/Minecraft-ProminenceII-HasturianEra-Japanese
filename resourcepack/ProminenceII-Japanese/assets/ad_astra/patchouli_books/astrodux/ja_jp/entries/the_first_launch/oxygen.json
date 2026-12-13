@@ -1,0 +1,34 @@
+{
+  "name": "酸素",
+  "icon": "ad_astra:oxygen_loader",
+  "sortnum": 5,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "この時点でロケットは打ち上げられるが、月には酸素がないため、おそらくすぐに死んでしまう。月で生き延びるには、酸素供給つきの宇宙服と十分な酸素の備蓄が必要だ。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:space_helmet",
+      "recipe2": "ad_astra:space_suit"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:space_pants",
+      "recipe2": "ad_astra:space_boots"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "酸素",
+      "item": "ad_astra:oxygen_bucket",
+      "text": "酸素を得るには、水から抽出しなければならない。そのために酸素充填機が必要だ。クラフトして左のタンクに水を入れると、酸素に変換されていく。十分な酸素が貯まるまで、この作業を何度も繰り返そう。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "酸素充填機",
+      "recipe": "ad_astra:oxygen_loader",
+      "text": "酸素はバケツ、宇宙服、ガスタンクに回収して取り出せる。十分な酸素が揃えば、最初のロケットの打ち上げはもう目前だ！"
+    }
+  ]
+}

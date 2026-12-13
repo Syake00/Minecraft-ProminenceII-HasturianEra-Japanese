@@ -1,0 +1,512 @@
+{
+	autofocus_id: "33961F7EE650AA60"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_started"
+	group: "5EA21B61C2E147CB"
+	icon: "minecraft:grass_block"
+	id: "7539C31213D86E55"
+	images: [
+		{
+			height: 1.0d
+			image: "prominent:textures/text/the_basics.png"
+			rotation: 0.0d
+			width: 2.504166666666667d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			image: "prominent:textures/text/storage.png"
+			rotation: 0.0d
+			width: 2.504166666666667d
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			color: 11250603
+			height: 7.311518324607329d
+			image: "prominent:textures/text/prominence-desc.png"
+			rotation: 0.0d
+			width: 10.5d
+			x: 0.0d
+			y: -7.5d
+		}
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["25A207BCEA963D3B"]
+			description: [
+				"&7プロミネンスでは&6クエストブック&7がとても重要で、ゲームの進行の大部分を案内してくれる。"
+				""
+				"&7&6クエストブック&7には、インベントリ左上の本のアイコンをクリックすると簡単にアクセスできる。"
+				""
+				"&7クエストを開くと、左側にはクエスト完了に必要なタスクが、右側には獲得できる報酬が表示される。"
+			]
+			id: "6E9F5146EA3F505F"
+			rewards: [{
+				id: "78B218622FE5FA2B"
+				type: "xp"
+				xp: 2
+			}]
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "4184344EFBA63388"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:crops"
+					}
+				}
+				title: "果物か野菜を見つけよう！"
+				type: "item"
+			}]
+			title: "&f&lガイド&r：&aクエスト！"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2BE6B7EC6F6CC58B"]
+			id: "52C0EB35542648C6"
+			rewards: [{
+				id: "3685CADB8B28BF24"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			subtitle: "銅を採掘し、&e無地のチェストアップグレード&rを使って&6チェスト&r用の銅アップグレードを作ろう！"
+			tasks: [{
+				id: "1C2CEDE48DF1D506"
+				item: "ironchests:copper_chest_upgrade"
+				type: "item"
+			}]
+			title: "&e&lアップグレード：&f &fチェスト"
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6E9F5146EA3F505F"]
+			description: ["To open the &2Quest Chapters&r screen, close this quest and move your cursor to the left. Each chapter has a different set of quests that fit into that theme."]
+			icon: "minecraft:filled_map"
+			id: "33961F7EE650AA60"
+			rewards: [{
+				id: "10944260335D83B1"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "diamond"
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "6E754EF86972872E"
+				title: "ここをクリック！"
+				type: "checkmark"
+			}]
+			title: "&f&lガイド：&r&aチャプター"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			id: "2BE6B7EC6F6CC58B"
+			rewards: [
+				{
+					id: "578E739C5F5BB9AC"
+					item: "ironchests:blank_chest_upgrade"
+					type: "item"
+				}
+				{
+					id: "4FA5E60B4E68FDBF"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "55DC8F156573C515"
+					item: "travelersbackpack:backpack_tank"
+					type: "item"
+				}
+			]
+			subtitle: "&6チェスト&rをクラフトしよう。後でアップグレードできる。"
+			tasks: [{
+				id: "17209749B99F5873"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:chests"
+					}
+				}
+				title: "チェストをクラフト"
+				type: "item"
+			}]
+			title: "&f&lガイド&r：&aチェストのクラフト"
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2BE6B7EC6F6CC58B"]
+			description: [
+				"&9バックパック&rを装備するには、&9バックパック&rのメニューにある装備アイコンをクリックしよう。"
+				""
+				"&9バックパック&rを装備すると、&bB&rキーで開けるようになる。"
+				""
+				"&9バックパック&rは複数のティアにアップグレードできる。特別な効果を持つ&9バックパック&rはルートチェストで見つかる。"
+				""
+				"&9バックパック&rの全種類を見るには、&eREI&rの検索バーで&d@traveler&rと検索しよう。"
+				""
+				"この検索バーはインベントリの下部にある。"
+				""
+				"インベントリ右側のアイテムリストにあるアイテムをクリックすると、そのレシピと用途が表示される。"
+				""
+				"アイテムにカーソルを合わせて&bR&rや&bU&rを押しても、そのレシピ（Recipe）と用途（Uses）を確認できる。"
+			]
+			hide_dependency_lines: true
+			id: "702ED6D1B159048D"
+			rewards: [{
+				id: "1510D8B226901BAD"
+				item: "travelersbackpack:blank_upgrade"
+				type: "item"
+			}]
+			shape: "rsquare"
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "524D333C37CC1E78"
+				item: {
+					Count: 1
+					id: "travelersbackpack:standard"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "&e&lアップグレード：&f インベントリ"
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: [
+				"&a[M]&rを押して&eワールドマップ&rを開こう。"
+				""
+				"&eチャンクを保護&rするには、チャンクの上で右クリックして&e選択範囲を保護（Claim Selected）&rを選ぶだけでよい。"
+				""
+				"サーバーによっては、保護できるチャンク数の上限が通常より少ない場合がある。上限を使い切らないよう気をつけよう。"
+			]
+			icon: "supplementaries:slice_map"
+			id: "723951CD2A49AEB7"
+			rewards: [{
+				id: "3232A941301388D8"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			size: 0.75d
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "1BC73062E2DC9CB8"
+				title: "クリックして続行！"
+				type: "checkmark"
+			}]
+			title: "&e&lマルチプレイ：&dチャンク保護"
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["002FC90E5914D9C2"]
+			description: [""]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/dialogue/heads/skellak.png"
+				}
+			}
+			id: "2F5A3E304ABAADF6"
+			rewards: [{
+				id: "2CBB2CDF05805373"
+				item: "prominent_ost:music_disc_iv"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&e他のチャプターで旅を続けよう！"
+			tasks: [{
+				id: "721111D6BBD02194"
+				title: "ここをクリックして続行！"
+				type: "checkmark"
+			}]
+			title: "&6&lプロミネンスへようこそ！"
+			x: 3.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			id: "002FC90E5914D9C2"
+			rewards: [{
+				id: "09883A3C64098DAA"
+				item: "fwaystones:waystone_scroll"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "拠点間を移動する最も簡単な方法は&eウェイストーン&rを使うこと。ウェイストーンは村に自然生成されるほか、クラフトもできる。"
+			tasks: [{
+				icon: "fwaystones:waystone"
+				id: "70CE3441ADA82DBA"
+				observe_type: 0
+				timer: 0L
+				title: "ウェイストーンを使おう！"
+				to_observe: "fwaystones:waystone"
+				type: "observation"
+			}]
+			title: "&f&l基本：&dテレポート"
+			x: 2.017857142857146d
+			y: -2.2207367240089795d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: [
+				"&7タレントツリーはレベル上げと並び、プロミネンスにおけるプレイヤー成長の最も重要な手段だ。これによってステータスを強化し、新たな能力を解放できる。"
+				""
+				"&7タレントツリーはレベルと直結しており、2レベルごとにタレントポイントを1つ獲得できる。"
+				""
+				"&7&eN&7キーで開ける。リセットするには&e知識の巻物&7を使おう。このアイテムは使用時に消費され、タレントポイントが返還される。"
+			]
+			icon: "prominent:knowledge_scroll"
+			id: "6F99CB89833D7AA2"
+			rewards: [{
+				id: "19F81DCB4196EE34"
+				item: "prominent:knowledge_scroll"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "31F7356F773E8E8E"
+				title: "ここをクリックして続行"
+				type: "checkmark"
+			}]
+			title: "&d&l成長：&e&lタレント"
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: ["&7All tools will have a random &erarity&7. This will affect their stats. To improve the rarity, you can &ereforge the tools&7 using the second tab in the anvil. You will require &ea tool-specific material&7 and &eone of the 3 ores&7 to successfully change its rarity. &cYou can read the \"Reforging\" tutorial for more info!"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "tiered:textures/gui/anvil_tab_icon.png"
+				}
+			}
+			id: "58AD6DBD81B67C1C"
+			rewards: [
+				{
+					count: 32
+					id: "4EB0CB7EF7E56D4D"
+					item: "tiered:limestone_chunk"
+					type: "item"
+				}
+				{
+					id: "64D9D6301277044B"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "2AC258EF05B19E8F"
+				item: "minecraft:anvil"
+				title: "金床を入手"
+				type: "item"
+			}]
+			title: "&f&l基本：&e&lレアリティ\\&リフォージ"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: [
+				""
+				"&7プレイヤー成長の核となるのがレベルだ。インベントリの左上に表示される。"
+				""
+				"&7レベルは敵との戦闘やボスの撃破といった戦闘経験によって上昇する。敵の強さが自分のレベルに合わせてスケールするほか、特定のボスに挑むための進行条件にもなる。"
+				""
+				"&7レベルが上がるたびに最大体力が増加する。"
+				""
+				"&eボス戦によっては、必要レベルに達していることが不可欠！推奨レベルがあるボスは、そのクエストの説明に記載されている。"
+				""
+				"&cプレイヤーレベルは、ホットバーに表示される経験値レベルとは別物だ！"
+			]
+			icon: "minecraft:writable_book"
+			id: "72EE0A2E9D410B2C"
+			rewards: [{
+				id: "645DC116254AAA07"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "7E40E783D7E377CB"
+				title: "ここをクリックして続行"
+				type: "checkmark"
+			}]
+			title: "&d&l成長：&6&l レベルアップ"
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"72EE0A2E9D410B2C"
+				"6F99CB89833D7AA2"
+			]
+			description: [
+				"&7到達できる最大レベルはキャンペーンの進行度に連動している。"
+				""
+				"&7レベルが上がらず行き詰まっている場合は、次のレベル帯がまだ解放されていない。"
+				""
+				"- &eレベル1〜10："
+				"&7最初から解放済み"
+				""
+				"- &eレベル11〜20："
+				"&7最初の2体のボスのどちらかを倒すと解放。"
+				""
+				"- &eレベル20〜50："
+				"&7&d虚無の侵攻&7キャンペーンの&eプロローグ&7をクリアすると解放。"
+				""
+				"- &eレベル51〜65："
+				"&7&eハスター時代&7キャンペーンを開始すると解放。"
+				""
+				"&6現在の最大レベルは65。"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "simplyskills:textures/mob_effect/undying.png"
+				}
+			}
+			id: "600F88849D115EDD"
+			shape: "hexagon"
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "17D457CEC7A4515B"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&d&l成長：&e&l レベル上限"
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2F5A3E304ABAADF6"]
+			description: [
+				"&eプロミネンスの公式Wikiはこちら：&9https://rpg.prominence.wiki &8（リンクはクリック不可）"
+				""
+				"&710時間以上かけて読めるほどのコンテンツがあり、詳しいチュートリアル、上級者向けガイド、特定MODのガイド、伝承、便利なヒントなど盛りだくさん！しかも、時間とともにどんどん拡充されているのが一番の魅力だ！"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "emi_loot:textures/gui/random_book.png"
+				}
+			}
+			id: "2B96D4BA73511402"
+			shape: "diamond"
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "6D8469C9D4BE7FB6"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&eプロのヒント：&7Wikiをチェック！"
+			x: 5.0535714285714235d
+			y: -2.6135938668661183d
+		}
+		{
+			dependencies: ["2F5A3E304ABAADF6"]
+			description: [
+				"&eチュートリアルのクエストラインは、必ず知っておくべき重要な情報だ。"
+				""
+				"&7それこそが永遠の知識を得る道だと言う者もいる。"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "emi_loot:textures/gui/random_book.png"
+				}
+			}
+			id: "0773C097052A3D27"
+			rewards: [{
+				count: 2
+				id: "61403C9010BD08CE"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "54CE4C73454909E0"
+				title: "続行"
+				type: "checkmark"
+			}]
+			title: "&eプロのヒント：&7チュートリアルをやろう！"
+			x: 5.053571428571431d
+			y: -1.6850224382946877d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: [
+				"&7パーティメンバー間でPvPを有効にするには&e/opacpvp&7を使おう。PvPに参加するプレイヤー全員が有効にする必要があるので注意。"
+				""
+				"&n&7代わりに&c\"P\"&r&n&7キーを押すと、&nプレイヤーを招待して同盟を組める。&r"
+			]
+			icon: "supplementaries:slice_map"
+			id: "239866A8BF58469A"
+			rewards: [{
+				id: "39486CD50933E2A6"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			size: 0.75d
+			subtitle: "クリックして説明を読もう！"
+			tasks: [{
+				id: "5216CF72CFF2B653"
+				title: "クリックして続行！"
+				type: "checkmark"
+			}]
+			title: "&e&lマルチプレイ：&dパーティ"
+			x: -1.482142857142854d
+			y: -3.292165295437549d
+		}
+		{
+			description: [
+				"&7かつて滅びた二人の王が、不死の悪魔として蘇った。スケラクはあなたに調査を、そして必要とあらば討伐を求めている。これはもっと大きな何かの一端かもしれない。"
+				""
+				"&cクエストブック左側にある「虚無の侵攻」カテゴリーに入り、キャンペーンを開始しよう。"
+				""
+				"&e以下のクエストラインでは、クエスト、プレイヤーレベル、マルチプレイでのチャンク保護など、ゲームプレイの基本を学べる。"
+			]
+			id: "25A207BCEA963D3B"
+			shape: "square"
+			subtitle: "&7チュートリアルを完了"
+			tasks: [{
+				advancement: "prominent:intro/reaching_overworld"
+				criterion: ""
+				id: "010557879E57CE4A"
+				title: "チュートリアルを完了"
+				type: "advancement"
+			}]
+			title: "&eヴァーズを出て、未知なる地へ！"
+			x: 0.0d
+			y: -0.5d
+		}
+	]
+	title: " &eはじめに"
+}

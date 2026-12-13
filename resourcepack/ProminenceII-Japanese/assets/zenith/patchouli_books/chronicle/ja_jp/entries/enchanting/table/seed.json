@@ -1,0 +1,16 @@
+{
+  "name": "エンチャントシード",
+  "icon": "minecraft:wheat_seeds",
+  "category": "zenith:enchanting/table",
+  "flag": "zenith:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "エンチャントに関するあらゆる要素(および他の一部の仕組み)は、$(9)エンチャントシード$()に基づいている。$(p)シードは、エンチャントテーブルでアイテムにエンチャントするたびに変化する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "シードが変わらない限り、シードに基づくランダムな結果はすべて同じままだ。$(p)たとえば、特定のスロットにどのエンチャントが選ばれるかは、シードに基づくランダムな結果である。"
+    }
+  ]
+}

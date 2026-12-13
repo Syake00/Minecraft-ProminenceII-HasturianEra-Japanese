@@ -1,0 +1,28 @@
+{
+  "name": "より良い燃料",
+  "icon": "ad_astra:cryo_freezer",
+  "sortnum": 6,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "極低温冷凍機",
+      "item": "ad_astra:cryo_freezer",
+      "text": "燃料の入手は難しい。海へ繰り出し、石油の噴出を探さなければならないからだ。極低温冷凍機は、より優れた燃料である極低温燃料を得る新たな手段をもたらす。極低温燃料は精製燃料よりはるかに効率が良く、バケツ1杯だけでロケットを打ち上げられる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "これは氷片を集めて作る。氷片は寒冷な惑星の地下で鉱石として見つかる。氷片を極低温冷凍機に入れると、25 mBの極低温燃料に変換される。氷、氷塊、青氷を燃料に変換することもできる。最低2バケツ分（打ち上げ用と帰還用に1つずつ）を作ったら、バケツをロケットの燃料スロットに入れよう。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:cryo_freezer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "極低温燃料",
+      "item": "ad_astra:cryo_fuel_bucket",
+      "text": "極低温燃料は優れた燃料であるだけでなく、他にも特性がある。設置すると、溶岩のように中にいるものにダメージを与える。また水を凍らせるため、無限の氷の供給源にもなる。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "地獄のチョーク",
+  "icon": "enchanted:nether_chalk",
+  "category": "enchanted:performing_rites",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "地獄のチョークは、燃えているように見える深紅のチョークだ。$(br2)ネザー、悪魔的存在、炎にまつわるほとんどの儀式に使われる。大釜で作る必要がある。"
+    },
+    {
+      "type": "enchanted:cauldron_recipe",
+      "recipe": "enchanted:witch_cauldron/nether_chalk"
+    }
+  ],
+  "read_by_default": true
+}

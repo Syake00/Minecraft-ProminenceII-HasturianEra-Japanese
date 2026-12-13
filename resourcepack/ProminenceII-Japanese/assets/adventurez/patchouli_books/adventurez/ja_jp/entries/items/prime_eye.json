@@ -1,0 +1,16 @@
+{
+  "name": "プライム・アイ",
+  "icon": "adventurez:prime_eye",
+  "category": "adventurez:item_category",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "adventurez:prime_eye",
+      "text": "プライム・アイは「アイ」の残骸で、アイを倒すとドロップすることがある。金床でエンダーパールを詰めると、投げたときに自分が受けるダメージが減る"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

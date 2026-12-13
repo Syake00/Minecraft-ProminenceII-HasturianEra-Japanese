@@ -1,0 +1,37 @@
+{
+  "name": "大地の呪文",
+  "icon": "archon:rumble_tome",
+  "category": "archon:spells",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "大地の呪文は、廃坑や砂漠の神殿で見つかる。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ランブル",
+      "text": "地震を起こし、対象を鈍化させて、影響を受けたプレイヤーの画面を揺らす（設定変更可）。$(li)マナ消費：40 $(li)射程：20"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "クラッシュ",
+      "text": "狙ったブロックを即座に破壊してドロップさせる。鉄ティアまでのツルハシで採掘可能なブロックにのみ有効。$(li)マナ消費：2"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "スパイク",
+      "text": "対象の足元にスパイクを生み出し、対象を跳ね上げる。着地するとダメージを受ける。$(li)マナ消費：20 $(li)射程：20"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "テレイン・トス",
+      "text": "地形の塊を撃ち出し、ダメージと強いノックバックを与える。$(li)マナ消費：10"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "激怒",
+      "text": "激怒のステータス効果を7秒間（呪文威力1ごとに＋2秒）付与する。$(li)マナ消費：40"
+    }
+  ]
+}

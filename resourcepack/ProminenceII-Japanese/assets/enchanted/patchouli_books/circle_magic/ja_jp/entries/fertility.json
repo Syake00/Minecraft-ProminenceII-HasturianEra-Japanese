@@ -1,0 +1,26 @@
+{
+  "name": "豊穣",
+  "icon": "minecraft:emerald",
+  "category": "enchanted:world",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Fertility",
+      "text": "広範囲の植物を成長させ、病気の動物を癒やし、ゾンビ村人を治療する。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:fertility"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Fertility",
+      "text": "広範囲の植物を成長させ、病気の動物を癒やし、ゾンビ村人を治療する。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:fertility_charged"
+    }
+  ],
+  "read_by_default": true
+}

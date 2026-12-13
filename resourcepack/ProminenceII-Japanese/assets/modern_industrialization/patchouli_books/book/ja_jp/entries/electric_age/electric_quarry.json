@@ -1,0 +1,18 @@
+{
+  "name": "より良いマルチブロック",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:electric_quarry",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/electric_quarry_asbl",
+      "text": "電気採石場は蒸気採石場の電気版だ。アイテムとエネルギーを与えれば、資源がGO BRRR！と湧き出すのを眺められる。$(br2)構造は蒸気採石場とまったく同じ。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/advanced_large_steam_boiler_asbl",
+      "text": "より良く、より大きな大型蒸気ボイラー！この上位版は、最大1024 mb/tの蒸気を生産できる！"
+    }
+  ],
+  "sortnum": 108
+}

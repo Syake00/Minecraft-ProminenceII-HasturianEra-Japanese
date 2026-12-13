@@ -1,0 +1,16 @@
+{
+  "name": "愛の調合薬",
+  "icon": "enchanted:brew_of_love",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "この調合薬を投げると、周囲のすべての動物が恋に落ちる。"
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/brew_of_love"
+    }
+  ],
+  "read_by_default": true
+}

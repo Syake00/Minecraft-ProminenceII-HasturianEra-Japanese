@@ -1,0 +1,16 @@
+{
+  "name": "調律された石",
+  "icon": "enchanted:attuned_stone",
+  "category": "enchanted:crafting_materials",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "調律された石は、より高い魔術的親和性を持つよう改造されたダイヤモンドだ。祭壇の力を持ち運べる容器として充填でき、祭壇がなくても魔法円の術を使えるようになるほか、多くの魔術的な道具の作成にも使われる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:attuned_stone"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,39 @@
+{
+  "name": "高度な機械",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:advanced_machine_hull",
+  "pages": [
+    {
+      "type": "spotlight",
+      "title": "アルミニウム",
+      "item": "modern_industrialization:aluminum_ingot",
+      "text": "アルミニウムは、より高度な機械を作るための素材だ。他の電気機械と同様に、これらの新しい機械もLVケーブルにしか接続しない。ボーキサイトの粉を電気溶鉱炉に入れると、アルミニウムのナゲットが手に入る。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/centrifuge_asbl",
+      "text": "遠心分離機は、アイテムを高速で回転させて分離する。炭素の粉を作ったり、鋼やシリコンのより良いレシピを解放したりできる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/chemical_reactor_asbl",
+      "text": "化学反応炉は、アイテムや液体を反応させられる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/distillery_asbl",
+      "text": "蒸留機は、様々な液体をより軽い成分に分ける。石油精製でとても役立つ。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/electrolyzer_asbl",
+      "text": "電解機は、強力な電流を用いて、素材を様々な成分に分解できる。ボーキサイトの粉を電気分解するとアルミニウムの粉が得られ、それをEBFで直接アルミニウムのインゴットに精錬できる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/configurable_tank_asbl",
+      "text": "設定可能タンクは、設定可能チェストの液体版だ。$(br2)それぞれ16バケツ分を保持できる9つの設定可能スロットと、自動搬出機能を備えている！多種多様な液体のオートメーションに便利だ！"
+    }
+  ],
+  "sortnum": 107
+}

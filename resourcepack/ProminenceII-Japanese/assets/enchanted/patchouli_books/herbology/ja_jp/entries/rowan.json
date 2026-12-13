@@ -1,0 +1,29 @@
+{
+  "name": "ナナカマドの木",
+  "icon": "enchanted:textures/block/rowan_sapling.png",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ナナカマド（マウンテンアッシュ）は、ヨーロッパ原産の小型の落葉樹で、魔女術やオカルトで多くの用途がある。$(br2)ナナカマドの魔術的親和性は他の木にほとんど並ぶものがなく、邪悪な存在から身を守る力があるとされる。$(br2)$(bold)入手方法：$()$(br)小さな植物から変異させる。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:rowan_sapling"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

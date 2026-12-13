@@ -1,0 +1,10 @@
+{
+  "serverbrowser.button.next_page": "次へ：%s",
+  "serverbrowser.button.prev_page": "前へ",
+  "serverbrowser.button.register": "サーバーを登録",
+  "serverbrowser.button.filter": "サーバーを絞り込み",
+  "serverbrowser.button.history": "履歴（開発中）",
+  "serverbrowser.button.favorite": "お気に入り",
+  "serverbrowser.error.unreachable_website": "現在、ウェブサイトに接続できません",
+  "serverbrowser.server.official": "公式"
+}

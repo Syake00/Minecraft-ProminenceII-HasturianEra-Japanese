@@ -1,0 +1,12 @@
+{
+  "modmenu.descriptionTranslation.skinlayers3d": "プレイヤーのスキンレイヤーを3Dで描画する",
+  "text.skinlayers.tab.player": "プレイヤー",
+  "text.skinlayers.tab.heads": "プレイヤーの頭",
+  "text.skinlayers.tab.other": "その他の設定",
+  "text.skinlayers.compatibilityMode.enable": "互換モード",
+  "text.skinlayers.compatibilityMode.enable.tooltip": "レイヤーを別の方法で描画する。他のMODとの互換性の問題が解消される場合がある",
+  "text.skinlayers.irisCompatibilityMode.enable": "Iris互換モード",
+  "text.skinlayers.irisCompatibilityMode.enable.tooltip": "レイヤーを別の方法で描画する。Irisのシェーダー使用時の不自然な影や色を修正する。必要なときのみ有効にすること。角の接続部分は壊れる。",
+  "text.skinlayers.applySodiumWorkaround.enable": "Sodium用の回避策",
+  "text.skinlayers.applySodiumWorkaround.enable.tooltip": "一部のバージョンのSodiumでキューブの面が反転する問題（？）の回避策。Sodiumを使用していて、スキンレイヤーの側面が欠けるなどの表示不具合がある場合のみ有効にすること。"
+}

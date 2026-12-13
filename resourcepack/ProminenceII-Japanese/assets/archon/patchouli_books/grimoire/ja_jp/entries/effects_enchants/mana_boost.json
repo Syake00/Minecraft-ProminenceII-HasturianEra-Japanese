@@ -1,0 +1,12 @@
+{
+  "name": "マナブースト",
+  "icon": "archon:textures/mob_effect/mana_boost.png",
+  "category": "archon:effects_enchants",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "マナブーストのステータス効果は、レベルごとに使用者の最大マナを$(#2895CB)50$()増加させる。$(l:archon:mana/mana_catalysts)マナ触媒$()によって付与されるほか、コマンドでも付与できる。"
+    }
+  ]
+}

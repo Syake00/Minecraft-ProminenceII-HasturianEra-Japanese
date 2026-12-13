@@ -1,0 +1,7 @@
+{
+  "name": "ボス",
+  "description": "$(9)ボス$()とは、アフィックスの力を引き出した敵のことだ。$(p)固有の名前と強力な装備で見分けられることが多い。",
+  "icon": "zenith:boss_summoner",
+  "flag": "zenith:adventure",
+  "parent": "zenith:adventure/adventure"
+}

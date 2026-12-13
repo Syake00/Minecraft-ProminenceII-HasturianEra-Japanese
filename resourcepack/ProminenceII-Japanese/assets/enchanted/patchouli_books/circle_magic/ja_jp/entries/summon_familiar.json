@@ -1,0 +1,17 @@
+{
+  "name": "使い魔の召喚",
+  "icon": "enchanted:arthana",
+  "category": "enchanted:transposition",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Summon Familiar",
+      "text": "儀式の術者に束縛された使い魔を召喚し、召喚円へテレポートさせる。この儀式は、解放された使い魔や死亡した使い魔も召喚できる。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:summon_familiar"
+    }
+  ],
+  "read_by_default": true
+}

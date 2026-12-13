@@ -1,0 +1,17 @@
+{
+  "name": "ムタンディス・エクストレミス",
+  "icon": "enchanted:mutandis_extremis",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ムタンディス・エクストレミスはムタンディスの強化版で、サボテン、サトウキビ、小麦といった複数段階で育つ植物も変異させられる。さらに、通常のムタンディスにできることはすべて行える。$(br2)$(br2)$(br)$(bold)入手方法：$()$(br)大釜の調合で作る。"
+    },
+    {
+      "type": "enchanted:cauldron_recipe",
+      "recipe": "enchanted:witch_cauldron/mutandis_extremis"
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

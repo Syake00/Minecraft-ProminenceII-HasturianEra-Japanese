@@ -1,0 +1,20 @@
+{
+  "name": "トライデント",
+  "icon": "minecraft:trident",
+  "category": "zenith:enchanting/changes",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "新しいエンチャントに加えて、トライデントにも$(9)ダメージ増加$()、$(9)略奪$()、$(9)貫通$()が付けられるようになった。$(p)ダメージ増加と略奪は、剣と同じように機能する。$(p)貫通は、投げたトライデントが追加の敵に命中できるようにする。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "トライデントの作成",
+      "item": "zenith:inert_trident",
+      "link_recipe": true,
+      "text": ".zenith.はトライデントの作成方法も追加する。$(p)$(9)不活性のトライデント$()を作り、$(l:zenith:enchanting/table/infusion)注入エンチャント$()でアップグレードするだけだ。"
+    }
+  ]
+}

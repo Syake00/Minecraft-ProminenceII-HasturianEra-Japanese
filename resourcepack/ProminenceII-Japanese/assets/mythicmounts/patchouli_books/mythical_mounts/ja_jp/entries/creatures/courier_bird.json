@@ -1,0 +1,47 @@
+{
+  "name": "飛脚鳥",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "熱帯の茂みに生息するオウムに似たこの大型の鳥は、体が重くなりすぎて飛べなくなった。$(br2)代わりに力強い脚で枝から枝へと跳び移り、ベリーなどの果実を探す。$(br2)小さな荷物を持って猛スピードで走れるため、伝令の乗騎として人気が高い。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:courierbird",
+      "title": "飛脚鳥",
+      "text": "$(br)飛脚鳥。",
+      "scale": 0.55,
+      "offset": 0.45,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:courierbird"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:courierbird"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:courierbird"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:courierbird"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:courierbird"
+    }
+  ]
+}

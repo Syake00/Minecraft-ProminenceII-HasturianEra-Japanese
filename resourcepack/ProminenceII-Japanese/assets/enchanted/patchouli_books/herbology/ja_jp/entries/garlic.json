@@ -1,0 +1,29 @@
+{
+  "name": "ニンニク",
+  "icon": "enchanted:textures/item/garlic.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ニンニクはヒガンバナ亜科ネギ属の球根植物で、多くの料理の香味料として最もよく知られている。$(br2)あまり知られていない用途として、吸血鬼のような存在を強力に退ける効果がある。$(br2)$(bold)入手方法：$()$(br)背の高い草からドロップする"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:garlic[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

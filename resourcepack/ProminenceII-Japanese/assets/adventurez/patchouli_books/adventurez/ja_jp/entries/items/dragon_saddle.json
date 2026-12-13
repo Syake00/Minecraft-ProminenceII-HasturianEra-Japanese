@@ -1,0 +1,17 @@
+{
+  "name": "ドラゴンの鞍",
+  "icon": "adventurez:dragon_saddle",
+  "category": "adventurez:item_category",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "adventurez:dragon_saddle",
+      "link_recipe": true,
+      "text": "ドラゴンの鞍はオークの皮から作られる。ドラゴンが十分に成長したら、その背に乗せることができる"
+    },
+    {
+      "type": "crafting",
+      "recipe": "adventurez:dragon_saddle"
+    }
+  ]
+}

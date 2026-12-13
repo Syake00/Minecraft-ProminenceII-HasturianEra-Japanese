@@ -1,0 +1,6 @@
+{
+  "name": "エンチャントモジュール",
+  "description": "エンチャントモジュールは、エンチャントシステムに対するあらゆる変更を担当する。$(p)内容は盛りだくさんなので、じっくり見て回ろう。",
+  "icon": "minecraft:enchanting_table",
+  "flag": "zenith:enchanting"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ウェイストーン（無効）",
+  "icon": "minecraft:barrier",
+  "category": "enchanted:binding",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "ウェイストーン",
+      "text": "$(bold)この儀式はプロミネンスIIでは無効化されている。$()$(br2)ウェイストーンはプロミネンスIIでは無効化されており、ウェイストーンの束縛・複製・血の儀式は行えない。"
+    }
+  ],
+  "read_by_default": true
+}

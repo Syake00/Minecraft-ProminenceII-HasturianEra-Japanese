@@ -1,0 +1,17 @@
+{
+  "name": "経験値コスト",
+  "icon": "minecraft:experience_bottle",
+  "category": "zenith:enchanting/changes",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "バニラでは、レベルを消費するもの（エンチャントテーブルや金床）は、所持レベルがいくつであっても、一定のレベル数を消費する。$(p)Zenithはこの両方を「最適な」経験値量を消費するように変更する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "エンチャントテーブルでは、そのエンチャントを行うのにちょうど必要なレベルを常に持っていたかのように、経験値量が請求される。$(p)金床も同様だが、費用はゼロから計算される（上位Nレベルだけではない）。"
+    }
+  ]
+}

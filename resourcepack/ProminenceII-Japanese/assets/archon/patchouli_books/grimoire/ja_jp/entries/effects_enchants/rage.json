@@ -1,0 +1,12 @@
+{
+  "name": "激怒",
+  "icon": "archon:textures/mob_effect/rage.png",
+  "category": "archon:effects_enchants",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "激怒のステータス効果は、使用者の攻撃速度を3倍にする。激怒の呪文を使うか、コマンドで付与できる。"
+    }
+  ]
+}

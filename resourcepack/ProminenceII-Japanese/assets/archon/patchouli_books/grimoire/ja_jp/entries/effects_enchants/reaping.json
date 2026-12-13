@@ -1,0 +1,12 @@
+{
+  "name": "収穫エンチャント",
+  "icon": "minecraft:enchanted_book",
+  "category": "archon:effects_enchants",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "収穫エンチャントは、武器、斧、またはアンデッドの杖に付与でき、$(l:archon:necromancy/souls)魂$()を得るために使う。収穫は宝物エンチャントで、$(l:archon:world/wizard)ウィザード$()か司書の村人からのみ入手できる。"
+    }
+  ]
+}

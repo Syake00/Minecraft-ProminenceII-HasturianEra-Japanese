@@ -1,0 +1,24 @@
+{
+  "name": "ステンレス鋼",
+  "category": "modern_industrialization:midgame",
+  "icon": "modern_industrialization:stainless_steel_dust",
+  "pages": [
+    {
+      "type": "spotlight",
+      "title": "ステンレス鋼",
+      "item": "modern_industrialization:stainless_steel_ingot",
+      "text": "ステンレス鋼は、次に大量に必要となる素材だ。理由は読み進めれば分かる！$(br2)ステンレス鋼の粉をEBFで精錬すると高温のインゴットが得られる。これは真空冷却機で通常のインゴットに冷やせる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/vacuum_freezer_asbl",
+      "text": "原料はREIで確認できる。正確な形状はレンチで調べよう！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/distillation_tower_asbl",
+      "text": "デジタル回路が動き出したら、必ず蒸留塔を建てよう。蒸留器では石油の処理出力が1つしか得られないが、蒸留塔なら「1層につき1つ」得られる！"
+    }
+  ],
+  "sortnum": 201
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ウィザーの墓",
+  "icon": "minecraft:nether_bricks",
+  "category": "archon:world",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ウィザーの墓は、堕ちた死霊術師が最も大切にしていた所有物、$(l:archon:necromancy/soul_tomes)魂の書$()を収めた忘れ去られた構造物だ。ネザー全域のどこにでも見つかる。墓の中には少量の戦利品があるが、アンデッドの番人に気をつけよう。"
+    }
+  ]
+}

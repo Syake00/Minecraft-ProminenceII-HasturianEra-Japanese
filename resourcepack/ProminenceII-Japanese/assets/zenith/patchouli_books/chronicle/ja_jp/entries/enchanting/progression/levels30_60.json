@@ -1,0 +1,44 @@
+{
+  "name": "レベル30〜60",
+  "icon": "zenith:hellshelf",
+  "category": "zenith:enchanting/progression",
+  "flag": "zenith:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "レベル45に到達",
+      "recipe": "zenith:hellshelf",
+      "text": "レベル45に到達するには、$(9)ヘルシェルフ$()を作り、既存の本棚に加えよう。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "レベル45に到達",
+      "recipe": "zenith:seashelf",
+      "text": "ネザーが苦手なら、海へ繰り出して、代わりに$(9)シーシェルフ$()を作る手もある。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "レベル60に到達",
+      "item": "zenith:infused_hellshelf",
+      "text": "レベル45に到達したら、$(l:zenith:enchanting/table/infusion)注入エンチャント$()を探究して、棚をアップグレードする必要がある。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "レベル60に到達",
+      "item": "zenith:infused_seashelf",
+      "text": "使っていた種類の棚をさらに数個作り、注入してアップグレードしよう。$(p)この新しい棚を古い棚の上に加えることで、レベル60に到達できる。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "その他のステータス",
+      "item": "zenith:sightshelf",
+      "text": "他のステータスを上げる、より優れた方法が使えるようになった。$(p)ヘルシェルフとシーシェルフによるボーナスに加え、$(9)サイトシェルフ$()も作れるようになり、$(clues)を増やせる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "その他のステータス",
+      "recipe": "zenith:rectifier",
+      "text": "アメジストを安定して供給できるなら、$(9)レクティファイアー$()を作って$(rectification)をさらに増やすこともできる。"
+    }
+  ]
+}

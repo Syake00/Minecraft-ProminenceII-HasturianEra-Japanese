@@ -1,0 +1,29 @@
+{
+  "name": "水のアーティチョーク",
+  "icon": "enchanted:textures/item/water_artichoke.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一般的なアーティチョークの亜種で、静かな水の上でしか育たない。緑色の仲間と違い、食用とはみなされていない。$(br2)この植物を摂取すると空腹は満たされるが、胃の中は空になる。$(br2)$(br)$(bold)入手方法：$()$(br)背の高い草からドロップする"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:water_artichoke[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

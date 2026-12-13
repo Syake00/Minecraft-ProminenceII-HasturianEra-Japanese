@@ -1,0 +1,11 @@
+{
+  "name": "樹木",
+  "icon": "croptopia:apple_sapling",
+  "category": "croptopia:crops",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ワールドには、独自の作物が実るさまざまな木がある。収穫するには、十分に育った木を右クリックしよう。"
+    }
+  ]
+}

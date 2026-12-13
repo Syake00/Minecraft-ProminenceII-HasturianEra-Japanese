@@ -1,0 +1,29 @@
+{
+  "name": "ローバー",
+  "icon": "ad_astra:tier_1_rover",
+  "sortnum": 5,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "ローバー",
+      "item": "ad_astra:tier_1_rover",
+      "text": "ローバーは、月や惑星のでこぼこした地形を走破できる陸上車両だ。非常に速く、16スロット分のアイテムを収納でき、座席は2つで複数人で乗れる。モブを轢いて大ダメージを与えることもできる。使うには、ローバーに燃料を入れよう（シフトクリックして、燃料バケツを左の入力スロットに置く）。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ad_astra:tier_1_rover",
+      "scale": 0.36
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "ローバーのレシピ",
+      "recipe": "ad_astra:tier_1_rover"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ラジオ",
+      "text": "ローバーには、実際のインターネットラジオ局を再生できるラジオが内蔵されている。ローバーのラジオを操作するか、（$(k:ad_astra.open_radio)）を押して使おう。複数のプレイヤーが乗っている場合は、全員が同じラジオを聴ける。"
+    }
+  ]
+}

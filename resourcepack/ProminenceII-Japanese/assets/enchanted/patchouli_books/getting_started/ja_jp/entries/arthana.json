@@ -1,0 +1,16 @@
+{
+  "name": "アルサナ",
+  "icon": "enchanted:arthana",
+  "category": "enchanted:tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "アルサナは生贄に使われる儀式用のナイフで、モブからレアな魔術素材をドロップさせる。入手できる素材は以下の通り：$(br2)$(bold)オオカミ$() 犬の舌$(br)$(bold)クリーパー$() クリーパーの心臓$(br)$(bold)コウモリ$() コウモリの羊毛"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:arthana"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "スポナーモジュール",
+  "description": "スポナーモジュールを使えば、$(9)モブスポナー$()を移動したり改造したりできる。",
+  "icon": "minecraft:spawner",
+  "flag": "zenith:spawner"
+}

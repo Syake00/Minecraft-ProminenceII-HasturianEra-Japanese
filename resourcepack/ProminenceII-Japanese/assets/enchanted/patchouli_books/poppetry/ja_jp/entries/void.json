@@ -1,0 +1,18 @@
+{
+  "name": "虚空",
+  "icon": "enchanted:void_poppet",
+  "category": "enchanted:infusing_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "虚空のポペットは、受益者を虚空（ワールド外）ダメージによる死から守り、空高くへテレポートさせる。$(br2)$(bold)頑丈$() 使用回数が1回増える。$(br)$(bold)付与$() 7.5秒間の落下耐性を得る。"
+    },
+    {
+      "type": "enchanted:spinning_wheel_recipe",
+      "recipe": "enchanted:spinning/void_poppet"
+    }
+  ],
+  "read_by_default": true,
+  "priority": false,
+  "flag": "mod:prominence_disabled_content"
+}

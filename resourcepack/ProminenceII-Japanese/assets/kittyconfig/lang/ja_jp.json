@@ -1,0 +1,4 @@
+{
+  "messages.kittyconfig.failedPerimissionCheck": "このサーバーでコンフィグを編集する権限がない",
+  "messages.kittyconfig.sync.failed": "コンフィグをクライアントに同期できなかった"
+}

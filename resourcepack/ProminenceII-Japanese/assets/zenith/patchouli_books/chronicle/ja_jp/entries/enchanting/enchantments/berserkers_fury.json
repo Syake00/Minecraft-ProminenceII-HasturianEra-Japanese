@@ -1,0 +1,17 @@
+{
+  "name": "バーサーカーの憤怒",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(4)バーサーカーの憤怒$()は、胸当てに付けられる堕落エンチャントだ。$(p)このエンチャントを使用中にダメージを受けると、追加のダメージを受ける代わりに、耐性、移動速度上昇、攻撃力上昇を得る。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "受けるダメージとポーションの強さは、エンチャントレベルに基づく。"
+    }
+  ]
+}

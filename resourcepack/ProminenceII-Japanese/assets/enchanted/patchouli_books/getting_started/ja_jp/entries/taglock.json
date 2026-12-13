@@ -1,0 +1,16 @@
+{
+  "name": "タグロック",
+  "icon": "enchanted:taglock",
+  "category": "enchanted:crafting_materials",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "タグロックキットは、血や髪の毛など、他の生物との繋がりとなるものを採取するために使う。エンティティや使用済みのベッドに使用できる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:taglock_kit"
+    }
+  ],
+  "read_by_default": true
+}

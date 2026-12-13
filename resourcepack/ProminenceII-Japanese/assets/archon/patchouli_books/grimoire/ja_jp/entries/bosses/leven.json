@@ -1,0 +1,17 @@
+{
+  "name": "レヴェン",
+  "icon": "archon:wave_crystal",
+  "category": "archon:bosses",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "レヴェンは多彩な攻撃を繰り出す水のボスだ。倒すと波のクリスタルをドロップする。召喚に必要なアイテムは次のページにある。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "archon:leven",
+      "text": "昆布、フグ、ウォーターエッセンス2個"
+    }
+  ]
+}

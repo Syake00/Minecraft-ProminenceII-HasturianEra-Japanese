@@ -1,0 +1,13 @@
+{
+  "name": "現在HPダメージ",
+  "icon": "minecraft:dragon_head",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)現在HPダメージ$()は、ヒット時ダメージの一種だ。攻撃のたびに、対象の現在の体力の一定割合を追加の物理ダメージとして与える。$(p)このステータスは重武器にのみ付いている。"
+    }
+  ]
+}

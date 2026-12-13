@@ -1,0 +1,12 @@
+{
+  "name": "アイテムのエンチャント適性",
+  "icon": "minecraft:golden_sword",
+  "category": "zenith:enchanting/table",
+  "flag": "zenith:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "バニラでは、アイテムのエンチャント適性は$(fpower)に寄与する。$(p).zenith.ではこれを変更し、代わりに$(arcana)を直接上昇させる。$(p)$(arcana)は、アイテムのエンチャント適性の50%分だけ上昇する。"
+    }
+  ]
+}

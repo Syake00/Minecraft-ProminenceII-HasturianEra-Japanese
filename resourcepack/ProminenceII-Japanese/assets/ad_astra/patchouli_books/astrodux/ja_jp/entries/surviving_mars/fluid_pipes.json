@@ -1,0 +1,29 @@
+{
+  "name": "流体パイプ",
+  "icon": "ad_astra:ostrum_fluid_pipe",
+  "sortnum": 4,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "流体パイプ",
+      "item": "ad_astra:ostrum_fluid_pipe",
+      "text": "流体パイプはケーブルに似ているが、エネルギーではなく流体を輸送する。使うには、流体パイプとレンチをクラフトしよう。そしてレンチでパイプを右クリックすると、パイプのモードが「なし」「通常」「挿入」「抽出」の順に切り替わる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "「挿入」に設定したパイプはネットワークから流体を受け取り、「抽出」に設定したパイプはネットワークへ流体を送り出す。",
+      "recipe": "ad_astra:desh_fluid_pipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:ostrum_fluid_pipe",
+      "recipe2": "ad_astra:wrench"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:fluid_pipe_duct",
+      "text": "ケーブルと同様に、流体パイプにも専用のダクトブロックがあり、密閉された構造物へ流体を安全に出し入れできる。"
+    }
+  ]
+}

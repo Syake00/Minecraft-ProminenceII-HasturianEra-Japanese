@@ -1,0 +1,17 @@
+{
+  "name": "炙り焼き",
+  "icon": "minecraft:beef",
+  "category": "enchanted:world",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Broiling",
+      "text": "円内のすべての生の食べ物を一気に調理する。$(br2)熱が非常に強いため、食べ物が焦げてしまうことがある。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:broiling"
+    }
+  ],
+  "read_by_default": true
+}

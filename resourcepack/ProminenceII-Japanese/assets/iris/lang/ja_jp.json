@@ -1,0 +1,12 @@
+{
+  "iris.load.failure.shader": "シェーダーパックの読み込みに失敗しました。シェーダー開発者にエラーを報告してください。",
+  "iris.load.failure.generic": "Irisがシェーダーの読み込み中に問題に遭遇しました。Irisの開発者に報告してください。",
+  "iris.shaders.ssbofailure": "このシェーダーはお使いのGPUが対応していない特定の機能（SSBO）を要求しています。正常に動作しない可能性があります。",
+  "iris.keybind.wireframe": "ワイヤーフレーム（シングルのみ）",
+  "iris.nec.failure.title": "[%s] Not Enough Crashesを検出しました！",
+  "iris.nec.failure.description": "Not Enough Crashesはクラッシュ処理中にゲームを深刻に破壊する恐れがあり、正確な結果を提供しません。\nより良い代替手段としてMixinTraceがあり、クラッシュの原因をより確実に特定でき、ゲームを不正な状態にしません。",
+  "iris.unsupported.pack.macos": "\nmacOSは多くのシェーダーパックで問題が発生することが知られています。",
+  "options.iris.shadowDistance.sodium_tooltip": "影の描画距離は、シャドウパスで地形をどこまで遠くから描画する可能性があるかを制御する。距離を短くすると描画される地形が減り、フレームレートが向上する。シャドウの描画距離を明示的に指定しているパックでは、このオプションは変更できない。実際の影の描画距離は描画距離の設定が上限となる。",
+  "options.iris.colorSpace": "色空間",
+  "options.iris.colorSpace.sodium_tooltip": "画面を変換する色空間。シェーダーパックの上に重ねて適用される。迷ったらSRGBを使用。"
+}

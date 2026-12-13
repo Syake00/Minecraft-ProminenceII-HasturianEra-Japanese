@@ -1,0 +1,18 @@
+{
+  "text.owo.configure_hot_reload.title": "ホットリロードの設定",
+  "text.owo.configure_hot_reload.choose_file": "ファイルを選択",
+  "text.owo.configure_hot_reload.choose_ui_model_source": "UIモデルの読み込み元を選択",
+  "text.owo.configure_hot_reload.save": "保存",
+  "text.owo.configure_hot_reload.reload_from.unset": "未設定",
+  "text.owo.config.search": "検索…",
+  "text.owo.config.search.matches": "%d / %d",
+  "text.owo.config.search.no_matches": "一致なし",
+  "text.owo.config.must_restart": "変更の一部を反映するには再起動が必要",
+  "text.owo.config.button.exit_minecraft": "Minecraftを終了",
+  "text.owo.config.button.ignore_restart": "後で再起動",
+  "text.owo.config.button.range.edit_as_text": "テキストで編集",
+  "text.owo.config.button.range.edit_with_slider": "スライダーで編集",
+  "text.owo.config.button.reload": "再読み込み",
+  "text.owo.config.button.done": "完了",
+  "text.owo.config.list.add_entry": "項目を追加"
+}

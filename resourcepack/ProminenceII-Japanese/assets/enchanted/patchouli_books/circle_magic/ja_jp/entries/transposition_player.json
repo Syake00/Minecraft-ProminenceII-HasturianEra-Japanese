@@ -1,0 +1,13 @@
+{
+  "name": "プレイヤーの転移（無効）",
+  "icon": "minecraft:barrier",
+  "category": "enchanted:transposition",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "プレイヤーの転移",
+      "text": "$(bold)この儀式はプロミネンスIIでは無効化されている。$()$(br2)ウェイストーンはプロミネンスIIでは無効化されている。プレイヤーの転移には束縛済みまたは血の儀式済みのウェイストーンが必要なため、実行できない。"
+    }
+  ],
+  "read_by_default": true
+}

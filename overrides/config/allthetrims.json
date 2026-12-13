@@ -1,0 +1,4 @@
+{
+  "debug": false,
+  "trim_registry_mismatch_message": "サーバーかあなたのどちらかが古いバージョンのProminence II RPGを使用しています。両方が同じバージョンか確認してください。Prominence以外のModpackでこのメッセージが表示された場合、それは違法な再配布です。"
+}

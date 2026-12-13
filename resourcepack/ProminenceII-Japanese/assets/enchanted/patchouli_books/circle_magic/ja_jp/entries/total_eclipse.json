@@ -1,0 +1,26 @@
+{
+  "name": "皆既日食",
+  "icon": "minecraft:clock",
+  "category": "enchanted:world",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Total Eclipse",
+      "text": "空を闇で覆い、太陽を隠す。$(br2)（時刻を真夜中にする）"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:total_eclipse"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Total Eclipse",
+      "text": "空を闇で覆い、太陽を隠す。$(br2)（時刻を真夜中にする）"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:total_eclipse_charged"
+    }
+  ],
+  "read_by_default": true
+}

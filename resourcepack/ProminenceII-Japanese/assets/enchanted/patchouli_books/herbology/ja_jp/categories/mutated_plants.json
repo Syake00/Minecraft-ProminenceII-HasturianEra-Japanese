@@ -1,0 +1,6 @@
+{
+  "name": "変異した植物",
+  "description": "このセクションでは、入手に突然変異やその他の魔術を必要とする希少な植物について解説する。これらは非常に貴重で、広範な魔術的性質を持つとされる。",
+  "icon": "enchanted:textures/item/mutandis.png",
+  "sortnum": 1
+}

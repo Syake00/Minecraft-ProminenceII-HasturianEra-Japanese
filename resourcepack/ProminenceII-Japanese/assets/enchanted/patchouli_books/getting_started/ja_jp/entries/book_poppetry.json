@@ -1,0 +1,14 @@
+{
+  "name": "魔女術：ポペット術（無効）",
+  "icon": "minecraft:barrier",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "無効",
+      "text": "$(bold)ポペット術はProminence IIでは無効化されている。$()$(br2)このモッドパックではポペットを作ることも使うこともできないため、『魔女術：ポペット術』に内容はない。"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 3
+}

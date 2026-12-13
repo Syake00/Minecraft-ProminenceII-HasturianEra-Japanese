@@ -1,0 +1,17 @@
+{
+  "name": "攻撃ノックバック",
+  "icon": "minecraft:piston",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)攻撃ノックバック$()は、攻撃した敵をどれだけ吹き飛ばすかを表す。$(p)1ポイントごとに、命中した敵が半ブロック押し出される。$(p)武器や盾がこのステータスを提供することがある。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ノックバックのエンチャントはこのステータスと同等のボーナスを与えるが、最大値の上限には含まれない。"
+    }
+  ]
+}

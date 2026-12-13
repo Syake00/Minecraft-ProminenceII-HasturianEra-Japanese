@@ -1,0 +1,15 @@
+{
+  "item.porting_lib.area_selector": "範囲選択ツール",
+  "area_selector.tooltip.no_selection": "現在、範囲が選択されていない。",
+  "area_selector.tooltip.partial_selection": "1つ目の位置: %s",
+  "area_selector.tooltip.complete_selection": "選択範囲: %s ～ %s",
+  "area_selector.use.feedback.requires_op": "このアイテムにはオペレーター権限が必要。",
+  "area_selector.use.feedback.success_first": "1つ目の位置を選択した。",
+  "area_selector.use.feedback.success_second": "2つ目の位置を選択した。",
+  "area_selector.use.feedback.to_reset": "Shift＋クリックで選択解除。",
+  "area_selector.use.feedback.reset": "選択を解除した。",
+  "quickexport.command.feedback.hold_selector": "範囲が選択された範囲選択ツールを持っている必要がある。",
+  "quickexport.command.feedback.exported": "%sにエクスポートした",
+  "quickexport.command.feedback.failed": "範囲のエクスポートに失敗した。詳細はログを参照のこと。",
+  "quickexport.command.feedback.escape": "エクスポート先ディレクトリからの脱出に使われるおそれがあるため、パスに '..' を含めることはできない。"
+}

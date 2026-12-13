@@ -1,0 +1,18 @@
+{
+  "name": "核融合ォォォォ",
+  "category": "modern_industrialization:endgame",
+  "icon": "modern_industrialization:fusion_reactor",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/fusion_reactor_asbl",
+      "text": "核融合炉は究極のエネルギー源だ！重水素、三重水素、ヘリウム3を組み合わせて、ゲーム最強の燃料であるヘリウムプラズマを生成できる！ただし、反応を起動するには大量のエネルギーが必要になる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/plasma_turbine_asbl",
+      "text": "プラズマタービンは、ヘリウムプラズマをEUに変換できる。変換率は1ミリバケツあたり100 kEUで、最大生産速度はおよそ1 MEU/t。"
+    }
+  ],
+  "sortnum": 302
+}

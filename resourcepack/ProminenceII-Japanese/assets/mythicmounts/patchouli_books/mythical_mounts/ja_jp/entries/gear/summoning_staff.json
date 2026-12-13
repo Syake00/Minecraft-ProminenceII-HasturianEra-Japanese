@@ -1,0 +1,17 @@
+{
+  "name": "召喚の杖",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:gear",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "マウントをプレイヤーのもとへワープさせられるアイテム。$(br2)杖でマウントを右クリックしてリンクすると、マウントを一瞬で乗り手の傍らに召喚できる。$(br2)召喚の杖の射程は広いが、リンクしたマウントが遠すぎると失敗する。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mythicmounts:summoning_staff"
+    }
+  ],
+  "sortnum": 3
+}

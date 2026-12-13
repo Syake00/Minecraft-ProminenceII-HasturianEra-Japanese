@@ -1,0 +1,29 @@
+{
+  "name": "サンザシの木",
+  "icon": "enchanted:textures/block/hawthorn_sapling.png",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一般にサンザシと呼ばれるこのサンザシ属の種は北ヨーロッパ原産で、清浄の木として知られている。$(br2)薬草としての用途に加え、サンザシは吸血鬼を仕留める有効な素材としても知られている。$(br2)$(bold)入手方法：$()$(br)小さな植物から変異させる。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:hawthorn_sapling"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

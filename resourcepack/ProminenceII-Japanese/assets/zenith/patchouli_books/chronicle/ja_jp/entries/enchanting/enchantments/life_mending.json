@@ -1,0 +1,17 @@
+{
+  "name": "生命の修繕",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(4)生命の修繕$()は、耐久値のあるすべてのアイテムに付けられる堕落エンチャントだ。$(p)$(9)修繕$()が受け取った経験値を耐久値に変換するのに対し、$(4)生命の修繕$()は受け取った回復量を耐久値に変換する。$(p)体力1ポイントあたりの耐久値は、レベルとともに増える。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "さらに、このエンチャントはエンチャントテーブルでも見つかる。"
+    }
+  ]
+}

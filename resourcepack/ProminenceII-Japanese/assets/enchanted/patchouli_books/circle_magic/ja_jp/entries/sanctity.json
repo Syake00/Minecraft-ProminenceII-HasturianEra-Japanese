@@ -1,0 +1,17 @@
+{
+  "name": "聖域",
+  "icon": "minecraft:feather",
+  "category": "enchanted:creature",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Sanctity",
+      "text": "モンスターが円に入れないようにする。$(br2)効果は高いが、この結界は決して破れないわけではない。高速移動でモンスターが円の内側へ跳ね返されることがある。$(br2)毎ティック追加で3の力が必要"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:sanctity"
+    }
+  ],
+  "read_by_default": true
+}

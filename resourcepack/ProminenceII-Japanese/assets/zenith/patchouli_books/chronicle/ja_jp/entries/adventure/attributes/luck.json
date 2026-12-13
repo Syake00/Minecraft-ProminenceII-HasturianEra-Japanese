@@ -1,0 +1,17 @@
+{
+  "name": "幸運",
+  "icon": "minecraft:rabbit_foot",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)幸運$()は、あなたを幸運にする！　つまり、より良い戦利品ドロップを得られる可能性が上がる。$(p)あらゆるものが幸運を与えうる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "幸運がマイナスになることもあり、その場合はより良い戦利品ドロップがさらに得にくくなる。"
+    }
+  ]
+}

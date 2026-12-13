@@ -1,0 +1,47 @@
+{
+  "name": "ジャイアントモス",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "最も暗い森に棲むといわれ、明るい物を熱心に探し求める。$(br2)巨大ではあるが非常に脆く、木の枝が茂る中を飛ぶときは、繊細な翅を傷つけないよう気をつけねばならない。$(br2)全身が分厚くふかふかの毛に覆われている。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:moth",
+      "title": "ガ",
+      "text": "$(br)$(o)$(l)@Sushi$()$(o)へ、いつも助けてくれてありがとう！ ^_^",
+      "scale": 0.5,
+      "offset": 0.3,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:moth"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:moth"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:moth"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:moth"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:moth"
+    }
+  ]
+}
