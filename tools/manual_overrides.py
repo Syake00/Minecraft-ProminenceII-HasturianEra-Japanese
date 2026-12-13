@@ -24,3 +24,30 @@ MANUAL = {
   'event.minecraft.raid.raiders_remaining': '', 'event.minecraft.raid.victory': '', 'event.minecraft.raid.defeat': '',
  },
 }
+
+# Simply Swords: the official ja_jp still carries names from older versions / wrong strings.
+# Re-aligned with the current English and with the names used elsewhere in this translation.
+_UNIQUE = {
+ 'fire': 'ブリムストーン', 'bramble': '野生の掌握', 'storm': '嵐', 'watcher': '瞬かぬ狩り', 'plague': '弔鐘',
+ 'emberire': '残り火の憤怒', 'volcanicfury': '炉の鎖', 'ferocity': '猛り', 'rend': '魂裂き', 'soul': '魂の融合',
+ 'steal': '魂の強奪', 'soulpyre': '魂の鎖', 'frostfall': '氷結の憤怒', 'moltenedge': '炉の心臓',
+ 'livyatan': 'リヴァイアサンの航跡', 'icewhisper': '永久凍土', 'arcanethyst': '秘術の猛攻', 'thunderbrand': 'サンダーブリッツ',
+ 'stormsedge': 'ストームブレイク', 'lichblade': '魂の苦悶 I', 'stormbringer': 'ショック・デフレクト', 'shadowmist': '影の舞踏',
+ 'harbinger': '深淵の軍旗', 'sunfire': '正義の軍旗', 'whisperwind': '致命の明滅', 'emberlash': 'くすぶり',
+ 'waxweaver': '蝋織り', 'hiveheart': 'ハイヴマインド', 'starsedge': '星辰の再演', 'wickpiercer': '明滅の憤怒',
+}
+_RUNIC = {
+ 'levitation': '浮遊', 'speed': '神速', 'slowness': '失速', 'freeze': '凍結', 'wildfire': '大火', 'zephyr': '旋風',
+ 'shielding': '庇護', 'stoneskin': '堅牢', 'trailblaze': '狂炎', 'weaken': '衰弱', 'unstable': '恣意',
+ 'activedefence': '先鋒', 'frostward': '涼域', 'momentum': '疾脚', 'imbued': '付与', 'pincushion': '針鼠',
+ 'ward': '自傷', 'immolation': '心中', 'unidentified': '????',
+}
+MANUAL['simplyswords'] = {
+ 'item.simplyswords.runic_tablet': 'ルーンの石板',
+ 'item.simplyswords.netherfused_gem': 'ネザー融合の宝石',
+ 'item.simplyswords.empty_runic_slot': '◇§7  ルーンソケット',
+ 'item.simplyswords.empty_nether_slot': '◇§7  ネザーソケット',
+ 'item.simplyswords.filled_runic_slot': '[ ルーン融合の宝石 ]',
+ **{f'item.simplyswords.{k}sworditem.tooltip1': f'固有スキル：{v}' for k, v in _UNIQUE.items()},
+ **{f'item.simplyswords.{k}sworditem.tooltip1': f'ルーンの力：{v}' for k, v in _RUNIC.items()},
+}

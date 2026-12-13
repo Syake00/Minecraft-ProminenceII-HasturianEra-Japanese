@@ -2040,7 +2040,7 @@
 						value: "betterend:umbrella_tree_logs"
 					}
 				}
-				title: "アンブレラツリーの木を集めよう"
+				title: "アンブレラツリーの菌糸を集めよう"
 				type: "item"
 			}]
 			title: "これじゃ傘は作れない。"
@@ -2255,7 +2255,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"ティア4装飾品のチェスト\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"ティア4の装飾品チェスト\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
@@ -2580,7 +2580,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"資源のチェスト\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"資源チェスト\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:resource_1_lottery"
 						}

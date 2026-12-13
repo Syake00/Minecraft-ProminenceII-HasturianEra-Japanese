@@ -111,7 +111,7 @@
   "item.minecells.hold": "長押し ",
   "item.minecells.ability_damage": "ダメージ: %sHP",
   "item.minecells.ability_cooldown": "クールダウン: %s秒",
-  "item.minecells.monster_cell": "怪物のセル",
+  "item.minecells.monster_cell": "モンスターセル",
   "item.minecells.boss_stem_cell": "ボス幹細胞",
   "item.minecells.explosive_bulb": "爆発性の球根",
   "item.minecells.infected_flesh": "感染した肉",
@@ -567,7 +567,7 @@
   "gui.minecells.doorway_selection.locked": "ロック中 - 必要条件：",
   "gui.minecells.doorway_selection.boss": "ボスダンジョン",
   "gui.minecells.doorway_selection.requirement.visit": "%sからアクセス",
-  "gui.minecells.doorway_selection.requirement.advancement.vine_rune": "プロムナードでツタのルーンを入手する",
+  "gui.minecells.doorway_selection.requirement.advancement.vine_rune": "遊歩道で蔦のルーンを入手する",
   "gui.minecells.doorway_selection.buttons.apply_only_me": "自分だけにポータルを開く",
   "gui.minecells.doorway_selection.buttons.apply_everyone": "全員にポータルを開く",
   "gui.minecells.doorway_selection.buttons.close": "ポータルを閉じる"

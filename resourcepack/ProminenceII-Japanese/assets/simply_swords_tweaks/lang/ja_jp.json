@@ -31,7 +31,7 @@
   "sst.option.sunfire_aoe_radius.desc": "味方への攻撃力上昇、回復、オーラダメージが及ぶ、§6太陽の炎§fを中心とした半径（ブロック）。",
   "sst.option.sunfire_strength_amplifier": "攻撃力上昇の効果レベル",
   "sst.option.sunfire_strength_amplifier.desc": "範囲内にいる周囲の味方に付与される§6攻撃力上昇§fの効果レベル。",
-  "sst.group.nullification": "無効化の軍旗（深層のルーン）",
+  "sst.group.nullification": "無効化の軍旗（ネザー融合の宝石）",
   "sst.option.nullification_aoe_radius": "範囲半径",
   "sst.option.nullification_aoe_radius.desc": "敵のバフと味方のデバフを解除する、§6無効化の軍旗§fを中心とした半径（ブロック）。",
   "sst.option.nullification_prevent_battle_fatigue": "戦闘疲労を防止",

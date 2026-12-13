@@ -74,7 +74,7 @@
   "spell.invoke.flame_geyser.description": "足元の地面を裂き、周囲の敵を空へ打ち上げて{damage}の炎ダメージを与える。",
   "spell.invoke.freezeaura.name": "凍てつくオーラ",
   "spell.invoke.freezeaura.description": "オーラのオン／オフを切り替える。周囲の敵を10秒間凍結させ、範囲内にいる限り効果が更新される。この方法で凍結した敵1体につき氷のルーンを1つ消費する。",
-  "spell.invoke.deathchill.name": "デスチル",
+  "spell.invoke.deathchill.name": "死の冷気",
   "spell.invoke.deathchill.description": "詠唱し続けて広範囲の全員を10秒間凍結させる。範囲内にいる限り効果が更新される。",
   "spell.invoke.glacier.name": "氷河の連鎖",
   "spell.invoke.glacier.description": "4つのミニ氷河を連続して召喚する。後のものほどサイズが1段階大きくなる。サイズごとに範囲内へ基本ダメージの50%を与える。基本ダメージは{damage}の氷ダメージ。",

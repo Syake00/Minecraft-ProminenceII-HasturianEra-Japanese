@@ -122,6 +122,12 @@ for ns, d in sorted(out.items()):
     nkeys += len(items)
 print(f'lang: {len(out)} namespaces, {nkeys} keys, still missing {missing_total}')
 
+# ---------------- Patchouli guidebooks ----------------
+import patchouli_tool
+if os.path.isdir(f'{W}/books_eff'):
+    bfiles = sorted(glob.glob(f'{W}/out/b*/*.json'))
+    patchouli_tool.apply(f'{W}/books_eff', bfiles, rp)
+
 # ---------------- quests ----------------
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import quests_tool as qt

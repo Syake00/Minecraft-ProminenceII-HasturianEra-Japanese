@@ -239,7 +239,7 @@
 				item: "ad_astra_giselle_addon:fuel_loader"
 				type: "item"
 			}]
-			title: "燃料充填機"
+			title: "燃料ローダー"
 			x: -5.5d
 			y: -14.0d
 		}

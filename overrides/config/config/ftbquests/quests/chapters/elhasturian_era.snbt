@@ -1474,7 +1474,7 @@
 			]
 			shape: "pentagon"
 			size: 1.5d
-			subtitle: "&8[クリックして伝承と指示を読む]"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
 			tasks: [{
 				entity: "sbprom:hasturmagus"
 				icon: {
@@ -1507,7 +1507,7 @@
 				"&e注入できる素材は以下の通り："
 				"&7- 異形の肢 &8(+10)"
 				"&7- 異形の心臓 &8(+20)"
-				"&7- ザール、顔なき眼 &8(+35)"
+				"&7- 顔なき眼ザル &8(+35)"
 				""
 				"&8日本語"
 				"{@pagebreak}"
@@ -1535,7 +1535,7 @@
 				type: "item"
 			}]
 			shape: "octagon"
-			subtitle: "&8[クリックして指示を読む]"
+			subtitle: "&8[クリックして手引きを読む]"
 			tasks: [{
 				id: "14FE830D52563C60"
 				item: "eldritch_end:corruption_upgrade_pattern"
@@ -1557,7 +1557,7 @@
 				"&e鍛冶台で、目的のアイテムと素材と一緒に使おう。"
 				""
 				"&e注入できるアイテムは以下の通り："
-				"&7- エティルインゴット &8(+10)"
+				"&7- エティルのインゴット &8(+10)"
 				"{@pagebreak}"
 				"&7&oLas Infusiones de Etyr pueden ser usadas para añadir Resistencia a la Corrupción a las piezas de armadura, contrarrestando tu cantidad de corrupción."
 				""
@@ -1579,7 +1579,7 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			subtitle: "&8[クリックして指示を読む]"
+			subtitle: "&8[クリックして手引きを読む]"
 			tasks: [{
 				id: "40986AEC7D527067"
 				item: "eldritch_end:etyr_upgrade_pattern"
@@ -1718,7 +1718,7 @@
 			]
 			shape: "pentagon"
 			size: 1.5d
-			subtitle: "&8[クリックして伝承と指示を読む]"
+			subtitle: "&8[クリックして伝承と手引きを読む]"
 			tasks: [{
 				entity: "prominent:amagul"
 				icon: {
@@ -1759,7 +1759,7 @@
 				title: "千年にわたりヴァーズの再建を手伝う。"
 				type: "custom"
 			}]
-			title: "&e君へ、千年後…"
+			title: "&e1000年後のあなたへ…"
 			x: 14.0d
 			y: 2.0d
 		}
@@ -1846,7 +1846,7 @@
 			tasks: [{
 				icon: "prominent:dwarf_spawn_egg"
 				id: "3AD76C9C3E9EE452"
-				title: "鍛冶場でミルガフに会う"
+				title: "炉の間でミルガフに会う"
 				type: "custom"
 			}]
 			title: "&e炉の親方"
@@ -1950,7 +1950,7 @@
 			tasks: [{
 				icon: "prominent:barrel_of_beer"
 				id: "006A23DD214AF9AE"
-				title: "鍛冶場でミルガフに会う"
+				title: "炉の間でミルガフに会う"
 				type: "custom"
 			}]
 			title: "&e秘密の材料"
@@ -2308,7 +2308,7 @@
 				title: "ヴァーズにいる闇の術の商人アルムを訪ねる"
 				type: "custom"
 			}]
-			title: "&e不浄なる幻視"
+			title: "&e不浄の幻視"
 			x: 4.5d
 			y: 8.0d
 		}

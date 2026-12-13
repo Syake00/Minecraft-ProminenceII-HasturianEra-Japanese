@@ -78,7 +78,7 @@
 				xp_levels: 3
 			}]
 			shape: "rsquare"
-			subtitle: "銅を採掘し、&e空のチェストアップグレード&rを使って&6チェスト&r用の銅アップグレードを作ろう！"
+			subtitle: "銅を採掘し、&e無地のチェストアップグレード&rを使って&6チェスト&r用の銅アップグレードを作ろう！"
 			tasks: [{
 				id: "1C2CEDE48DF1D506"
 				item: "ironchests:copper_chest_upgrade"

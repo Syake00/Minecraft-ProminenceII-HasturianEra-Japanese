@@ -1364,7 +1364,7 @@
 		{
 			dependencies: ["50EA81AA3B7714E9"]
 			description: [
-				"朽ちゆく王は、ネザーにある朽ちゆく王国の遺跡にスポーンする。この呪われた怪物はダーキンブレードを振るい、警戒すべき致命的な攻撃を数多く繰り出してくる。倒すとダーキンブレード、ロードソウル、そして枯れたデーモンハートをドロップする。"
+				"朽ち果てた王は、ネザーにある朽ち果てた王国の遺跡にスポーンする。この呪われた怪物はダーキンブレードを振るい、警戒すべき致命的な攻撃を数多く繰り出してくる。倒すとダーキンブレード、ロードソウル、そして枯れたデーモンハートをドロップする。"
 				""
 				"真紅の森で悪魔を倒し、その心臓を精錬して得たチャンクをムーンストーンの祭壇で使うことでも召喚できる。"
 			]
@@ -1384,12 +1384,12 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "&4朽ちゆく王国の遺跡&rにスポーンする。"
+			subtitle: "&4朽ち果てた王国の遺跡&rにスポーンする。"
 			tasks: [{
 				entity: "soulsweapons:accursed_lord_boss"
 				icon: "soulsweapons:lord_soul_red"
 				id: "2137D80B50F2DCCB"
-				title: "&4朽ちゆく王を倒す"
+				title: "&4朽ち果てた王を倒す"
 				type: "kill"
 				value: 1L
 			}]
@@ -2087,7 +2087,7 @@
 					icon: "soulsweapons:demon_chunk"
 					id: "38053E4D88E9E641"
 					structure: "#soulsweapons:decaying_kingdom"
-					title: "朽ちゆく王国を見つける"
+					title: "朽ち果てた王国を見つける"
 					type: "structure"
 				}
 				{
@@ -2098,7 +2098,7 @@
 					type: "item"
 				}
 			]
-			title: "&4朽ちゆく王国を見つける"
+			title: "&4朽ち果てた王国を見つける"
 			x: 1.5d
 			y: -9.0d
 		}

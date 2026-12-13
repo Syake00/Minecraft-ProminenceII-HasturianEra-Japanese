@@ -187,7 +187,7 @@
 			]
 			shape: "pentagon"
 			size: 1.5d
-			subtitle: "&1巣窟&rに出現する。巣窟は&dツタのルーン&rを入手すると行けるようになる。&dコンジャンクティヴィウス&rにダメージを与えるには、まず触手を倒す必要がある。"
+			subtitle: "&1巣窟&rに出現する。巣窟は&d蔦のルーン&rを入手すると行けるようになる。&dコンジャンクティヴィウス&rにダメージを与えるには、まず触手を倒す必要がある。"
 			tasks: [{
 				entity: "minecells:conjunctivius"
 				icon: {
@@ -220,10 +220,10 @@
 				dimension: "minecells:promenade"
 				icon: "minecells:promenade_torch"
 				id: "3D4982DEF40E26A6"
-				title: "プロムナードを訪れる"
+				title: "遊歩道を訪れる"
 				type: "dimension"
 			}]
-			title: "&7突入：&cプロムナード"
+			title: "&7突入：&c遊歩道"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -263,7 +263,7 @@
 				item: "minecells:health_flask"
 				type: "item"
 			}]
-			subtitle: "回復フラスコは最大体力の10%を回復し、数秒間の再生能力を付与する、とても便利なアイテムだ。"
+			subtitle: "体力のフラスコは最大体力の10%を回復し、数秒間の再生能力を付与する、とても便利なアイテムだ。"
 			tasks: [{
 				icon: "minecells:health_flask"
 				id: "2D109EBD7B56015A"
@@ -334,7 +334,7 @@
 		{
 			dependencies: ["52A09B92E3A16003"]
 			description: [
-				"&7ツタのルーンを手に入れるには、&eエリート敵&rを倒す必要がある。"
+				"&7蔦のルーンを手に入れるには、&eエリート敵&rを倒す必要がある。"
 				""
 				"&7敵を倒し、ルーンを手に入れよう。"
 			]
@@ -362,7 +362,7 @@
 						Damage: 0
 					}
 				}
-				title: "ツタのルーンを入手する"
+				title: "蔦のルーンを入手する"
 				type: "item"
 			}]
 			x: 2.0d
@@ -371,9 +371,9 @@
 		{
 			dependencies: ["3C8D91F2793CECAD"]
 			description: [
-				"&7ツタのルーンを見つけるのは簡単だ。通路のあちこちにある&e看板を確認&r &7しよう。看板がツタのルーンと城壁まで直接案内してくれる。"
+				"&7蔦のルーンを見つけるのは簡単だ。通路のあちこちにある&e看板を確認&r &7しよう。看板が蔦のルーンと城壁まで直接案内してくれる。"
 				""
-				"&7&n先に進むにはツタのルーンが必要だ。&r"
+				"&7&n先に進むには蔦のルーンが必要だ。&r"
 			]
 			icon: "minecells:arrow_sign"
 			id: "52A09B92E3A16003"
@@ -384,7 +384,7 @@
 			}]
 			tasks: [{
 				id: "43B67FFBA352B18B"
-				title: "ツタのルーンを探す"
+				title: "蔦のルーンを探す"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -393,9 +393,9 @@
 		{
 			dependencies: ["52A09B92E3A16003"]
 			description: [
-				"&7ツタのルーンを見つけたときと同じ看板をたどってツタを探し、そこにツタのルーンを使おう。"
+				"&7蔦のルーンを見つけたときと同じ看板をたどって蔦を探し、そこに蔦のルーンを使おう。"
 				""
-				"&7最後にあるツタブロックにツタのルーンを使うだけだ。"
+				"&7最後にある蔦ブロックに蔦のルーンを使うだけだ。"
 				""
 				""
 				"{image:minecells:textures/gui/guidebook/images/runic_vine_plant.png width:100 height:100 align:center}"
@@ -438,7 +438,7 @@
 				id: "65448170569AF6B8"
 				observe_type: 0
 				timer: 0L
-				title: "プロムナードの最後にあるセルクラフターを見つける"
+				title: "遊歩道の最後にあるセルクラフターを見つける"
 				to_observe: "minecells:unbreakable_cell_crafter"
 				type: "observation"
 			}]
@@ -538,10 +538,10 @@
 					}
 				}
 				id: "51DE4059A6FD8FC3"
-				title: "黒い橋を訪れる"
+				title: "黒の橋を訪れる"
 				type: "biome"
 			}]
-			title: "黒い橋を訪れてコンシェルジュと対決する"
+			title: "黒の橋を訪れてコンシェルジュと対決する"
 			x: 0.0d
 			y: -9.0d
 		}
