@@ -1,0 +1,19 @@
+{
+  "modmenu.descriptionTranslation.visuality": "新たなパーティクルを多数追加し、ちょっとした視覚的改善をもたらす。",
+  "config.visuality.title": "Visualityコンフィグ",
+  "config.visuality.general": "一般",
+  "config.visuality.option.slime": "スライムの飛沫を有効化",
+  "config.visuality.option.charge": "チャージパーティクルを有効化",
+  "config.visuality.option.sparkle": "きらめきパーティクルを有効化",
+  "config.visuality.option.soul": "魂パーティクルを有効化",
+  "config.visuality.option.waterCircle": "水の波紋を有効化",
+  "config.visuality.option.waterCircle.colored": "水の波紋の着色",
+  "config.visuality.option.waterCircle.density": "水の波紋の密度",
+  "config.visuality.option.waterCircle.radius": "水の波紋の半径",
+  "config.visuality.option.hitParticles": "ヒットパーティクルを有効化",
+  "config.visuality.option.hitParticles.entries": "ヒットパーティクルの対象",
+  "config.visuality.option.shinyArmor": "輝く防具を有効化",
+  "config.visuality.option.shinyArmor.entries": "輝く防具の対象",
+  "config.visuality.option.shinyBlocks": "輝くブロックを有効化",
+  "config.visuality.option.shinyBlocks.entries": "輝くブロックの対象"
+}

@@ -1,0 +1,7 @@
+{
+  "despawntweaks.configuration.Structures": "構造物",
+  "despawntweaks.configuration.StructuresMods": "構造物のMOD",
+  "despawntweaks.configuration.allowEquipmentDrops": "allowEquipmentDrops",
+  "despawntweaks.configuration.allowMobsSpawnedBySpawnersToDespawn": "allowMobsSpawnedBySpawnersToDespawn",
+  "despawntweaks.configuration.enableLetMeDespawnOptimization": "enableLetMeDespawnOptimization"
+}

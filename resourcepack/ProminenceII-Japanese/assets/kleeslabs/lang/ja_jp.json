@@ -1,0 +1,9 @@
+{
+  "config.kleeslabs.title": "KleeSlabs",
+  "config.kleeslabs.mode": "モード",
+  "config.kleeslabs.mode.tooltip": "KleeSlabsを常時（ALWAYS）、スニーク時のみ（ONLY_WHEN_SNEAKING）、非スニーク時のみ（ONLY_WHEN_NOT_SNEAKING）のどれで作動させるかを制御する",
+  "config.kleeslabs.disabledCompat": "互換性を無効化",
+  "config.kleeslabs.disabledCompat.tooltip": "互換性を無効化するModのID。",
+  "config.kleeslabs.dumpSlabs": "ハーフブロック一覧のデバッグ出力",
+  "config.kleeslabs.dumpSlabs.tooltip": "開発用。trueにすると、ワールド読み込み時に名前に「slab」を含むアイテムの一覧をKleeSlabsが出力する。"
+}

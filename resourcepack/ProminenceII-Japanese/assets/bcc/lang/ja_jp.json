@@ -1,0 +1,4 @@
+{
+  "bcc.gui.tooltip.compatible_server": "§3サーバー: %s\n§2クライアント（あなた）: %s",
+  "bcc.gui.tooltip.incompatible_server": "§6サーバーとモッドパックの\n§6バージョンが異なります :(\n \n§4サーバー: %s\n§4クライアント（あなた）: %s"
+}

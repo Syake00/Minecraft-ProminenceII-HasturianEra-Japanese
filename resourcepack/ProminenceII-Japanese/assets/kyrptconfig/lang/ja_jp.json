@@ -1,0 +1,14 @@
+{
+  "key.kyrptconfig.config.restartRequired": "再起動が必要",
+  "key.kyrptconfig.config.exit": "終了",
+  "key.kyrptconfig.config.saveExit": "保存して終了",
+  "key.kyrptconfig.config.true": "True",
+  "key.kyrptconfig.config.false": "False",
+  "key.kyrptconfig.config.reset": "リセット",
+  "key.kyrptconfig.config.add": "追加",
+  "key.kyrptconfig.config.delete": "削除",
+  "key.kyrptconfig.config.clear": "クリア",
+  "key.kyrptconfig.config.hastags": "この欄はタグに対応している",
+  "key.kyrptconfig.config.nothastags": "この欄はタグに対応していない",
+  "key.kyrptconfig.config.tagsdisplay": "注意：タグはゲーム内でのみ正しく表示される"
+}

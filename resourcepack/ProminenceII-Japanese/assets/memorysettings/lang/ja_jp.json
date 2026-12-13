@@ -1,0 +1,10 @@
+{
+  "warning.32bit": "64bitシステムで32bit版Javaを使用しています。64bit版Javaをインストールしてください。",
+  "warning.toomuch": "割り当てメモリ（%s MB）がこのパックの推奨値を超えています。上限は %s MB です。お使いの環境の推奨量は %s MB です。\n",
+  "warning.toolow": "割り当てメモリ（%s MB）がこのパックの推奨値を下回っています。下限は %s MB です。お使いの環境の推奨量は %s MB です。\n",
+  "warning.overrecommended": "割り当てメモリ（%s MB）がお使いの環境の推奨値を超えています。推奨は %s MB です。\n",
+  "warning.underrecommended": "割り当てメモリ（%s MB）がお使いの環境の推奨値を下回っています。推奨は %s MB です。\n",
+  "warning.recommendedbelowmin": " お使いの環境の推奨値 %s は、このパックの必要最小値 %s MB を下回っています。頻繁なカクつきなどの問題が発生する可能性があります。\n",
+  "button.howto": "ガイドを開く",
+  "button.stopremind": "表示しない"
+}

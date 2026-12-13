@@ -1,0 +1,15 @@
+{
+  "emi.category.emi_enchanting.enchantments": "エンチャント情報",
+  "emi_enchanting.yes_good": "§0はい",
+  "emi_enchanting.no_good": "§4いいえ",
+  "emi_enchanting.yes_bad": "§4はい",
+  "emi_enchanting.no_bad": "§0いいえ",
+  "emi_enchanting.treasure": "宝物：%s",
+  "emi_enchanting.curse": "呪い：%s",
+  "emi_enchanting.tradeable": "村人との取引：%s",
+  "emi_enchanting.random": "ランダム選択：%s",
+  "emi_enchanting.maxLvl": "最大レベル：%s",
+  "emi_enchanting.valid_items": "対応アイテム",
+  "emi_enchanting.description": "エンチャントの説明",
+  "emi_enchanting.exclusions": "競合"
+}

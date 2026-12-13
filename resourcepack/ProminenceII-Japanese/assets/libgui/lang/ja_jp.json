@@ -1,0 +1,17 @@
+{
+  "options.libgui.libgui_settings": "LibGui設定",
+  "option.libgui.darkmode": "ダークモード",
+  "widget.libgui.item_slot.narration.title": "アイテムスロット %s / %s",
+  "widget.libgui.labeled_slider.narration.title": "%sスライダー：%s（%sから%sの間）",
+  "widget.libgui.scroll_bar.narration.title": "スクロールバー",
+  "widget.libgui.slider.narration.title": "スライダー：%s（%sから%sの間）",
+  "widget.libgui.slider.narration.usage": "ドラッグまたは矢印キーで移動",
+  "widget.libgui.tab.narration.title": "%sタブ",
+  "widget.libgui.tab.narration.position": "タブ %s / %s",
+  "widget.libgui.text_field.narration.title": "テキスト欄：%s",
+  "widget.libgui.text_field.narration.suggestion": "候補：%s",
+  "widget.libgui.toggle_button.narration.unnamed": "切り替えボタン：%s",
+  "widget.libgui.toggle_button.narration.named": "切り替えボタン：%s（%s）",
+  "widget.libgui.toggle_button.narration.on": "オン",
+  "widget.libgui.toggle_button.narration.off": "オフ"
+}

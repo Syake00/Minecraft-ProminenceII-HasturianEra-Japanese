@@ -1,0 +1,19 @@
+{
+  "config.citresewn.title": "CIT Resewn 設定",
+  "config.citresewn.configure": "設定",
+  "config.citresewn.enabled.title": "有効",
+  "config.citresewn.enabled.tooltip": "CIT Resewnがリソースパックからcitを読み込んで適用するかどうか",
+  "config.citresewn.mute_errors.title": "読み込みエラーを表示しない",
+  "config.citresewn.mute_errors.tooltip": "CIT Resewnがcitのエラーをログに記録しないようにするかどうか",
+  "config.citresewn.mute_warns.title": "読み込み警告を表示しない",
+  "config.citresewn.mute_warns.tooltip": "CIT Resewnがcitの警告をログに記録しないようにするかどうか",
+  "config.citresewn.broken_paths.title": "リソースパック内の不正なパスを許可",
+  "config.citresewn.broken_paths.tooltip": "不正なリソースパスを持つパックの読み込みを許可する。\n問題が発生する場合がある！",
+  "config.citresewn.cache_ms.title": "キャッシュ",
+  "config.citresewn.cache_ms.tooltip": "citキャッシュを更新する頻度。\n値が大きいほどパフォーマンスが向上する。\n値が小さいほどcitの更新が速くなる。\nREALTIMEではキャッシュを完全に廃止し、\nアイテムが毎フレームcitを確認する。",
+  "config.citresewn.cache_ms.ticks.0": "REALTIME",
+  "config.citresewn.cache_ms.ticks.1": "毎ティック",
+  "config.citresewn.cache_ms.ticks.any": "%sティックごと",
+  "pack.incompatible.broken_paths": "（不正なパスを含む）",
+  "pack.incompatible.confirm.broken_paths": "このパックには不正なパスが含まれており、将来サポートが打ち切られる可能性があります。この警告を消すには、パック制作者に連絡してください。（~ CIT Resewn）"
+}

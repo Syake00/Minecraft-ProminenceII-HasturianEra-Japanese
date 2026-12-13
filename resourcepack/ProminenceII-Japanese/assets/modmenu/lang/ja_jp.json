@@ -1,0 +1,11 @@
+{
+  "modmenu.searchTerms.hasUpdate": "update version アップデート アプデ 更新",
+  "modmenu.experimental": "(更新チェッカーは実験的機能です！)",
+  "option.modmenu.game_menu_button_style": "ゲーム内Modsボタンの位置",
+  "option.modmenu.game_menu_button_style.below_bugs": "バグの下",
+  "option.modmenu.game_menu_button_style.replace_bugs": "バグを置換",
+  "option.modmenu.game_menu_button_style.icon": "アイコン",
+  "option.modmenu.quick_configure": "クイック設定ボタン",
+  "option.modmenu.quick_configure.true": "オン",
+  "option.modmenu.quick_configure.false": "オフ"
+}

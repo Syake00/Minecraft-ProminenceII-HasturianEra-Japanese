@@ -1,0 +1,15 @@
+{
+  "screen.daytime_switcher.algorithm": "アルゴリズム",
+  "screen.daytime_switcher.algorithm.grayscale_and_hsl": "グレースケール＋HSL",
+  "screen.daytime_switcher.algorithm.grayscale_and_hsp": "グレースケール＋HSP",
+  "screen.daytime_switcher.algorithm.grayscale_and_hsv": "グレースケール＋HSV",
+  "screen.daytime_switcher.algorithm.grayscale_and_linear": "グレースケール＋リニア",
+  "screen.daytime_switcher.algorithm.hsl": "HSL",
+  "screen.daytime_switcher.algorithm.hsp": "HSP",
+  "screen.daytime_switcher.algorithm.hsv": "HSV",
+  "screen.daytime_switcher.algorithm.linear": "リニア",
+  "screen.daytime_switcher.front_brightness": "フォントの明るさ",
+  "screen.daytime_switcher.interface_darkness": "インターフェースの暗さ",
+  "screen.debug.identifier": "画面ID: %s",
+  "screen.debug.menuType": "メニュータイプ: %s"
+}

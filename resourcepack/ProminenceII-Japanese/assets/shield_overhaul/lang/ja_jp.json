@@ -1,0 +1,7 @@
+{
+  "enchantment.shield_overhaul.vigor": "力",
+  "enchantment.shield_overhaul.vigor.desc": "盾での殴打が追加のノックバックを与える。エンチャントレベルに応じて増加する。",
+  "effect.shield_overhaul.stun": "気絶",
+  "effect.shield_overhaul.stun_immunity": "スタン耐性",
+  "effect.shield_overhaul.stun.description": "対象は移動、アイテムの使用、攻撃ができない。"
+}

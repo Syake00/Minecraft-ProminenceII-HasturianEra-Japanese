@@ -1,0 +1,16 @@
+{
+  "ae2-emi-crafting.category_condenser": "物質凝縮器",
+  "ae2-emi-crafting.category_inscriber": "インスクライバー",
+  "ae2-emi-crafting.category_attunement": "P2Pトンネル同調",
+  "ae2-emi-crafting.category_transform": "ワールド内変換",
+  "ae2-emi-crafting.category_charger": "充電器",
+  "ae2-emi-crafting.category_entropy_manipulator": "エントロピーマニピュレーター",
+  "ae2-emi-crafting.error.crafting.storage_terminal": "MEストレージターミナルではクラフトできない",
+  "text.autoconfig.ae2-emi-crafting.title": "AE2 EMIクラフティング連携",
+  "text.autoconfig.ae2-emi-crafting.category.emi": "EMI",
+  "text.autoconfig.ae2-emi-crafting.category.integration": "MOD連携",
+  "text.autoconfig.ae2-emi-crafting.option.bomsync": "素材一覧の同期",
+  "text.autoconfig.ae2-emi-crafting.option.bomsync.@Tooltip": "EMIがMEシステムの内容を読み取れるようにする",
+  "text.autoconfig.ae2-emi-crafting.option.exmi": "追加MOD連携",
+  "text.autoconfig.ae2-emi-crafting.option.exmi.@Tooltip": "ExMIのAE2レシピの登録を除外する"
+}

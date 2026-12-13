@@ -1,0 +1,9 @@
+{
+  "header.noindium.indium": "警告：ゲームクライアントにIndiumがありません",
+  "message.noindium.indium": "警告：ゲームクライアントに導入されている1つ以上のMODで、Indiumなしで Sodium を使用していることが原因の問題が発生する可能性があります。軽微な描画の乱れからゲームのクラッシュまで、影響はさまざまです。下のボタンのいずれかをクリックしてIndiumをダウンロードし、これらの問題を回避してください。",
+  "header.noindium.optifabric": "警告：ゲームクライアントにOptifabricが導入されています",
+  "message.noindium.optifabric": "警告：ゲームクライアントに導入されている1つ以上のMODで、Optifabricの使用が原因の問題が発生する可能性があります。軽微な描画の乱れからゲームのクラッシュまで、影響はさまざまです。これらの問題を回避するため、このMODの削除を推奨します。何らかの理由でOptifineが必要な場合は、LambdAuroraのOptifine代替MODリストを確認してください：",
+  "label.noindium.open_mods_folder": "MODフォルダを開く",
+  "label.noindium.optifine_alternatives": "Optifineの代替",
+  "label.noindium.proceed": "このまま続行"
+}

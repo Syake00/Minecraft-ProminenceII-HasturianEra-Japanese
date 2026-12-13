@@ -1,0 +1,5 @@
+{
+  "text.autoconfig.chat_heads.option.threeDeeNess": "3D感",
+  "text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": "帽子レイヤーをわずかに大きく描画し、\nチャットヘッドの平面的な見た目を和らげる。\n描画に問題が生じる場合がある。\nワールドに参加するとプレビューが見られる！",
+  "text.autoconfig.chat_heads.option.drawShadow": "影を描画"
+}

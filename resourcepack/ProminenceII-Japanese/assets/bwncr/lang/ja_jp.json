@@ -1,0 +1,13 @@
+{
+  "badwithernocookiereloaded.general.tooltip": "キャンセルできる、全体共通の基本的なサウンドとイベント",
+  "badwithernocookiereloaded.xtra.tooltip": "キャンセルできる、追加の局所的なサウンド",
+  "badwithernocookiereloaded.localized settings.silenceus": "例：entity.sheep.step - 他のサウンドは /listen で確認",
+  "text.autoconfig.bwncr.title": "Bad Wither No Cookie - Reloaded",
+  "text.autoconfig.bwncr.option.general": "一般",
+  "text.autoconfig.bwncr.option.general.silenceWither": "ウィザーを静音化",
+  "text.autoconfig.bwncr.option.general.silenceTrader": "行商人を静音化",
+  "text.autoconfig.bwncr.option.general.silenceDragon": "ドラゴンを静音化",
+  "text.autoconfig.bwncr.option.general.silenceLightning": "雷を静音化",
+  "text.autoconfig.bwncr.option.general.silenceUs": "独自指定を静音化",
+  "text.autoconfig.bwncr.option.general.debugMode": "デバッグモード"
+}

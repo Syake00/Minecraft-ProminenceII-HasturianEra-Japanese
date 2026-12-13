@@ -1,0 +1,5 @@
+{
+  "block.barteringstation.bartering_station": "物々交換ステーション",
+  "container.barteringstation.bartering_station": "§6物々交換ステーション",
+  "gui.barteringstation.bartering_station.piglins": "近くに物々交換可能なピグリンが%s体いる"
+}

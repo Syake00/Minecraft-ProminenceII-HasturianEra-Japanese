@@ -1,0 +1,373 @@
+{
+	autofocus_id: "31388834855FB88E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reforging"
+	group: "5EA21B61C2E147CB"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "tiered:textures/gui/reforge_tab_icon.png"
+		}
+	}
+	id: "7501A35FAE3E34FE"
+	images: [
+		{
+			height: 2.0d
+			image: "tiered:textures/gui/reforge_tab_icon.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/common.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.638218923957993E-4d
+			y: 3.2397959183673493d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/uncommon.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.638218923957993E-4d
+			y: 3.790816326530596d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/uncommon.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.5301484230055564d
+			y: 3.2193877551020336d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/legendary.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.509740259740255d
+			y: 4.096938775510203d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.509740259740255d
+			y: 3.79081632653061d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 4.99953617810759d
+			y: 3.2193877551020407d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 4.99953617810759d
+			y: 3.5051020408163254d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/legendary.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 5.019944341372899d
+			y: 3.79081632653061d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/mythic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 5.019944341372899d
+			y: 4.0969387755102105d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.6382189241001015E-4d
+			y: 4.079846938775518d
+		}
+		{
+			dependency: "014ABD8E6E102E16"
+			height: 1.0d
+			image: "minecraft:block/fire_1"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.027597402597387d
+			y: -0.7033163265306115d
+		}
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/blank"
+			rotation: 0.0d
+			width: 0.1d
+			x: 13.5d
+			y: 19.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7道具や防具、武器をクラフトしたり入手したりすると、それらに品質があることに気づくだろう。"
+				""
+				"&7品質には次のものがある："
+				"&8- &fコモン"
+				"&8- &2アンコモン"
+				"&8- &3レア"
+				"&8- &dエピック"
+				"&8- &6レジェンダリー"
+				"&8- &c神話級"
+				""
+				"{@pagebreak}"
+				""
+				"&6リフォージ&7はアイテムのレアリティを変えられるため、自身の成長に欠かせない要素だ。"
+				""
+				"&7リフォージを行うには、&e金床&7の&eリフォージ&7タブを開こう。必要なものは次のとおり："
+				""
+				"&8- &eベース素材 &8（左スロット）"
+				"&8- &eリフォージするアイテム &8（中央スロット）"
+				"&8- &eリフォージ素材 &8（右スロット）"
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lベース素材 &r&8（左スロット）"
+				""
+				"&7ベース素材は、リフォージしたいアイテムに直接関係している。たとえば&e神聖のワンド&7なら、ベース素材として&e金インゴット&7が必要になる。中央スロットにアイテムを置いた後、リフォージボタンにカーソルを合わせると必要な素材を確認できる。"
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lベースアイテム &r&8（中央スロット）"
+				""
+				"&7ベースアイテムとは、レアリティを変えたいアイテムのことだ。すべてのアイテムがリフォージできるわけではなく、対象は道具、武器、防具のみ。"
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lリフォージ素材"
+				""
+				"&7この素材によって、アイテムがどの品質にリフォージされるかが決まる。素材には3つのティアがあり、このクエストラインの次のクエストで確認できる。"
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&a&l確率を上げる"
+				""
+				"&7ひたすら周回するだけがすべてじゃない！&a幸運&7で&e高品質になる確率を上げる&7ことができる！パッシブで幸運を与えるアイテム、幸運のポーション、トリンケット、ワイン、全部集めよう！"
+			]
+			id: "3C95FD1F14D109CF"
+			shape: "hexagon"
+			subtitle: "&8[クリックして説明を読む]"
+			tasks: [{
+				id: "71FAC91280FBBF9C"
+				item: "minecraft:anvil"
+				title: "金床をクラフトする"
+				type: "item"
+			}]
+			title: "&eリフォージとは？"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C95FD1F14D109CF"]
+			description: [
+				""
+				"&7&n石灰岩のチャンク&r&7は、第1ティアのリフォージ素材だ。"
+				""
+				"&7&aオーバーワールド&7で入手できる。&f石灰岩ブロック&r&8（4個入手）&7を4個、または&f閃緑岩ブロック&r&8（4個入手）を4個&eクラフト&7すれば作れる。"
+				""
+				"&7リフォージで付与される品質："
+				"&8- &fコモン"
+				"&8- &2アンコモン"
+				"&8- &3レア"
+				"&8- &dエピック"
+			]
+			id: "4D3F0D8217067D24"
+			shape: "diamond"
+			subtitle: "&8[クリックして説明を読む]"
+			tasks: [{
+				id: "4593A7256861742B"
+				item: "tiered:limestone_chunk"
+				type: "item"
+			}]
+			title: "&6&lティアI：&f石灰岩"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4D3F0D8217067D24"]
+			description: [
+				""
+				"&7&n黄鉄鉱のチャンク&r&7は、第2ティアのリフォージ素材だ。"
+				""
+				"&7&cネザー&7で入手できる。&6黄鉄鉱ダスト&r&8（1個入手）&7を4個使って&eクラフト&7するか、&6古代の残骸&r&7ブロックを&e石切台&7で加工する&8（4個入手）&7ことで作れる。&eグロウストーン&rを&b一括憑霊&r &7して作ることもできる。"
+				""
+				"&8※黄鉄鉱ダストはネザーで黄鉄鉱を採掘すると手に入る"
+				""
+				"&7リフォージで付与される品質："
+				"&8- &2アンコモン"
+				"&8- &3レア"
+				"&8- &dエピック"
+				"&8- &6レジェンダリー"
+			]
+			id: "31388834855FB88E"
+			shape: "diamond"
+			subtitle: "&8[クリックして説明を読む]"
+			tasks: [{
+				id: "23DAEBDBFD05AB7B"
+				item: "tiered:pyrite_chunk"
+				type: "item"
+			}]
+			title: "&6&lティアII：&e黄鉄鉱"
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31388834855FB88E"]
+			description: [
+				""
+				"&7&n方鉛鉱のチャンク&r&7は、第3ティアにして最後のリフォージ素材だ。"
+				""
+				"&7&dエンド&7で入手できる。&3方鉛鉱ダスト&r&7を2個と&3焼いたコーラスフルーツ&rを2個使って&eクラフト&7すれば作れる&8（1個入手）&7。"
+				"&7方鉛鉱ダストの代わりに&3エンドストーン&rを使うこともできる。"
+				""
+				"&8※方鉛鉱ダストはオーバーワールドの深い洞窟で見つかる。"
+				""
+				"&7リフォージで付与される品質："
+				"&8- &3レア"
+				"&8- &dエピック"
+				"&8- &6レジェンダリー"
+				"&8- &c神話級"
+			]
+			id: "2DE7359A85169236"
+			shape: "diamond"
+			subtitle: "&8[クリックして説明を読む]"
+			tasks: [{
+				id: "7C188E7D00623268"
+				item: "tiered:galena_chunk"
+				type: "item"
+			}]
+			title: "&6&lティアIII：&3方鉛鉱"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2DE7359A85169236"]
+			description: ["&eOne hundred Mythic items... You truly have became the master of reforging."]
+			hide_until_deps_visible: true
+			id: "014ABD8E6E102E16"
+			invisible: true
+			rewards: [
+				{
+					id: "3F13487D35D42A30"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "127869B7CFFDBE8F"
+					item: "prominent:xmog_molten_sword"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&6永遠の試練"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "tiered:textures/gui/anvil_tab_icon.png"
+					}
+				}
+				id: "14E96A8846C480E8"
+				stat: "prominent:mythic_reforges"
+				title: "&e神話級の鍛冶師になる"
+				type: "stat"
+				value: 100
+			}]
+			title: "&c神話級の鍛冶師"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"014ABD8E6E102E16"
+				"3C95FD1F14D109CF"
+				"31388834855FB88E"
+				"2DE7359A85169236"
+				"4D3F0D8217067D24"
+			]
+			description: ["&8You've became a very renowned blacksmith. What are you going to do with this knowledge?"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "the_bumblezone:item/essence/knowing"
+				}
+			}
+			id: "658C9A0DDEC15431"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "the_bumblezone:item/essence/knowing"
+					}
+				}
+				id: "79653CF8DF5D7969"
+				title: "&d永遠なる知識の欠片"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "&8秘されし知識"
+			tasks: [{
+				id: "57A269372AAD28C6"
+				title: "知識は身についた。"
+				type: "checkmark"
+			}]
+			title: "&d永遠なる知識：&e鍛冶について"
+			x: -9.0d
+			y: -16.5d
+		}
+	]
+	title: " &eリフォージ"
+}

@@ -1,0 +1,23 @@
+{
+  "text.puffish_skills.skills": "タレント",
+  "text.puffish_skills.points_left": "残りタレントポイント: ",
+  "tooltip.puffish_skills.current_level": "現在のタレントレベル: %s",
+  "category.puffish_skills.skills": "タレント",
+  "key.puffish_skills.open": "タレントツリーの開閉",
+  "chat.puffish_skills.new_point": "§e新たなタレントポイントを獲得しました！ §6§l%s§r§6 を押してタレントツリーを開こう。",
+  "toast.puffish_skills.missing_config.description": "タレントツリーが設定されていません。必ず1つ追加してください。",
+  "gamerule.puffish_skills:announceNewPoints": "タレントポイント獲得の通知",
+  "command.puffish_skills.no_such_skill": "%sというIDのタレントはありません",
+  "command.puffish_skills.experience.get.success": "%3$sのカテゴリ「%2$s」の経験値は%1$sです",
+  "command.puffish_skills.points.get.success": "%3$sのカテゴリ「%2$s」のポイントは%1$sです",
+  "command.puffish_skills.skills.unlock.success.single": "%3$sの%2$sカテゴリでタレント %1$s をアンロックしました",
+  "command.puffish_skills.skills.unlock.success.multiple": "%3$s人のプレイヤーの%2$sカテゴリでタレント %1$s をアンロックしました",
+  "command.puffish_skills.skills.lock.success.single": "%3$sの%2$sカテゴリでタレント %1$s をロックしました",
+  "command.puffish_skills.skills.lock.success.multiple": "%3$s人のプレイヤーの%2$sカテゴリでタレント %1$s をロックしました",
+  "command.puffish_skills.skills.reset.success.single": "%2$sの%1$sカテゴリのタレントをすべてリセットしました",
+  "command.puffish_skills.skills.reset.success.multiple": "%2$s人のプレイヤーの%1$sカテゴリのタレントをすべてリセットしました",
+  "command.puffish_skills.category.open.success.single": "%2$sにカテゴリ「%1$s」の画面を開きました",
+  "command.puffish_skills.category.open.success.multiple": "%2$s人のプレイヤーにカテゴリ「%1$s」の画面を開きました",
+  "command.puffish_skills.open.success.single": "%sにタレントツリー画面を開きました",
+  "command.puffish_skills.open.success.multiple": "%s人のプレイヤーにタレントツリー画面を開きました"
+}

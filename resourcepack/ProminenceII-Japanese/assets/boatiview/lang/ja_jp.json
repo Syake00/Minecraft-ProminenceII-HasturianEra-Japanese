@@ -1,0 +1,5 @@
+{
+  "text.autoconfig.boatiview.option.client.itemsToShowInMovingBoat": "移動中のボートに表示するアイテム",
+  "text.autoconfig.boatiview.option.client.showHandsInMovingBoat": "移動中のボートにアイテムを表示",
+  "text.autoconfig.boatiview.title": "ボートアイテム表示"
+}

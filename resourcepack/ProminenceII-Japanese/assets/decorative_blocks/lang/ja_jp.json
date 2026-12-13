@@ -1,0 +1,16 @@
+{
+  "block.decorative_blocks.mangrove_beam": "マングローブの梁",
+  "block.decorative_blocks.mangrove_palisade": "マングローブの柵壁",
+  "block.decorative_blocks.mangrove_seat": "マングローブの腰掛け",
+  "block.decorative_blocks.mangrove_support": "マングローブの支柱",
+  "block.decorative_blocks.bamboo_beam": "竹の梁",
+  "block.decorative_blocks.bamboo_palisade": "竹の柵壁",
+  "block.decorative_blocks.bamboo_seat": "竹の腰掛け",
+  "block.decorative_blocks.bamboo_support": "竹の支柱",
+  "block.decorative_blocks.cherry_beam": "サクラの梁",
+  "block.decorative_blocks.cherry_palisade": "サクラの柵壁",
+  "block.decorative_blocks.cherry_seat": "サクラの腰掛け",
+  "block.decorative_blocks.cherry_support": "サクラの支柱",
+  "wiki.decorative_blocks.shift": "§lSHIFT§rキーで詳細を表示",
+  "key.decorative_blocks.switch_item_state": "アイテムの状態を切り替え"
+}

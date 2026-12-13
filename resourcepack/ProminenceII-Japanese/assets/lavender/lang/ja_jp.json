@@ -1,0 +1,14 @@
+{
+  "item.lavender.dynamic_book": "本",
+  "text.lavender.structure_hud.completion": "%s：%s / %s",
+  "text.lavender.structure_component.hide_hint": "❌ クリックで非表示",
+  "text.lavender.structure_component.place_hint": "⚓ クリックで設置",
+  "text.lavender.structure_component.layer_tooltip": "レイヤー：%d",
+  "text.lavender.structure_component.all_layers_tooltip": "全レイヤー",
+  "text.lavender.categories": "カテゴリ",
+  "text.lavender.index": "目次",
+  "text.lavender.index_category": "すべての項目",
+  "text.lavender.index_category.title": "エントリー",
+  "text.lavender.book.reload": "再読み込み",
+  "text.lavender.book.bookmark.add": "しおりを追加"
+}

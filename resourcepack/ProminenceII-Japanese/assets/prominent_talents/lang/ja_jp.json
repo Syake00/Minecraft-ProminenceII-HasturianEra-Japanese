@@ -1,0 +1,17 @@
+{
+  "prominent_talents.leveling.level_up": "おめでとう！レベル%sに到達した！",
+  "prominent_talents.leveling.level_subtitle": "レベル%s",
+  "prominent_talents.leveling.campaign_locked": "⚠ レベル%s以降のレベリングを解放するにはキャンペーンをさらに進める必要があるため、レベリング経験値を獲得できない。",
+  "prominent_talents.talent_menu.current_level": "現在のレベル：%s",
+  "prominent_talents.talent_menu.current_points": "現在のタレントポイント：%s",
+  "prominent_talents.talent_menu.point_next_level": "次のレベルでタレントポイントを獲得",
+  "prominent_talents.talent_menu.point_on_level": "次のタレントポイントはレベル%sで獲得",
+  "prominent_talents.talent_menu.locked": "経験値の獲得はロック中。キャンペーンを進めて解放しよう",
+  "prominent_talents.talent_menu.max_level": "最大レベルに到達",
+  "prominent_talents.talent_menu.artifact_upgrades": "アーティファクト強化",
+  "prominent_talents.talent_menu.artifact_points_left": "残りのアーティファクト強化ポイント：",
+  "prominent_talents.talent_menu.artifact_level": "アーティファクトレベル：%s",
+  "prominent_talents.talent_menu.artifact_power": "アーティファクトパワー：%s",
+  "prominent_talents.gui.player_level": "ステータス",
+  "item.prominent_talents.level_stat_indicator": "ステータス"
+}

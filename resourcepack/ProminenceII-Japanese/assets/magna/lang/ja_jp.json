@@ -1,0 +1,13 @@
+{
+  "text.autoconfig.magna.option.highlightAirBlocks": "拡張ヒットボックスで空気ブロック（またはヒットボックスのない他のブロック）を表示するかどうか。",
+  "text.autoconfig.magna.option.fullBlockShapes": "拡張ヒットボックスで、フルブロックでないもの（階段、ハーフブロック）をフルキューブで表すかどうか。",
+  "text.autoconfig.magna.option.enableExtendedHitbox": "対応するツールで拡張ヒットボックスを有効にするかどうか。",
+  "text.autoconfig.magna.option.enableAllBlockBreakingAnimation": "すべてのブロックでブロック破壊アニメーションを表示するかどうか。",
+  "text.autoconfig.magna.option.disableExtendedHitboxWhileSneaking": "スニーク中に拡張ヒットボックスを無効にするかどうか。",
+  "text.autoconfig.magna.option.breakSingleBlockWhenSneaking": "スニーク中は1ブロックのみ破壊するかどうか。",
+  "text.autoconfig.magna.option.individualBlockOutlines": "拡張ヒットボックス内の各ブロックの輪郭を個別に表示するかどうか。",
+  "text.autoconfig.magna.category.default": "一般",
+  "text.autoconfig.magna.title": "Magna設定",
+  "enchantment.magna.gigantism_curse": "巨大化の呪い",
+  "enchantment.magna.gigantism_curse_desc": "採掘速度と引き換えに、ハンマーの破壊範囲が広がる。"
+}

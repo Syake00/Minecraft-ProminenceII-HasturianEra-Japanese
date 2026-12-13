@@ -1,0 +1,22 @@
+{
+  "sdrp.logo": "パックのロゴ",
+  "sdrp.mainmenu": "メインメニュー",
+  "sdrp.overworld.in": "オーバーワールドにいる",
+  "sdrp.overworld": "オーバーワールド",
+  "sdrp.the_nether.in": "ネザーにいる",
+  "sdrp.the_nether": "ネザー",
+  "sdrp.the_end.in": "エンドにいる",
+  "sdrp.the_end": "エンド",
+  "sdrp.compact_world.in": "コンパクトワールドにいる",
+  "sdrp.compact_world": "コンパクトワールド",
+  "sdrp.dungeon.in": "ダンジョンワールドにいる",
+  "sdrp.dungeon": "ダンジョンワールド",
+  "sdrp.spatial_storage.in": "空間ストレージにいる",
+  "sdrp.spatial_storage": "空間ストレージ",
+  "sdrp.otherside.in": "アザーサイドにいる",
+  "sdrp.otherside": "アザーサイド",
+  "sdrp.paradise_lost.in": "パラダイス・ロストにいる",
+  "sdrp.paradise_lost": "パラダイス・ロスト",
+  "sdrp.mining": "採掘ディメンション",
+  "sdrp.mining.in": "採掘ディメンションにいる"
+}

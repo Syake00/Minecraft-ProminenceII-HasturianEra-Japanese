@@ -1,0 +1,7 @@
+{
+  "options.languagereload.removableDefaultLanguage": "デフォルト言語",
+  "options.languagereload.removableDefaultLanguage.removable": "削除可能",
+  "options.languagereload.removableDefaultLanguage.removable.tooltip": "英語（アメリカ合衆国）の選択解除を許可する。デバッグに役立つ場合がある。",
+  "options.languagereload.removableDefaultLanguage.fixed": "修正済み",
+  "options.languagereload.removableDefaultLanguage.fixed.tooltip": "英語（アメリカ合衆国）の選択解除を防ぐ。"
+}

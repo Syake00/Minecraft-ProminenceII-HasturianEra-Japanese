@@ -1,0 +1,4 @@
+{
+  "gamerule.doConcreteSetup": "コンクリートの準備",
+  "gamerule.doConcreteSetup.description": "falseにすると、モブのスポーンを無効化し、時刻を正午に固定し、天候を晴れにする。"
+}

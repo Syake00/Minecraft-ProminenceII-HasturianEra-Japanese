@@ -1,0 +1,1039 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "eenchanting"
+	group: "5EA21B61C2E147CB"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "minecraft:item/enchanted_book"
+		}
+	}
+	id: "472AF31E92BAA1CC"
+	images: [{
+		height: 1.0d
+		image: "quark:textures/attribute/staff_damage.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -18.0d
+		y: 11.0d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7 エンチャントの旅を始めるには、基本は知っての通り、エンチャントテーブルを入手しよう。"
+				""
+				"&7 エンチャントテーブルを使うと、下部に3本のバーが表示される。エテルナ、クアンタ、アルカナだ。"
+				""
+				"&7 &aエテルナ&7 - エンチャントテーブルのレベルを決める。これによりコストだけでなく、得られるエンチャントも変わる。必要な経験値レベルはエテルナの2倍なので、エテルナ50ならエンチャントに100レベル必要になる。"
+				""
+				"&7 &4クアンタ&7 - 純粋なる混沌。多いほどすべてがランダムになる。最大まで上げるのはおすすめしない。"
+				""
+				"&7 &5アルカナ&7 - エンチャントのレア度と数を変えるステータス。ダメージ軽減や太陽の炎のようなものを狙うなら、最大にはしないほうがいい。"
+			]
+			id: "2F8B1BF5905F954D"
+			rewards: [{
+				id: "55EED9C1AD97DB82"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "装備をさらに強化する"
+			tasks: [{
+				id: "29BBF4C4493B2D31"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "エンチャントテーブル"
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: [
+				"&7旅を続けるための次のステップは、シーシェルフかヘルシェルフだ。これでエンチャントの最初のステータスがいくらか得られる。本格的に始めるには、どちらか、または両方を合わせて合計15個必要になる。"
+				"&7どちらかをもう少しクラフトして、注入しよう！"
+			]
+			hide_until_deps_complete: true
+			id: "379C7E6854F4F226"
+			rewards: [{
+				id: "21C7579D17F3F929"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "さあ、始めよう！"
+			tasks: [{
+				count: 5L
+				id: "7CFE22664BFEA884"
+				item: "zenith:seashelf"
+				type: "item"
+			}]
+			title: "はじめの一歩、シーシェルフ"
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: [
+				"&7旅を続けるための次のステップは、海の本棚か地獄の本棚だ。これらでエンチャントの最初のステータスがいくらか手に入る。本格的に始めるには、合計15個（どちらか一方、または両方の組み合わせ）が必要だ。"
+				"&7どちらかをさらにいくつかクラフトして、注入しよう！"
+			]
+			hide_until_deps_complete: true
+			id: "52D4F78DE9C64FF3"
+			rewards: [{
+				id: "38792BBCB5C18018"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "さあ始めよう！"
+			tasks: [{
+				count: 5L
+				id: "3945BAB14D78B572"
+				item: { Count: 5, id: "zenith:hellshelf" }
+				type: "item"
+			}]
+			title: "はじめの一歩、地獄の本棚"
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"52D4F78DE9C64FF3"
+				"379C7E6854F4F226"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&7You're gonna need to make a lot of these too, &45-10&7, though more is always okay, best to overshoot than to not have enough."]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "2B99DDA42BB7716C"
+			rewards: [{
+				id: "561CFBB9B1F0D4CA"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "ヴァーズほど熱くはない"
+			tasks: [{
+				count: 5L
+				id: "44D305E5285AAEE1"
+				item: { Count: 5, id: "zenith:infused_hellshelf" }
+				type: "item"
+			}]
+			title: "さっきより熱い"
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"52D4F78DE9C64FF3"
+				"379C7E6854F4F226"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&7Craft a couple of these, maybe a couple more for later, &45-10&7 should be enough for the future."]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "75D6FF466F4DA932"
+			rewards: [{
+				id: "64CBDD9BE4077D57"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "知らんけど、ただのインターンなんで"
+			tasks: [{
+				count: 5L
+				id: "4C5147D7218117A8"
+				item: "zenith:infused_seashelf"
+				type: "item"
+			}]
+			title: "海の本棚か、海の貝殻か？"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["75D6FF466F4DA932"]
+			description: [
+				"&7次の本棚のいずれかが最低2個必要だ：水晶の海の本棚、海洋の心の本棚、燃え盛る地獄の本棚、輝く地獄の本棚。"
+				"&7 これで注入された本棚15個と上位の本棚2個がそろう。ここまでの手順どおりに進めていれば、エテルナ30に到達できるはずだ。"
+			]
+			hide_dependent_lines: true
+			id: "55DC0E4792D27682"
+			rewards: [{
+				id: "2DD241DDC4714A0E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "愛を込めて作りました <3"
+			tasks: [{
+				id: "39013B63D1996B34"
+				item: "zenith:heart_seashelf"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["75D6FF466F4DA932"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7次の本棚のいずれかが最低2個必要だ：水晶の海の本棚、海洋の心の本棚、燃え盛る地獄の本棚、輝く地獄の本棚。"
+				"&7 これで注入された本棚15個と上位の本棚2個がそろう。ここまでの手順どおりに進めていれば、エテルナ30に到達できるはずだ。"
+			]
+			hide_dependent_lines: true
+			id: "4011B9F44111D91E"
+			rewards: [{
+				id: "5F0672AF47DC0643"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "キラキラ！！！"
+			tasks: [{
+				id: "0250CC346A0DD595"
+				item: "zenith:crystal_seashelf"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2B99DDA42BB7716C"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7次の本棚のいずれかが最低2個必要だ：水晶の海の本棚、海洋の心の本棚、燃え盛る地獄の本棚、輝く地獄の本棚。"
+				"&7 これで注入された本棚15個と上位の本棚2個がそろう。ここまでの手順どおりに進めていれば、エテルナ30に到達できるはずだ。"
+			]
+			hide_dependent_lines: true
+			id: "760BEB0339ED65A9"
+			rewards: [{
+				id: "17F855382C24A86F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "熱くなってきた！"
+			tasks: [{
+				id: "15378E2783A5AAB3"
+				item: "zenith:blazing_hellshelf"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2B99DDA42BB7716C"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7次の本棚のいずれかが最低2個必要だ：水晶の海の本棚、海洋の心の本棚、燃え盛る地獄の本棚、輝く地獄の本棚。"
+				"&7 これで注入された本棚15個と上位の本棚2個がそろう。ここまでの手順どおりに進めていれば、エテルナ30に到達できるはずだ。"
+			]
+			hide_dependent_lines: true
+			id: "7F5414CC388648FC"
+			rewards: [{
+				id: "73E6B66E82C0771C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "放射能じゃないといいけど"
+			tasks: [{
+				id: "65876EEF7C4D9EA6"
+				item: "zenith:glowing_hellshelf"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4011B9F44111D91E"
+				"760BEB0339ED65A9"
+				"7F5414CC388648FC"
+				"55DC0E4792D27682"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&7These are your next step, you will learn to hate them, or to love them, depending on if you are still hooked or not. Make sure you take everything from a Ancient city, trust me, you'll need it. Echo shards and will be pretty important in the next step"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "3638B82292E58322"
+			rewards: [{
+				id: "7613C7BF62A57A0F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "眠れど、死せず"
+			tasks: [{
+				count: 5L
+				id: "21B4339658E55FEF"
+				item: { Count: 5, id: "zenith:dormant_deepshelf" }
+				type: "item"
+			}]
+			title: "ZZZZZZZZZZZZZZZ"
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3638B82292E58322"]
+			description: ["&7Don't worry, they dont bite, they are your next step, mostly used for crafting though, so make as many as you can until you can make about 8!"]
+			id: "181E4D8DC20A161F"
+			rewards: [{
+				id: "1A26975999222863"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "覚醒！"
+			tasks: [{
+				count: 5L
+				id: "7DA53A17D1F442CF"
+				item: { Count: 5, id: "zenith:deepshelf" }
+				type: "item"
+			}]
+			title: "本棚が深いほど、懐も深くなる"
+			x: 2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["181E4D8DC20A161F"]
+			description: ["&7You will need 8 of these, these and or the other ones to get to where you wanna get, infusions and good enchants. "]
+			id: "14688027AF83AD58"
+			rewards: [{
+				id: "7667E39FE00B63FD"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "遠くで音がする。どこかで心臓が脈打っているかのように…"
+			tasks: [{
+				id: "415BC1C4DB113498"
+				item: "zenith:echoing_deepshelf"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["181E4D8DC20A161F"]
+			description: ["&7You will need 8 of these, these and or the other ones to get to where you wanna get, infusions and good enchants. "]
+			id: "7BE41C566915CAC0"
+			rewards: [{
+				id: "3C1E9BFF3F769D2E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "触れてはならないものに、触れてしまったかのように…"
+			tasks: [{
+				id: "79ED4BC5C5C5D852"
+				item: "zenith:soul_touched_deepshelf"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1B0F69F532F25CED"]
+			description: [
+				"&7トームにはいろいろな効果がある。簡単にまとめると："
+				""
+				"&7解体のトームと抽出のトームは、主にアイテムからエンチャントを取り外すのに使う。"
+				""
+				"&7各種装備のトームを使えば、落下耐性のように特定の装備や防具部位にしか付かないエンチャントを得られる。"
+			]
+			id: "3DCC7DFC27102E56"
+			rewards: [
+				{
+					count: 8
+					id: "21DEA676A6696DFF"
+					item: "zenith:scrap_tome"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4F49EBEDED48949C"
+					item: "zenith:pickaxe_tome"
+					type: "item"
+				}
+				{
+					id: "6B1BE2D2621D208D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "トーム"
+			tasks: [{
+				id: "67A155F5E166C842"
+				type: "checkmark"
+			}]
+			title: "トームとは？"
+			x: 4.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["5D65F9ABAFC04598"]
+			dependency_requirement: "one_completed"
+			description: ["&7&4You can infuse Tomes&7, Tomes are great to extract Enchants from gear, splitting them, with, for example a &eAnvil enchanted with Splitting&7, this will make the book split into its components, super handy if you found something cool but the weapon sucks! Make sure to READ them before you use them, some can make you lose the item you are using it on."]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:enchanting_table"
+			id: "1B0F69F532F25CED"
+			rewards: [{
+				id: "4EBEBE754EDFD150"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "面白そう、それって何？"
+			tasks: [
+				{
+					count: 3L
+					id: "0FE9FC98DF5C07A0"
+					item: { Count: 3, id: "zenith:melonshelf" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2269676675535AEF"
+					item: { Count: 3, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "158A742BA6990074"
+					item: { Count: 8, id: "zenith:echoing_sculkshelf" }
+					type: "item"
+				}
+			]
+			title: "初めての注入セットアップ"
+			x: 5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["14688027AF83AD58"]
+			description: ["&7Upgrade the Shelves you just made, you will need these for the next step!"]
+			id: "5D65F9ABAFC04598"
+			rewards: [{
+				id: "61E5B6DC54ED44D9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "うなりが聞こえる…"
+			tasks: [{
+				count: 8L
+				id: "0195AEE90B3A28AD"
+				item: "zenith:echoing_sculkshelf"
+				type: "item"
+			}]
+			title: "深淵からのこだま。"
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: ["&7Sometimes you encounter items yielding curses, these curses cannot be removed in normal ways, but require a Special Cobweb, otherwise they dont come off."]
+			id: "39501B35F8A9520C"
+			rewards: [
+				{
+					count: 4
+					id: "3DE9DD8EFDD49D8D"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					id: "335DEF7D39E00FDA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "ちくしょう！"
+			tasks: [{
+				id: "1DD01687EDBB66CA"
+				item: "zenith:prismatic_web"
+				type: "item"
+			}]
+			title: "呪いだ！"
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B0F69F532F25CED"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7歯医者でもないのにドラゴンブレス（竜の息）を手に入れるのは難しい。方法は2つある："
+				""
+				"&7&9戦闘中にドラゴンから採取する&7。単純明快、瓶をたくさん持って行ってブレスを捕まえよう。"
+				""
+				"&7&9錬金術師の村人&7からも購入できる。ただし高ティアの取引だ。"
+				""
+				"&7非常に運任せの方法として、シラーズなどのダンジョンを漁るのもアリ。確率は低いが、ゼロではない。"
+			]
+			id: "3CC8482AB27413C3"
+			rewards: [{
+				id: "3071D1638FAAAF49"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "ミント味！"
+			tasks: [{
+				id: "306E3015FF1A27CA"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			title: "寄り道：ドラゴンブレス"
+			x: 3.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3CC8482AB27413C3"]
+			id: "6D97D1472D47E236"
+			rewards: [{
+				count: 3
+				id: "2446D43D8683AF42"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			subtitle: "さらにミント味！"
+			tasks: [{
+				count: 3L
+				id: "0F2CE0A37D163724"
+				item: { Count: 3, id: "zenith:infused_breath" }
+				type: "item"
+			}]
+			title: "注入されたドラゴンブレス"
+			x: 3.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"2B99DDA42BB7716C"
+				"75D6FF466F4DA932"
+				"181E4D8DC20A161F"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7 これはエンチャントにとって、&4考えうる最高のアイテム&rだ！&4すべてのエンチャントを&r1つのブロックに保管でき、しかもAE2とも互換性がある！これ以上何を望む？ストレージバスを向けるだけで、お気に入りのエンチャントや呪いにすべてアクセスできる！"
+				""
+				"&7 &4採掘で回収可能&r"
+			]
+			hide_dependency_lines: true
+			id: "01683B1B161E67AB"
+			rewards: [{
+				count: 2
+				id: "169ABD5DBB70C2A2"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "minecraft:protection"
+							lvl: 5s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "大容量！"
+			tasks: [{
+				id: "1F1F4DA2AB2D3456"
+				item: "zenith:library"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["01683B1B161E67AB"]
+			description: ["&7This does the same, but bigger, fancier too if you ask me."]
+			id: "6E555092C38226CC"
+			subtitle: "焼け落ちたと思っていたのに…"
+			tasks: [{
+				id: "1B100A9D48825486"
+				item: "zenith:ender_library"
+				type: "item"
+			}]
+			title: "アレクサンドリア図書館"
+			x: 11.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"3CBCFFD3B30E10E0"
+				"5CC063470E38D1AA"
+				"286D2A30B3320935"
+			]
+			description: ["&7You're gonna need this for the Library of Alexandria, most, if not all are also needed for the next step, don't worry."]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:enchanting_table"
+			id: "01B622F25CE780AF"
+			rewards: [{
+				id: "7AC10A78B3C3FF62"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "pentagon"
+			subtitle: "完成まであと少し！"
+			tasks: [
+				{
+					count: 5L
+					id: "150113F1F7073B09"
+					item: { Count: 5, id: "zenith:endshelf" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1EE3757E1307E447"
+					item: { Count: 2, id: "zenith:treasure_shelf" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6ECF86FB20B46A79"
+					item: { Count: 4, id: "zenith:echoing_sculkshelf" }
+					type: "item"
+				}
+			]
+			title: "大物に*ほぼ*並ぶエンチャントの仕方"
+			x: 11.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1B0F69F532F25CED"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "2684EE4739B501F6"
+			rewards: [{
+				id: "53B2CC2AB2A44EDC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "その本質は混沌"
+			tasks: [{
+				count: 5L
+				id: "7CAD7E899B740A3C"
+				item: { Count: 5, id: "zenith:endshelf" }
+				type: "item"
+			}]
+			title: "最後の一歩 - エンドの本棚"
+			x: 7.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2684EE4739B501F6"]
+			description: ["&7Similar to the Draconic Endshelves, you will need more of these aswell, best to always make a couple more. End rods can be crafted and found in End Cities, you shouldnt have a issue finding any!"]
+			id: "5CC063470E38D1AA"
+			rewards: [{
+				id: "56673431B588EF62"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "真珠のような白！"
+			tasks: [{
+				count: 4L
+				id: "168712189D4FFCD1"
+				item: { Count: 4, id: "zenith:pearl_endshelf" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2684EE4739B501F6"]
+			description: ["&7Ender Dragon Heads can be found on ships, you will need a couple of these shelves later on, its best if you make about 5-6 if you can spare the heads."]
+			id: "286D2A30B3320935"
+			rewards: [{
+				id: "680672A17BE230CA"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "ガオー！"
+			tasks: [{
+				id: "180727F1CD0353E7"
+				item: "zenith:draconic_endshelf"
+				type: "item"
+			}]
+			title: "竜のエンドの本棚"
+			x: 9.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2684EE4739B501F6"]
+			description: ["&7They are expensive, but you wont get around them, their stats are great and so is their effect. Make a couple aswell if you can spare the resources"]
+			id: "3CBCFFD3B30E10E0"
+			rewards: [{
+				id: "75459C34259B5713"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "キラッキラ！"
+			tasks: [{
+				count: 2L
+				id: "79D4CEE65DF64B8D"
+				item: { Count: 2, id: "zenith:treasure_shelf" }
+				type: "item"
+			}]
+			title: "ピカピカ！"
+			x: 9.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["56C00181CBB95EB0"]
+			description: ["&7Use either setup to infuse charms."]
+			icon: "minecraft:enchanting_table"
+			id: "379E8A63DC6E5A5C"
+			rewards: [{
+				id: "6CADEC76C9C4EDEF"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "ついに！"
+			tasks: [
+				{
+					count: 7L
+					id: "43379A33C0312849"
+					item: { Count: 7, id: "zenith:melonshelf" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "7207A14D2D67BE6F"
+					item: { Count: 6, id: "zenith:blazing_hellshelf" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "6C5E55FCEA69891F"
+					item: { Count: 5, id: "zenith:pearl_endshelf" }
+					type: "item"
+				}
+				{
+					id: "578078FD7001177F"
+					item: "zenith:draconic_endshelf"
+					type: "item"
+				}
+			]
+			title: "チャームの注入：壊れないようにする方法 I"
+			x: 11.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["56C00181CBB95EB0"]
+			description: ["&7Use either setup to be able to infuse charms!"]
+			icon: "minecraft:enchanting_table"
+			id: "049AF60D64091458"
+			rewards: [{
+				id: "5617603B2193CC5B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "ついに！"
+			tasks: [
+				{
+					count: 5L
+					id: "6648BAF04E1A79DA"
+					item: { Count: 5, id: "zenith:draconic_endshelf" }
+					type: "item"
+				}
+				{
+					id: "7683F506288E5E74"
+					item: "zenith:treasure_shelf"
+					type: "item"
+				}
+				{
+					id: "2B9DE408A58CB038"
+					item: "minecraft:skeleton_skull"
+					type: "item"
+				}
+				{
+					count: 25L
+					id: "4CEA3A10F9008019"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:candles"
+						}
+					}
+					title: "任意の #minecraft:candles"
+					type: "item"
+				}
+			]
+			title: "チャームの注入：壊れないようにする方法 II"
+			x: 13.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["01B622F25CE780AF"]
+			description: ["&7This is all you need, Max everything. Filter with the Seashelf of Aquatic Filtration, you can have as many as you want, make sure to lower Arcana if you want things like Protection or Class enchants like Sunfire. Its best to bulk enchant and dump everything into a Enchanting Library."]
+			icon: "minecraft:enchanting_table"
+			id: "6D36893D5374B38B"
+			rewards: [
+				{
+					id: "1D92906E686EF072"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "6C919A3AAD22C952"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			subtitle: "エンチャント・マキシマム"
+			tasks: [
+				{
+					count: 5L
+					id: "22C42D5B6451D475"
+					item: { Count: 5, id: "zenith:soul_touched_sculkshelf" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7CC672CE8358F354"
+					item: { Count: 4, id: "zenith:echoing_sculkshelf" }
+					type: "item"
+				}
+				{
+					id: "630F2837F2F63237"
+					item: "zenith:draconic_endshelf"
+					type: "item"
+				}
+				{
+					id: "16FA226E9105028E"
+					item: "zenith:treasure_shelf"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "08F4523E38C248C7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:candles"
+						}
+					}
+					title: "任意の #minecraft:candles"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2713D3D1E03B8E88"
+					item: { Count: 3, id: "zenith:rectifier_t3" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "467CB71A2261B501"
+					item: { Count: 2, id: "zenith:sightshelf_t2" }
+					type: "item"
+				}
+				{
+					id: "287901607B616925"
+					item: "zenith:filtering_shelf"
+					type: "item"
+				}
+			]
+			title: "&e全エンチャントの母"
+			x: 14.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["01B622F25CE780AF"]
+			description: ["&7This is the moment you can finally make them unbreakable, like promised before, next two quests show you your best options."]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "56C00181CBB95EB0"
+			rewards: [{
+				id: "32A05BF7E1EBA11D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			subtitle: "さあ、壊れないようにしよう！"
+			tasks: [{
+				id: "4D5C7C609F415DBB"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "trinkets:hand/charm"
+					}
+				}
+				title: "任意の #trinkets:hand/charm"
+				type: "item"
+			}]
+			title: "チャーム II：エレクトリック・ブーガルー"
+			x: 12.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: [
+				"&7 チャームは、ポーション効果を長く持続させる優れた手段だ。一部は無効化されているが、ほとんどは存在する。必ず同じポーション3つからクラフトされ、耐久値があるため、壊れないようにする選択肢がいくつかある："
+				""
+				"&7 - 耐久力と修繕を組み合わせれば、かなり長持ちさせられる。"
+				""
+				"&7 - 硬化の触媒。今はまだ高価なのはわかっているので、チャーム用に1つあげよう。今のチャームに使うかどうかは慎重に選ぼう。"
+				""
+				"&7 - 注入。これについては後で学ぶことになる。準備が整うまで、もう少しクエストラインを進めよう！"
+			]
+			id: "0D3EA083E83FE6AF"
+			rewards: [{
+				id: "428763DDFC7E1739"
+				item: "things:hardening_catalyst"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "チャーミング！"
+			tasks: [{
+				id: "10EBBFF3F2982BD8"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "trinkets:hand/charm"
+					}
+				}
+				title: "任意の #trinkets:hand/charm"
+				type: "item"
+			}]
+			title: "チャーム I"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: ["&7With the Ender Lead you &4can capture most, if not all passive mobs&r, &ehostiles and other players do not work&7, for that you will need SpatialIO. Use this for your beloved pet, some sheep you wanna bring back to your base or maybe even to fill your Aquarium."]
+			id: "7E791BE2C0D74016"
+			rewards: [{
+				id: "4E675E0EE80B1604"
+				item: {
+					Count: 1
+					id: "zenith:ender_lead"
+					tag: {
+						Damage: 0
+						entity_data: { }
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "これはモンスターボールではない！"
+			tasks: [{
+				id: "0313B2BB589AD702"
+				item: {
+					Count: 1
+					id: "zenith:ender_lead"
+					tag: {
+						Damage: 0
+						entity_data: { }
+					}
+				}
+				type: "item"
+			}]
+			title: "モンスターボールは登録商標です"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: [
+				"&7レベルを稼ぐのに使えるアイテムがいくつかある。以下がその一覧だ："
+				""
+				"&7&9防具&7：ソウルダンサー、クオーツの装飾を全部位に施した防具（ランダムな鍛冶型＋クオーツ）。"
+				""
+				"&7&9アクセサリー&7：黄金のフック、迷信深い帽子"
+				""
+				"&7&9バックパック&7：ラピスラズリ トラベラーズバックパック"
+				""
+				"&7&9役立つ武器エンチャント&7：ドロップ増加、スカベンジャー、ソウルデバウアー、悠久の知識（これはアイテムを経験値に変換するので、ボスには使わないこと）"
+				""
+				"&7&9防具エンチャント&7：魂の袋"
+				""
+				"&7これらすべてが必要なわけではない。経験値を得る方法は他にもあるので、作れるものと本当に必要なものを取捨選択しよう。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "15AF68754CE02E4A"
+			rewards: [{
+				id: "5D49BC2EC790F43C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "大量に必要になるぞ！"
+			tasks: [{
+				id: "09987381BB96DE43"
+				title: "レベルの稼ぎ方"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: ["&7Anvils can be enchanted with Obliteration and Splitting, the latter is insanely useful for splitting up a bigger enchanted book you got into smaller ones, one of the only ways to extract only some enchants from a weapon or book includes this."]
+			id: "5D62225195633904"
+			rewards: [{
+				id: "59493EE82EBCFA4B"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "ガキン！"
+			tasks: [{
+				id: "31F16606F96454B7"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			title: "金床エンチャント"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52D4F78DE9C64FF3"]
+			dependency_requirement: "one_started"
+			description: ["&7Ghast Tears can be traded by the Journeyman Alchemist - which needs an Alchemist Table, sometimes Ghast Tears can be found in Nether dungeons. Ghasts tend to have a lower spawn rate, so good luck. "]
+			id: "65967FFB6D25BD30"
+			rewards: [{
+				id: "24EA0CB52EC9C2CA"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "なぜ泣くの？"
+			tasks: [{
+				id: "3EC1DC3EF9D96059"
+				item: "minecraft:ghast_tear"
+				type: "item"
+			}]
+			title: "ガストの涙の入手"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["379C7E6854F4F226"]
+			dependency_requirement: "all_started"
+			description: ["&7These two can come out of bulk haunting with a encased fan and some way to get some Rotational Force, like a Hand crank, in front of soul fire. This method can also be used to Bulk haunt horses for the Undead Soul."]
+			icon: "minecraft:prismarine_shard"
+			id: "0AACB9207417BB72"
+			rewards: [{
+				id: "325B504046C091EB"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "海底神殿が遠すぎるときは"
+			tasks: [
+				{
+					id: "1EE29D15B252AEDB"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					id: "0E3D15DF3DFC8600"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+			]
+			title: "プリズマリン"
+			x: -2.0d
+			y: -3.5d
+		}
+	]
+	title: " &eエンチャント"
+}

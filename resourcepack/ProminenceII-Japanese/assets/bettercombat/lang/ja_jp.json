@@ -1,0 +1,5 @@
+{
+  "item.held.two_handed": "両手持ち",
+  "text.autoconfig.bettercombat.option.client.firstPersonAnimations": "一人称プレイヤーアニメーション",
+  "text.autoconfig.bettercombat.option.client.firstPersonAnimations.@Tooltip": "攻撃時のプレイヤーアニメーションを表示する。カスタムカメラMODを使用している場合のみ変更を推奨。"
+}

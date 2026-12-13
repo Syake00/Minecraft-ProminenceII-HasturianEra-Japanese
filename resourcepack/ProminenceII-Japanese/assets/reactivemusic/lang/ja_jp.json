@@ -1,0 +1,7 @@
+{
+  "reactive_music.title": "Reactive Music",
+  "reactive_music.config.category.general": "一般",
+  "reactive_music.config.category.debug": "デバッグ",
+  "reactive_music.config.option.music_delay": "音楽の間隔",
+  "reactive_music.config.option.debug_mode_enabled": "デバッグモードを有効化"
+}

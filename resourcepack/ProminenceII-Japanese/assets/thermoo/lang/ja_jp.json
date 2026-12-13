@@ -1,0 +1,20 @@
+{
+  "attribute.thermoo.generic.min_temperature": "最低温度",
+  "attribute.thermoo.generic.max_temperature": "最高温度",
+  "attribute.thermoo.generic.frost_resistance": "氷耐性",
+  "attribute.thermoo.generic.heat_resistance": "熱耐性",
+  "commands.thermoo.temperature.exception.not_living_entity": "対象は生物ではありません！",
+  "commands.thermoo.temperature.get.scale.success": "%sの温度スケールは%dです",
+  "commands.thermoo.temperature.get.max.success": "%sの最高温度は%dです",
+  "commands.thermoo.temperature.get.min.success": "%sの最低温度は%dです",
+  "commands.thermoo.temperature.get.current.success": "%sの現在の温度は%dです",
+  "commands.thermoo.temperature.add.success.single": "%2$sに温度%1$dを加えました（現在%3$d）",
+  "commands.thermoo.temperature.add.success.multiple": "%2$d体のエンティティに温度%1$dを加えました",
+  "commands.thermoo.temperature.remove.success.single": "%2$sから温度%1$dを減らしました（現在%3$d）",
+  "commands.thermoo.temperature.remove.success.multiple": "%2$d体のエンティティから温度%1$dを減らしました",
+  "commands.thermoo.temperature.set.success.single": "%sの温度を%dに設定しました",
+  "commands.thermoo.temperature.set.success.multiple": "%s体のエンティティの温度を%dに設定しました",
+  "commands.thermoo.environment.printcontroller.success": "コントローラーをコンソールに記録しました",
+  "commands.thermoo.environment.checktemperature.success": "%s, %s, %s（%s）での受動的な温度変化は%sです",
+  "commands.thermoo.environment.checktemperature.unit.success": "%s, %s, %s（%s）での温度は%s°%sです"
+}

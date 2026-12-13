@@ -1,0 +1,12 @@
+{
+  "satisfying_buttons.configuration.AnimationEnabled": "アニメーションを有効化",
+  "satisfying_buttons.configuration.DarkenButtonOnHover": "ホバー時にボタンを暗くする",
+  "satisfying_buttons.configuration.DarkenButtonOnHoverTime": "ホバー時に暗くする時間",
+  "satisfying_buttons.configuration.DarkenButtonColor": "暗くする色",
+  "satisfying_buttons.configuration.FadeInVanillaWidgetTexture": "バニラテクスチャをフェードイン",
+  "satisfying_buttons.configuration.FadeInVanillaWidgetTextureOnHoverTime": "バニラテクスチャのフェードイン時間",
+  "satisfying_buttons.configuration.SoundEnabled": "サウンドを有効化",
+  "satisfying_buttons.configuration.ButtonUnhoverSoundEnabled": "ホバー解除音を有効化",
+  "satisfying_buttons.configuration.ButtonSoundVolume": "サウンド音量",
+  "satisfying_buttons.configuration.ButtonSoundPitch": "サウンドのピッチ"
+}
