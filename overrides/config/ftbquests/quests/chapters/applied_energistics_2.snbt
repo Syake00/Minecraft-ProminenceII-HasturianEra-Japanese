@@ -4231,7 +4231,7 @@
 				tag: {
 					lootbox_uuid: "093aa09a-3dce-44cb-a11b-d32af3391d26"
 					display: {
-						Name: "{\"text\":\"腐敗のチェスト\",\"italic\":false,\"color\":\"gold\"}"
+						Name: "{\"text\":\"汚染のチェスト\",\"italic\":false,\"color\":\"gold\"}"
 					}
 					lottery_id: "prominent:corruption_items_lottery"
 				}

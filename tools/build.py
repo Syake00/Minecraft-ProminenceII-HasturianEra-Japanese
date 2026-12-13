@@ -71,6 +71,8 @@ for uid, ja in tr.items():
     if en is None:
         continue
     ja = fix_json_wrap(en, ja)
+    if sorted(PUA.findall(en)) != sorted(PUA.findall(ja)) and not PUA.sub('', en).strip():
+        ja = en  # icon-only string (custom font glyphs): keep as is
     check_pua(en, ja, uid)
     out[ns][k] = ja
     for other in dups.get(uid, []):
