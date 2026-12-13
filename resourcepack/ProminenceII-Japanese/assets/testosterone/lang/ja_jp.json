@@ -149,5 +149,6 @@
   "testosterone.ponder.john_rock.text_3": "非アクティブ状態の間は、どんなエンティティでもブロックを通り抜けられる",
   "emi.category.testosterone.decantation": "デカンテーション",
   "block.testosterone.big_aequalis_bricks.tooltip.summary": "Big Bricks MODでさらに大きなレンガを！",
-  "block.testosterone.big_chiseled_aequalis_bricks.tooltip.summary": "Big Bricks MODでさらに大きなレンガを！"
+  "block.testosterone.big_chiseled_aequalis_bricks.tooltip.summary": "Big Bricks MODでさらに大きなレンガを！",
+  "attribute.testosterone.step_height_addition": "段差の高さ増加"
 }

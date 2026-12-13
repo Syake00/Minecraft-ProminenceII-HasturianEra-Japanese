@@ -19,7 +19,7 @@ Writes:
 """
 import json, os, re, sys, glob, shutil, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from manual_overrides import MANUAL
+from manual_overrides import MANUAL, UPSTREAM_MISSING
 
 W, R = sys.argv[1], sys.argv[2]
 M = json.load(open(f'{W}/merged.json'))
@@ -97,6 +97,8 @@ for bid, (base, rem) in cp['res'].items():
 
 for ns, d in MANUAL.items():
     out[ns].update(d)
+for ns, d in UPSTREAM_MISSING.items():
+    out[ns].update({k: ja for k, (en, ja) in d.items()})
 
 # coverage report
 missing_total = 0
@@ -120,6 +122,11 @@ for ns, d in sorted(out.items()):
         json.dump(dict(items), f, ensure_ascii=False, indent=2)
         f.write('\n')
     nkeys += len(items)
+for ns, d in UPSTREAM_MISSING.items():
+    p = f'{rp}/assets/{ns}/lang/en_us.json'
+    with open(p, 'w', encoding='utf-8') as f:
+        json.dump({k: en for k, (en, ja) in d.items()}, f, ensure_ascii=False, indent=2)
+        f.write('\n')
 print(f'lang: {len(out)} namespaces, {nkeys} keys, still missing {missing_total}')
 
 # ---------------- Patchouli guidebooks ----------------

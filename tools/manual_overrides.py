@@ -51,3 +51,12 @@ MANUAL['simplyswords'] = {
  **{f'item.simplyswords.{k}sworditem.tooltip1': f'固有スキル：{v}' for k, v in _UNIQUE.items()},
  **{f'item.simplyswords.{k}sworditem.tooltip1': f'ルーンの力：{v}' for k, v in _RUNIC.items()},
 }
+
+# Keys used by mod code but defined in NO language file of the mod (not even en_us), so the game
+# shows the raw key in every language. Found with tools/find_missing_keys.py. We ship both en_us and ja_jp.
+UPSTREAM_MISSING = {
+ 'archon': {'attribute.name.generic.mana_regen_speed': ('Mana Regen Speed', 'マナ回復速度')},
+ 'more_rpg_classes': {'attribute.name.more_rpg_classes.tenacity': ('Tenacity', '状態異常耐性')},
+ 'testosterone': {'attribute.testosterone.step_height_addition': ('Step Height Bonus', '段差の高さ増加')},
+ 'estrogen': {'attribute.name.estrogen.show_boobs': ('Show Boobs', '胸の表示')},
+}
