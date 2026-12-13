@@ -1,0 +1,1 @@
+# Prominence™ II: Hasturian Era - 日本語化プロジェクト
