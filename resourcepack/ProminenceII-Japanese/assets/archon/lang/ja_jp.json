@@ -230,5 +230,6 @@
   "advancements.archon.learn_all_spells.title": "呪文の達人",
   "advancements.archon.learn_all_spells.description": "すべての呪文を習得する",
   "text.archon.book.landing_text": "この魔法の書は、魔術師としての冒険を導いてくれる",
-  "text.archon.book.subtitle": "魔術師の手引き"
+  "text.archon.book.subtitle": "魔術師の手引き",
+  "attribute.name.generic.mana_regen_speed": "マナ回復速度"
 }

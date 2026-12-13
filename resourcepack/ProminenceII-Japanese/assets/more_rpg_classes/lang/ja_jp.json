@@ -53,5 +53,6 @@
   "enchantment.more_rpg_classes.earth_mastery": "土熟練",
   "enchantment.more_rpg_classes.earth_mastery.desc": "与える土呪文ダメージが増加する",
   "enchantment.more_rpg_classes.water_mastery": "水熟練",
-  "enchantment.more_rpg_classes.water_mastery.desc": "与える水呪文ダメージが増加する"
+  "enchantment.more_rpg_classes.water_mastery.desc": "与える水呪文ダメージが増加する",
+  "attribute.name.more_rpg_classes.tenacity": "状態異常耐性"
 }
