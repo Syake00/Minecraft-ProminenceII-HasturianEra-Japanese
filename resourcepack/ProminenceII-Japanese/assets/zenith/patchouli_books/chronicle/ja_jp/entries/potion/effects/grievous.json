@@ -1,0 +1,17 @@
+{
+  "name": "深手",
+  "icon": "zenith_attributes:textures/mob_effect/grievous.png",
+  "category": "zenith:potion/effects",
+  "flag": "zenith:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)深手$()のポーションは悪い効果を持つ。$(p)効果中は、受ける回復量がすべて減少する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "回復量の減少は1レベルにつき40%。$(p)レベルIII以上では、あらゆる回復が無効になる。"
+    }
+  ]
+}

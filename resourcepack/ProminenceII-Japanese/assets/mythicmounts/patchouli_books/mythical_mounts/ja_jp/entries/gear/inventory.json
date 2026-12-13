@@ -1,0 +1,13 @@
+{
+  "name": "インベントリ",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:gear",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "荷物用の鞍を付けると、マウントは乗り手に加えて追加のアイテムを運べるようになる。本書に登場するマウントの多くは少なくとも1人を乗せられるが、インベントリの容量は主に各生き物の全体的な大きさと力で決まる。$(br2)通常の鞍は、チェストを加えることで荷物用の鞍にアップグレードできる。"
+    }
+  ],
+  "sortnum": 2
+}

@@ -1,0 +1,54 @@
+{
+  "name": "アイの祠",
+  "icon": "minecraft:dragon_egg",
+  "category": "adventurez:block_category",
+  "pages": [
+    {
+      "type": "text",
+      "title": "アイの祠",
+      "text": "この祠は、マインクラフトで最も希少なブロック、ドラゴンの卵からエネルギーを吸い上げる。エンドの中に組み上げれば、「アイ」と呼ばれる恐るべき怪物を召喚できる"
+    },
+    {
+      "type": "multiblock",
+      "text": "最下層は泣く黒曜石でも作れる",
+      "offset": [
+        0,
+        4,
+        0
+      ],
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            " E E ",
+            "  D  ",
+            " E E ",
+            "     "
+          ],
+          [
+            "E   E",
+            " CCC ",
+            " CCC ",
+            " CCC ",
+            "E   E"
+          ],
+          [
+            "OOOOO",
+            "OOOOO",
+            "OO0OO",
+            "OOOOO",
+            "OOOOO"
+          ]
+        ],
+        "mapping": {
+          "O": "minecraft:obsidian",
+          "C": "minecraft:crying_obsidian",
+          "E": "minecraft:end_rod",
+          "D": "minecraft:dragon_egg",
+          "0": "minecraft:obsidian"
+        },
+        "symmetrical": true
+      }
+    }
+  ]
+}

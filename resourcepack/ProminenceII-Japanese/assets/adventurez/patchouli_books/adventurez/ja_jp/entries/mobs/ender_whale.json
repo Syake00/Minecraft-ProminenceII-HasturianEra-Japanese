@@ -1,0 +1,40 @@
+{
+  "name": "エンダーホエール",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "エンダーホエールは友好的な生き物で、虚空を飛び回っている。乗ることができ、友達と2人でも乗れる。エンダーフルートで呼び出せる。コーラスフルーツを手に入れて「棒に付けたコーラスフルーツ」をクラフトすれば、好きな方向へ操縦できる"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:ender_whale",
+      "rotate": false,
+      "default_rotation": 25.0,
+      "scale": 0.6,
+      "offset": -0.3
+    },
+    {
+      "type": "spotlight",
+      "item": "adventurez:ender_flute",
+      "link_recipe": true,
+      "text": "エンダーフルートは、エンダーホエールを呼んで乗せてもらうための古い楽器だ"
+    },
+    {
+      "type": "crafting",
+      "recipe": "adventurez:ender_flute"
+    },
+    {
+      "type": "spotlight",
+      "item": "adventurez:chorus_fruit_on_a_stick",
+      "link_recipe": true,
+      "text": "棒に付けたコーラスフルーツは、エンダーホエールを操縦するためのシンプルな棒だ。エンダーホエールはこの果実が大好物なのだ"
+    },
+    {
+      "type": "crafting",
+      "recipe": "adventurez:chorus_fruit_on_a_stick"
+    }
+  ]
+}

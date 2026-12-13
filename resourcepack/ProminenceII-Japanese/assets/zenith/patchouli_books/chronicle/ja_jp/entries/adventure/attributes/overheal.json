@@ -1,0 +1,13 @@
+{
+  "name": "オーバーヒール",
+  "icon": "minecraft:experience_bottle",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)オーバーヒール$()があると、与えた物理ダメージの一部が衝撃吸収の盾として得られる。ライフスティールと異なり、体力が満タンでも機能する。$(p)このステータスは重武器にのみ付いている。"
+    }
+  ]
+}

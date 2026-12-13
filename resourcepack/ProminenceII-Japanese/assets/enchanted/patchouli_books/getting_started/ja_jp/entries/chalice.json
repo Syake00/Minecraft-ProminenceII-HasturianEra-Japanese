@@ -1,0 +1,16 @@
+{
+  "name": "聖杯の強化",
+  "icon": "enchanted:chalice_filled",
+  "category": "enchanted:altars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "聖杯を祭壇に置くと、パワー容量が増加する。$(br2)$(bold)聖杯$()：パワー容量+1倍$(br)$(bold)満たされた聖杯$()：パワー容量+2倍。$(br2)聖杯は、レッドストーンのスープを使うと満たすことができる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:chalice"
+    }
+  ],
+  "read_by_default": true
+}

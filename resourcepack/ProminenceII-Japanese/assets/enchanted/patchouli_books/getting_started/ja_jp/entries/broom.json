@@ -1,0 +1,16 @@
+{
+  "name": "ほうき",
+  "icon": "enchanted:broom",
+  "category": "enchanted:tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ほうきを使えば、チョークを消す手間をかけずに素早く掃き消せる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:broom"
+    }
+  ],
+  "read_by_default": true
+}

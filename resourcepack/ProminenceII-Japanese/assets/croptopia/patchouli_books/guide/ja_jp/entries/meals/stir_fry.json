@@ -1,0 +1,12 @@
+{
+  "name": "野菜炒め",
+  "icon": "croptopia:stir_fry",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:shaped_stir_fry",
+      "text": "レシピ"
+    }
+  ]
+}

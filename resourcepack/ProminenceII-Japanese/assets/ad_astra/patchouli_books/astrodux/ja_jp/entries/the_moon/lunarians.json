@@ -1,0 +1,36 @@
+{
+  "name": "月星人",
+  "icon": "ad_astra:moon_stone_bricks",
+  "sortnum": 7,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "月星人",
+      "item": "ad_astra:moon_stone_bricks",
+      "text": "月のあちこちには、地下に広がる大きな居住村がある。そこには、地球の村人とは異なる姿の異星人が暮らしており、彼らは自らを月星人と呼ぶ。地球の村人と違い、月星人は酸素を必要とせず、月の凍てつく環境でも生きていける。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ad_astra:lunarian",
+      "default_rotation": 45
+    },
+    {
+      "type": "patchouli:text",
+      "text": "月星人の取引内容は地球の村人とは異なり、惑星固有の素材や宇宙服、酸素関連の装備が並ぶ。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "行商人",
+      "item": "ad_astra:lunarian_wandering_trader_spawn_egg",
+      "text": "月星人の行商人は、あらゆる月や惑星に現れる。発射台、酸素、燃料、魂のトーチ、水など、命を救ってくれるかもしれないロケット関連の取引が豊富だ。支払いにはエメラルドが使える。エメラルドは、月や惑星の各種構造物でよく見つかる。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "行商人",
+      "entity": "ad_astra:lunarian_wandering_trader",
+      "default_rotation": 45,
+      "scale": 0.8
+    }
+  ]
+}

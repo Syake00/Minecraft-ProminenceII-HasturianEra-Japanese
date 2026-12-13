@@ -1,0 +1,47 @@
+{
+  "name": "ドラゴン",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "途方もない力を持つ存在で、その眠りのいびきは地震を、羽ばたきは竜巻を起こすといわれる。$(br2)地下深くの洞窟に棲むこの伝説の生き物は、強欲な性質で知られる。非常に賢いが、財宝への飽くなき欲求に駆られ、若いドラゴンは富を求めて地下深くまで潜りすぎることが多い。長居しすぎると、巨大になりすぎて外に出られなくなってしまう。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:dragon",
+      "title": "ドラゴン",
+      "text": "$(br)ドラゴン。",
+      "scale": 0.5,
+      "offset": 1.65,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:dragon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:dragon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:dragon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:dragon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:dragon"
+    }
+  ]
+}

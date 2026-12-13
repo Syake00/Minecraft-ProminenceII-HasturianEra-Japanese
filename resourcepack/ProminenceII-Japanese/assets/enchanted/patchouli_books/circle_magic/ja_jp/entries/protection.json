@@ -1,0 +1,35 @@
+{
+  "name": "守護",
+  "icon": "minecraft:shield",
+  "category": "enchanted:creature",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Protection",
+      "text": "スニーク中のプレイヤーだけが通り抜けられる、破られぬドームを召喚する。$(br2)毎ティック追加で4の力が必要。$(br2)$(italic)ウェイストーンによる対象指定はプロミネンスIIでは無効化されている。$()"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:protection"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Protection (Large)",
+      "text": "スニーク中のプレイヤーだけが通り抜けられる、破られぬドームを召喚する。$(br2)毎ティック追加で6の力が必要。$(br2)$(italic)ウェイストーンによる対象指定はプロミネンスIIでは無効化されている。$()"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:protection_large"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Protection (Temporary)",
+      "text": "60秒間、何者も通り抜けられない破られぬドームを召喚する。$(br2)$(italic)ウェイストーンによる対象指定はプロミネンスIIでは無効化されている。$()"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:protection_temporary"
+    }
+  ],
+  "read_by_default": true
+}

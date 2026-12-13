@@ -1,0 +1,18 @@
+{
+  "name": "より良いディーゼル",
+  "category": "modern_industrialization:midgame",
+  "icon": "modern_industrialization:hv_diesel_generator",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/hv_diesel_generator_asbl",
+      "text": "コンパクトにHV発電をしたいなら、HVディーゼル発電機が使えることを覚えておこう。想像通り、最大1024 EU/tを生産する。各燃料に蓄えられたエネルギー量はREIで確認できる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/large_diesel_generator_asbl",
+      "text": "処理ユニットと超高性能な機械ハルが手に入ったら、大型ディーゼル発電機をいくつか作ってみよう。こいつらは燃料をEUに変換し、最大16384 EU/tを叩き出す！"
+    }
+  ],
+  "sortnum": 204
+}

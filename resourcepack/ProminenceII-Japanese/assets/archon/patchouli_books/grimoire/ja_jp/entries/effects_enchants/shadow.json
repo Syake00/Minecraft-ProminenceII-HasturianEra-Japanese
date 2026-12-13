@@ -1,0 +1,12 @@
+{
+  "name": "影",
+  "icon": "archon:textures/mob_effect/shadow.png",
+  "category": "archon:effects_enchants",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "影のステータス効果は、使用者に飛行と壁のすり抜けの能力を与える。スニーク中は、ブロックをすり抜ける。影の呪文を使うか、コマンドで付与できる。"
+    }
+  ]
+}

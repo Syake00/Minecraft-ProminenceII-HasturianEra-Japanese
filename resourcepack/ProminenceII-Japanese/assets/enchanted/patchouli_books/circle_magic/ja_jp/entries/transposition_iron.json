@@ -1,0 +1,17 @@
+{
+  "name": "鉄の転移",
+  "icon": "minecraft:raw_iron",
+  "category": "enchanted:transposition",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Transpose Iron",
+      "text": "円の下にある有用な鉄をすべて地表に転移させ、石を後に残す。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:transpose_iron"
+    }
+  ],
+  "read_by_default": true
+}

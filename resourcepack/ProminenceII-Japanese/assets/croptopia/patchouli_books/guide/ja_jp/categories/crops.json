@@ -1,0 +1,6 @@
+{
+  "name": "作物",
+  "description": "Croptopiaで見つかる作物についての情報。",
+  "icon": "croptopia:kiwi",
+  "sortnum": -100
+}

@@ -1,0 +1,13 @@
+{
+  "name": "色収差",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)色収差$()は、ハサミ用のエンチャントだ。$(p)刈り取った羊毛がランダムな色になる。"
+    }
+  ]
+}

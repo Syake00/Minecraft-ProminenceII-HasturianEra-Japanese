@@ -1,0 +1,17 @@
+{
+  "name": "ソウルクラッシャー",
+  "icon": "archon:soul_crusher",
+  "category": "archon:necromancy",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:soul_crusher",
+      "text": "ソウルクラッシャーは、倒した者の魂をマナに凝縮する特別なネクロマンシーのアイテムだ。魂をドロップする代わりに、モブを倒すたびに40マナを得られる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:soul_crusher"
+    }
+  ]
+}

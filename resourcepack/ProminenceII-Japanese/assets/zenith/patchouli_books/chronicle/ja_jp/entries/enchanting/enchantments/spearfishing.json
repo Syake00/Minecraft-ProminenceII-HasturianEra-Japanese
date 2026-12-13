@@ -1,0 +1,13 @@
+{
+  "name": "銛突き",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)銛突き$()は、トライデント用のエンチャントだ。$(p)投げたトライデントでの撃破時に、レベルごとに3.5%の確率でランダムな魚を数匹ドロップする。"
+    }
+  ]
+}

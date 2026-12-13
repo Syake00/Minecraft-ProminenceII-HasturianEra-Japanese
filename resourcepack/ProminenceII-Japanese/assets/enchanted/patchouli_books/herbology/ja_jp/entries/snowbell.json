@@ -1,0 +1,29 @@
+{
+  "name": "スノーベル",
+  "icon": "minecraft:textures/item/snowball.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "スノーベル（エゴノキ）は、エゴノキ科に属する大型低木の一属だ。名前に反して、アジアの温暖な地域が原産だ。$(br2)その樹脂は浄化に用いられ、怒りを払い、緊張をやわらげる。$(br2)$(bold)入手方法：$()$(br)背の高い草からドロップする"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:snowbell[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

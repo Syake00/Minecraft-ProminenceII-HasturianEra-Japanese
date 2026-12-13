@@ -1,0 +1,17 @@
+{
+  "name": "無限の水？",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:bronze_water_pump",
+  "pages": [
+    {
+      "type": "text",
+      "text": "ボイラーに水を自動で供給する方法はないものか、と思ったことはないだろうか？ある！それこそが水ポンプだ。水平方向を水ブロックで囲むと、1 EU/tで水を生み出し始める。$(br)出力面にある機械へ、水を自動で転送してくれる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/bronze/water_pump_asbl",
+      "text": "青銅の水ポンプは、隣接する水源1つにつき、5秒ごとに1/8バケツの水を生み出し、最大出力は5秒あたり1バケツになる。"
+    }
+  ],
+  "sortnum": 8
+}

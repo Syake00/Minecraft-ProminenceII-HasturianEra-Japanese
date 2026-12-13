@@ -1,0 +1,12 @@
+{
+  "name": "ピーナッツバター＆ジャム",
+  "icon": "croptopia:peanut_butter_and_jam",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:peanut_butter_and_jam",
+      "text": "ピーナッツバターとジャムのサンドイッチのレシピ。"
+    }
+  ]
+}

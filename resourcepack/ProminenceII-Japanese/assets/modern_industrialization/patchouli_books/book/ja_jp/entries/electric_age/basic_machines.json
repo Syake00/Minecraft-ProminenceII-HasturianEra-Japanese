@@ -1,0 +1,36 @@
+{
+  "name": "電気機械",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:assembler",
+  "pages": [
+    {
+      "type": "text",
+      "text": "電気機械は蒸気機械とまったく同じ仕組みだが、蒸気の代わりに電気を必要とし、レシピを最大32 EU/tまで段階的にオーバークロックする。$(br2)すでに慣れ親しんだ機械の電気版のレシピは、REIで確認できる。"
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:lubricant_bucket",
+      "text": "潤滑剤は、クレオソートとレッドストーンを混ぜて得られる液体だ。潤滑剤のバケツなどの潤滑剤容器で電気機械を右クリックすると、手動でオーバークロックできる。$(br2)潤滑剤25 mbごとに、機械に1（オーバークロック）効率ティックが加算される。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/configurable_chest_asbl",
+      "text": "設定可能チェストは機械ではないが、アナログ回路があれば作れる！$(br2)設定可能スロットが27個あり、自動搬出機能も備えている！オートメーションにとても便利だ！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/polarizer_asbl",
+      "text": "偏光機は、物を偏光させる。まだレシピは多くないが、モーターの自動化にはすでに役立つ！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/assembler_asbl",
+      "text": "最初にたくさん作りたくなる機械だ！アセンブラーを使えば、ほぼすべてのレシピを自動化できる。スロットロックを使えば、1台のアセンブラーで最大3つまで可能だ。"
+    },
+    {
+      "type": "text",
+      "text": "機械ハル、アナログ回路、モーター、ピストン、ロボットアーム、コンベアベルトは、できるだけ早くアセンブラーで自動化することを強くおすすめする。そうすれば、電気機械のクラフトは実質無料になる！"
+    }
+  ],
+  "sortnum": 105
+}

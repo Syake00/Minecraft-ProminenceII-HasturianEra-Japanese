@@ -1,0 +1,7 @@
+{
+  "name": "新たな効果",
+  "parent": "zenith:potion/potion",
+  "description": "この項目では、Zenithが追加する新たなポーション効果を解説する。",
+  "icon": "minecraft:experience_bottle",
+  "flag": "zenith:potion"
+}

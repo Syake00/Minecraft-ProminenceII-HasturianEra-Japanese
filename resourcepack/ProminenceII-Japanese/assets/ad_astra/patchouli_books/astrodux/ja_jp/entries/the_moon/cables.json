@@ -1,0 +1,32 @@
+{
+  "name": "ケーブル",
+  "icon": "ad_astra:desh_cable",
+  "sortnum": 6,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "ケーブル",
+      "item": "ad_astra:desh_cable",
+      "text": "ケーブルを使えば、長距離でエネルギーを伝送できる。種類はスチール製とデシュ製の2つで、デシュ製のほうが伝送速度は高い。レンチを使うと、ケーブルを特定の方向へ伸ばしたり、ネットワーク上のノードから切り離したりと設定できる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:steel_cable",
+      "recipe2": "ad_astra:desh_cable"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:wrench"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ケーブルダクト",
+      "text": "ケーブルは完全なブロックではない。そのため、構造物を密閉できず、酸素分配機や重力制御機が機能しなくなる。ケーブルダクトはケーブルと全く同じように働く完全なブロックで、漏れを防げる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:cable_duct"
+    }
+  ]
+}

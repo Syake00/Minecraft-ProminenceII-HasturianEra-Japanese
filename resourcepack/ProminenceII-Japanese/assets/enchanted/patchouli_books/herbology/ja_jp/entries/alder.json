@@ -1,0 +1,29 @@
+{
+  "name": "ハンノキ",
+  "icon": "enchanted:textures/block/alder_sapling.png",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ハンノキ（Alnus属）は北温帯に広く分布する雌雄同株の樹木で、白い木部が赤く変わることから、切ると血を流すと考えられている。$(br2)この木は不運をもたらすものであると同時に、負の気を払うものとも考えられている。$(br2)$(bold)入手方法：$()$(br)小さな植物から変異させる。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:alder_sapling"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

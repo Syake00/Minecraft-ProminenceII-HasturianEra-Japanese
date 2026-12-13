@@ -1,0 +1,13 @@
+{
+  "name": "大地の恵み",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)大地の恵み$()は、ピッケル用の名匠エンチャントだ。$(p)ふつうの石を掘ると、一定の確率で鉱石ブロックがドロップする。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ドルイドのブーツ",
+  "icon": "archon:druid_boots",
+  "category": "archon:misc",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:druid_boots",
+      "text": "ドルイドのブーツは革ティアのブーツで、周囲のブロックに肥料を与えられる。スニークで発動できるが、マナを30消費し、クールダウンは3秒だ。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:druid_boots"
+    }
+  ]
+}

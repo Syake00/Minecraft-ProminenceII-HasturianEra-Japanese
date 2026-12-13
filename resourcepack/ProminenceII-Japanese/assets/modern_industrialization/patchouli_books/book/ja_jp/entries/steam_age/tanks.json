@@ -1,0 +1,26 @@
+{
+  "name": "タンクと樽",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:bronze_tank",
+  "pages": [
+    {
+      "type": "text",
+      "text": "青銅のタンクは1つにつき4バケツ分の液体を貯蔵でき、機械との連携に使えるほか、ワールドに設置することもできる。$(br2)青銅の樽は、1種類のアイテムを32スタック分貯蔵・運搬できる。詳しくは次のページへ！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:materials/bronze/craft/tank",
+      "text": "ワールドに設置した状態で、バケツや他のタンクで右クリックすると液体を移せる。$(br2)また、中身が同じならインベントリ内でスタックできる。なんとも便利だ！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:materials/bronze/craft/barrel",
+      "text": "左クリックで、設置した樽にスタックを入れる（シフトで可能な限り多く入れる）。$(br2)右クリックで、設置した樽からスタックを取り出す（シフトで1個だけ取り出す）。"
+    },
+    {
+      "type": "text",
+      "text": "樽を壊しても中身は保持され、操作できるアイテムとして手に入る。$(br2)樽のアイテムにアイテムを持って左クリックすると、樽に入れられる。$(br2)樽のアイテムを空のスロットに左クリックすると、中身を一部取り出せる。"
+    }
+  ],
+  "sortnum": 7
+}

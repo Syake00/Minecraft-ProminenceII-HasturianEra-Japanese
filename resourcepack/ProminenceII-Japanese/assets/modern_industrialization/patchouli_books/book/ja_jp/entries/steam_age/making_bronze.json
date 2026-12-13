@@ -1,0 +1,22 @@
+{
+  "name": "初めての青銅！",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:bronze_dust",
+  "pages": [
+    {
+      "type": "text",
+      "text": "まず、銅とスズのインゴット（ナゲット）を鍛冶ハンマーで叩いて、銅とスズの（小さな）粉を作る。次に、銅とスズの（小さな）粉を組み合わせて、青銅の（小さな）粉を作ろう。この工程は$(l:modern_industrialization:steam_age/steam_machines)混合機$()を使うと効率が上がる。$(br2)小さな粉9個で粉1個になることを覚えておこう。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:materials/bronze_dust",
+      "recipe2": "modern_industrialization:materials/bronze_tiny_dust"
+    },
+    {
+      "type": "smelting",
+      "recipe": "modern_industrialization:materials/bronze/smelting/dust_to_ingot_smelting",
+      "text": "青銅の粉を精錬すると、青銅のインゴットが手に入る。"
+    }
+  ],
+  "sortnum": 1
+}

@@ -1,0 +1,18 @@
+{
+  "name": "不運の浄化",
+  "icon": "minecraft:ender_eye",
+  "category": "enchanted:curses",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Cleanse Misfortune",
+      "text": "対象の存在から不運を浄化する。$(br2)術者の技量が呪いを断ち切るのに足りない場合、事態を悪化させてしまうことがある。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:remove_misfortune"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

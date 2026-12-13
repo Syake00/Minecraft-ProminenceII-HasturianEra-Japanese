@@ -1,0 +1,16 @@
+{
+  "name": "儀式のチョーク",
+  "icon": "enchanted:ritual_chalk",
+  "category": "enchanted:performing_rites",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "儀式のチョークは魔法円に使われる最も基本的なチョークで、比較的容易に入手でき、簡単な用途から複雑な儀式まで幅広く使われる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:ritual_chalk"
+    }
+  ],
+  "read_by_default": true
+}

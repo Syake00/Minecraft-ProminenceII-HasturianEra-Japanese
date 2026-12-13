@@ -1,0 +1,17 @@
+{
+  "name": "魂",
+  "icon": "archon:soul",
+  "category": "archon:necromancy",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魂は、$(l:archon:necromancy/soul_scythe)ソウルサイス$()か、$(l:archon:effects_enchants/reaping)収穫$()をエンチャントしたアイテムでモブを倒すと得られる特別なアイテムだ。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用途",
+      "text": "これらの魂は、$(l:archon:necromancy/undead_staff)アンデッドの杖$()でソウルパワーを得るために使う。インベントリにアンデッドの杖があれば、拾った魂が自動的に消費される。"
+    }
+  ]
+}

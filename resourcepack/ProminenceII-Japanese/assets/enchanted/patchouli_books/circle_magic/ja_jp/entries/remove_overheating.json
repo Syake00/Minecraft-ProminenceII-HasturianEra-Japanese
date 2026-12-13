@@ -1,0 +1,18 @@
+{
+  "name": "過熱の浄化",
+  "icon": "minecraft:blaze_powder",
+  "category": "enchanted:curses",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Cleanse Overheating",
+      "text": "対象の存在から過熱を浄化する。$(br2)術者の技量が呪いを断ち切るのに足りない場合、事態を悪化させてしまうことがある。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:remove_overheating"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

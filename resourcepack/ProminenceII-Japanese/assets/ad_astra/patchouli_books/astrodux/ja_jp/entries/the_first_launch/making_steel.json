@@ -1,0 +1,24 @@
+{
+  "name": "鋼鉄の製造",
+  "icon": "ad_astra:etrionic_blast_furnace",
+  "sortnum": 2,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "電動溶鉱炉",
+      "item": "ad_astra:etrionic_blast_furnace",
+      "text": "電動溶鉱炉は溶鉱炉の強化版。溶解と合金化の2つのモードがある。溶解は溶鉱炉と同様に機能するが、スロットが4つあり効率は4倍。合金化は素材を組み合わせて合金を作る。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:etrionic_blast_furnace"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "鋼鉄",
+      "item": "ad_astra:steel_ingot",
+      "text": "鋼鉄は電動溶鉱炉で鉄と石炭を組み合わせて作る。鉄と石炭それぞれ1つにつき鋼鉄インゴット1つができる。鋼鉄はほとんどのレシピに欠かせず、最初のロケットの主要素材でもある。"
+    }
+  ]
+}

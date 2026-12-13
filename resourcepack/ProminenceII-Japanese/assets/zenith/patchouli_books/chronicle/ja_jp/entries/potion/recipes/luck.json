@@ -1,0 +1,20 @@
+{
+  "name": "幸運",
+  "icon": "minecraft:textures/mob_effect/luck.png",
+  "category": "zenith:potion/recipes",
+  "flag": "zenith:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(6)幸運$()はとても不思議な効果だ。$(p)幸運が高いと、特定の入手源からより良い戦利品が得られる。$(p)残念ながら、どの入手源が$(6)幸運$()の影響を受けるのかを知る手段はない。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "醸造レシピ",
+      "item": "zenith:lucky_foot",
+      "link_recipe": true,
+      "text": "このポーションは、奇妙なポーションと幸運のウサギの足でクラフトできる。$(p)幸運のウサギの足は、ウサギがまれにドロップする。"
+    }
+  ]
+}

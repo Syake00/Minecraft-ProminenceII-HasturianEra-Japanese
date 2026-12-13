@@ -1,0 +1,17 @@
+{
+  "name": "ブレイズガーディアン",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "ブレイズガーディアンはネザー要塞におり、死ぬまでプレイヤーから要塞を守る。炎の爆発攻撃には要注意で、命を落としかねない。周囲のシールドが身を守っているが、破壊することもできる。近くにガーディアンがいると、ブレイズスポナーは機能しない"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:blaze_guardian",
+      "offset": 0.2
+    }
+  ]
+}

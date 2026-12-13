@@ -1,0 +1,34 @@
+{
+  "name": "マンドレイク",
+  "icon": "enchanted:textures/item/mandrake_root.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "マンドレイクは、パースニップのような長い根を持つ多年生草本植物の一群だ。$(br2)この植物の叫び声は怪我や死を招くことがある。耳当てを着け、夜に収穫してリスクを減らそう。$(br2)$(bold)入手方法：$()$(br)背の高い草からドロップする"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:mandrake[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:earmuffs",
+      "text": "耳当てを着ければ、マンドレイクの叫び声から身を守れる。"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ソウルサイス",
+  "icon": "archon:soul_scythe",
+  "category": "archon:necromancy",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:soul_scythe",
+      "text": "ソウルサイスはネクロマンシーに欠かせない道具で、生きているモブ（例：プレイヤー、ニワトリ、ゾンビ）を倒すと$(l:archon:necromancy/souls)魂$()を得られる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:soul_scythe"
+    }
+  ]
+}

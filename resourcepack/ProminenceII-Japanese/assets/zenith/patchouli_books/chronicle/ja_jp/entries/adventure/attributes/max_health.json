@@ -1,0 +1,13 @@
+{
+  "name": "最大体力",
+  "icon": "minecraft:apple",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)最大体力$()は、体力ポイント（HP）の数を制御する。1ポイントはハート半分だ。$(p)通常は防具や盾が提供する。"
+    }
+  ]
+}

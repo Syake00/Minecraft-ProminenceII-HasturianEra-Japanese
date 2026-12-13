@@ -1,0 +1,17 @@
+{
+  "name": "抹消",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/anvil",
+  "flag": "zenith:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)抹消$()は、金床専用の、まったく新しいエンチャントだ。$(p)抹消の金床は、ちょうど1つのエンチャントが付いたエンチャント本1冊を、レベルが1つ低いエンチャント本2冊に変換できる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "抹消の金床を使うには、エンチャント本をワールドに投げ入れ、本の上に金床が落ちるように設置する。$(p)ダメージ増加IIIの本を抹消すると、それぞれダメージ増加IIの本2冊になる。"
+    }
+  ]
+}

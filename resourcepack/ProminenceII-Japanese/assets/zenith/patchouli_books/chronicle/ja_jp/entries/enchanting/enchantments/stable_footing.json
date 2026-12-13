@@ -1,0 +1,17 @@
+{
+  "name": "安定した足場",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)安定した足場$()は、ブーツ用のエンチャントだ。$(p)飛行中の採掘速度低下を打ち消す。$(p)地面に立っていないことによるすべての低下が対象になる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(9)水中採掘$()と組み合わせると、泳いでいる間も採掘速度が最大になる。"
+    }
+  ]
+}

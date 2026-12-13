@@ -1,0 +1,44 @@
+{
+  "name": "鋼へのアップグレード",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:steel_boiler",
+  "pages": [
+    {
+      "type": "text",
+      "text": "鋼が手に入ったので、お望みなら青銅の機械をアップグレードできる。鋼の機械は最大4 EU/tまでのレシピを処理でき、エネルギー消費が4 EU/tを超えない限り、2倍の速度で処理する。要するに、青銅の機械の2倍速く、新しいレシピも解放されるかもしれない。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/steel/steel_upgrade_asbl",
+      "text": "青銅の機械をアップグレードするには、鋼のアップグレードを作り、鍛冶台で適用しよう。"
+    },
+    {
+      "type": "text",
+      "text": "鋼のハッチは青銅のハッチより容量が大きく、鋼のハッチを1つでも含むマルチブロックは鋼ティアにアップグレードされる。つまり、エネルギー消費が4 EU/tを超えなければ、2倍の速さで動く。$(br2)鋼のボイラーは青銅のものの2倍の蒸気を生み出す。つまり最大16 EU/tで、鋼の水ポンプも青銅のものの2倍の水を生み出し、最大で5秒あたり2バケツになる。"
+    },
+    {
+      "type": "text",
+      "text": "鋼のタンクは最大8バケツ分を貯蔵できる。$(br2)すべてのレシピはREIで確認できる！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/steel/packer_asbl",
+      "text": "鋼でのみ使える新しい機械、梱包機は、簡単なクラフトを代行してくれる。例えば、二重インゴットやパイプを自動化できる！詳しくはREIで確認しよう。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/steel/unpacker_asbl",
+      "text": "鋼でのみ使える新しい機械、開梱機……何をするかは想像がつくだろう。o_O"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:trash_can",
+      "text": "鋼の板材が数枚あれば、とても便利なブロックを作れる！$(br2)自動ゴミ箱は、パイプで送り込まれたあらゆるアイテムや液体を消滅させる！"
+    },
+    {
+      "type": "text",
+      "text": "さらに、ゴミ箱を持って機械の液体タンクにかざし、クリックすると、そのタンクの中身をゴミ箱に直接捨てられる。"
+    }
+  ],
+  "sortnum": 11
+}

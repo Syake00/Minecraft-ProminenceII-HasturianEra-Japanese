@@ -1,0 +1,47 @@
+{
+  "name": "グリフォン",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ワシの翼と頭、ライオンの体を持つ獣で、知恵と力の象徴とされる。$(br2)空と大地の支配を表すグリフォンは、古来より勇気と高貴さの象徴だった。$(br2)凍てつく山の頂の上を飛ぶ姿がよく見られ、そこに巣を作る。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:griffon",
+      "title": "グリフォン",
+      "text": "$(br)グリフォン。",
+      "scale": 0.55,
+      "offset": 0.45,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:griffon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:griffon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:griffon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:griffon"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:griffon"
+    }
+  ]
+}

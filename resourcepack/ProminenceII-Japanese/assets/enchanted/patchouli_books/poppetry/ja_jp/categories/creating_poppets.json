@@ -1,0 +1,7 @@
+{
+  "name": "ポペットの作成",
+  "description": "この章では、ポペットを作る工程について解説する。",
+  "icon": "enchanted:spinning_wheel",
+  "sortnum": 0,
+  "flag": "mod:prominence_disabled_content"
+}

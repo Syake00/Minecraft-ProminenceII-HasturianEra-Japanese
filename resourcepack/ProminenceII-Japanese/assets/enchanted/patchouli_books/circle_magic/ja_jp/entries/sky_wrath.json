@@ -1,0 +1,26 @@
+{
+  "name": "天空の怒り",
+  "icon": "minecraft:lightning_rod",
+  "category": "enchanted:world",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Sky's Wrath",
+      "text": "円の周囲に局所的な雷嵐を呼び起こす。$(br2)$(italic)ウェイストーンによる対象指定はプロミネンスIIでは無効化されている。$()"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:sky_wrath"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Sky's Wrath",
+      "text": "円の周囲に局所的な雷嵐を呼び起こす。$(br2)$(italic)ウェイストーンによる対象指定はプロミネンスIIでは無効化されている。$()"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:sky_wrath_charged"
+    }
+  ],
+  "read_by_default": true
+}

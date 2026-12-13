@@ -1,0 +1,7 @@
+{
+  "name": "はぐれスポナー",
+  "description": "洞窟の中には、頑丈なブロックを載せ、その下に宝箱を隠した単体のスポナーがまばらに見つかる。$(p)由来も目的も持ち主も不明なため、我々はこれらを$(9)はぐれスポナー$()と呼んでいる。",
+  "icon": "minecraft:spawner",
+  "flag": "zenith:adventure",
+  "parent": "zenith:adventure/adventure"
+}

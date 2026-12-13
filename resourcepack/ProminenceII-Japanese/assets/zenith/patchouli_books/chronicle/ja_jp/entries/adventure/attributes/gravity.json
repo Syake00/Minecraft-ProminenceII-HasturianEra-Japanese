@@ -1,0 +1,13 @@
+{
+  "name": "重力",
+  "icon": "minecraft:elytra",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)重力$()は、落下する速さで、単位は1秒あたりブロック毎秒の2乗だ。$(p)何にでも付いているかもしれないし、何にも付いていないかもしれない。さあ、どうだろう。$(p)注意：重力はマイナスにもなる。重力がマイナスだと、上方向に浮かぶ。"
+    }
+  ]
+}

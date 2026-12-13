@@ -1,0 +1,29 @@
+{
+  "name": "スパニッシュモス",
+  "icon": "enchanted:textures/block/spanish_moss.png",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "コケや地衣類に似た着生の顕花植物で、熱帯や亜熱帯の気候で樹木に着生して育つ。$(br2)形を保つため、ハサミで収穫しよう。$(br2)$(bold)入手方法：$()$(br)小さな植物から変異させる。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:spanish_moss[south=true]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

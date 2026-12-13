@@ -1,0 +1,13 @@
+{
+  "name": "軽減貫通",
+  "icon": "zenith:textures/mob_effect/sundering.png",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)軽減貫通$()は、攻撃時に対象のダメージ軽減ポイントの一定量を無視できる。$(p)軽減貫通が余分にあっても、対象のダメージ軽減がマイナスにはならない。"
+    }
+  ]
+}

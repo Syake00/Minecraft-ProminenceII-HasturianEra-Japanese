@@ -1,0 +1,13 @@
+{
+  "name": "ハサミ",
+  "icon": "minecraft:shears",
+  "category": "zenith:enchanting/changes",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "新しいエンチャントに加えて、ハサミにも$(9)耐久力$()、$(9)効率強化$()、$(9)幸運$()が付けられるようになった。"
+    }
+  ]
+}

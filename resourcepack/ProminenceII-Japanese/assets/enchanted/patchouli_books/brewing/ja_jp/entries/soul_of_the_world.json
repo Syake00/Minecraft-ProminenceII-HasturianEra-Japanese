@@ -1,0 +1,16 @@
+{
+  "name": "世界の魂",
+  "icon": "enchanted:soul_of_the_world",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "世界の魂は、自然のエネルギーを宿したレッドストーンのスープの派生物で、人間への付与に使われる。$(br2)この煎じ薬は極めて毒性が強く、飲んではならない。"
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/soul_of_the_world"
+    }
+  ],
+  "read_by_default": true
+}

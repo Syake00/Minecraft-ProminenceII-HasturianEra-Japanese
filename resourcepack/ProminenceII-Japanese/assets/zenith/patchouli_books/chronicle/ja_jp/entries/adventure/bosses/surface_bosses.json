@@ -1,0 +1,17 @@
+{
+  "name": "侵攻するボス",
+  "icon": "minecraft:beacon",
+  "category": "zenith:adventure/bosses",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "奇妙な物音、不思議なメッセージ、そして空から降り注ぐ巨大な光の柱……。$(p)すべてが、ボスがワールドに侵攻してきていることを示している。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ダンジョンで見つかるボスとは異なり、侵攻するボスは、モブが通常スポーンする地上にまれに現れることがある。$(p)到来は、大きな物音、ステータスメッセージ、そして出現地点から一瞬放たれるビーコンの光で知らされる。"
+    }
+  ]
+}

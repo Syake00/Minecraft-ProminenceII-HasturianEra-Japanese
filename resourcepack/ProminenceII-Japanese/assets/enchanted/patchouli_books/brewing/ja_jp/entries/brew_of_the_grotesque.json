@@ -1,0 +1,16 @@
+{
+  "name": "異形の調合薬",
+  "icon": "enchanted:brew_of_the_grotesque",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "この調合薬を飲むと、見分けがつかないほど醜悪な姿になり、周囲のモブが近づかなくなる。$(br2)さらに、ほとんどの呪いの基剤にもなる。"
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/brew_of_the_grotesque"
+    }
+  ],
+  "read_by_default": true
+}

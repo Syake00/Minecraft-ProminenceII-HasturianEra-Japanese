@@ -1,0 +1,45 @@
+{
+  "name": "祭壇",
+  "icon": "enchanted:altar",
+  "category": "enchanted:altars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "祭壇は、ウィッチやウォーロックが周囲の自然から魔力を集めるために使う必須の装置だ。有効な祭壇にするには、6つの祭壇ブロックを3×2の長方形に配置する必要がある。$(br2)祭壇の上に特定のアイテムを置くことでアップグレードできる。詳細はこの章の残りで解説する。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "a": "enchanted:altar[formed=p000,facing_x=true]",
+          "0": "enchanted:altar[formed=p100,facing_x=true]",
+          "c": "enchanted:altar[formed=p200,facing_x=true]",
+          "d": "enchanted:altar[formed=p001,facing_x=true]",
+          "e": "enchanted:altar[formed=p101,facing_x=true]",
+          "f": "enchanted:altar[formed=p201,facing_x=true]",
+          "g": "enchanted:chalice_filled",
+          "h": "minecraft:player_head",
+          "t": "enchanted:candelabra"
+        },
+        "pattern": [
+          [
+            "g h",
+            " t "
+          ],
+          [
+            "a0c",
+            "def"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:altar",
+      "text": "これらの素材について詳しくは、「追加資料」の章にある「ウィッチクラフト：抽出」を参照。"
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

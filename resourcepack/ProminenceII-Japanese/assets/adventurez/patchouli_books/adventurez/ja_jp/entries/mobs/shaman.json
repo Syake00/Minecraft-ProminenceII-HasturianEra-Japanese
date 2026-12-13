@@ -1,0 +1,16 @@
+{
+  "name": "シャーマン",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "シャーマンは、幼い頃に錬金術の大釜に落ちた沼地の生き物だ。それ以来、邪悪で有毒な魔術のようなものを実験している"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:shaman"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "ウミウシ",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "熱帯の海に生息するこのぷにぷにした無脊椎動物は、サンゴ礁の周りを泳ぎ回り、海藻やコンブを食べる。$(br2)水の外では、体を回復させる粘液を絶えず分泌するため、乾燥せずに日光浴ができるが、水辺から遠く離れることはめったにない。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:nudibranch",
+      "title": "ガ",
+      "text": "$(br)熱帯のウミウシ。",
+      "scale": 0.5,
+      "offset": 0.65,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:nudibranch"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:nudibranch"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:nudibranch"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:nudibranch"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:nudibranch"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ファヒータ",
+  "icon": "croptopia:fajitas",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fajitas",
+      "text": "ファヒータのレシピ。"
+    }
+  ]
+}

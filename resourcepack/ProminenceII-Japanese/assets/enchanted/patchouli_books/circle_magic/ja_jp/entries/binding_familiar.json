@@ -1,0 +1,17 @@
+{
+  "name": "使い魔",
+  "icon": "enchanted:arthana",
+  "category": "enchanted:binding",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Familiar",
+      "text": "この儀式で使い魔を自分に束縛すると、ウィッチに恩恵をもたらす。使い魔の詳細は『魔女術の技法』の「使い魔」の章を参照。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:bind_familiar"
+    }
+  ],
+  "read_by_default": true
+}

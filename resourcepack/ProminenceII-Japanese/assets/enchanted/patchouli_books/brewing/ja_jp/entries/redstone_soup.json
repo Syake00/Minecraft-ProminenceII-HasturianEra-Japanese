@@ -1,0 +1,16 @@
+{
+  "name": "レッドストーンのスープ",
+  "icon": "enchanted:redstone_soup",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "レッドストーンのスープは他の煎じ薬や調合薬の基剤となり、それ以外にはほとんど効果がないようだ。$(br2)レッドストーンのスープを飲むと、しばらくの間体力が増える。"
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/redstone_soup"
+    }
+  ],
+  "read_by_default": true
+}

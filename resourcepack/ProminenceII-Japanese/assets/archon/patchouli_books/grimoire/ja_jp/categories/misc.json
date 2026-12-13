@@ -1,0 +1,6 @@
+{
+  "name": "その他",
+  "description": "特定の用途を持つ、その他のブロック、アイテム、エンティティ",
+  "icon": "archon:glisteel_ingot",
+  "sortnum": 4
+}

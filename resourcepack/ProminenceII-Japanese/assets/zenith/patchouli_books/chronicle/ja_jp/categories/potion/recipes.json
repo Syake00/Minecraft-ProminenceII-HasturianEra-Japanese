@@ -1,0 +1,7 @@
+{
+  "name": "ポーションのレシピ",
+  "parent": "zenith:potion/potion",
+  "description": "この項目では、追加されたバニラ向けの新たなポーションのレシピをすべて解説する。",
+  "icon": "minecraft:nether_wart",
+  "flag": "zenith:potion"
+}

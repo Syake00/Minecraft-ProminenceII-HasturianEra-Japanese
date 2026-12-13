@@ -1,0 +1,16 @@
+{
+  "name": "芽吹きの調合薬",
+  "icon": "enchanted:brew_of_sprouting",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "この調合薬を投げると、着弾した地面から枝が芽吹く。"
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/brew_of_sprouting"
+    }
+  ],
+  "read_by_default": true
+}

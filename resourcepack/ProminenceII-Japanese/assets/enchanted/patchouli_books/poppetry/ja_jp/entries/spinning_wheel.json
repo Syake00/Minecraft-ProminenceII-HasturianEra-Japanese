@@ -1,0 +1,19 @@
+{
+  "name": "糸車",
+  "icon": "enchanted:spinning_wheel",
+  "category": "enchanted:creating_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "糸車は素材を織り合わせるための装置で、たとえばポペットの作成に使う。$(br2)必要なアイテムを糸車に入れ、祭壇から十分な力を供給して織り合わせよう。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:spinning_wheel"
+    }
+  ],
+  "read_by_default": false,
+  "priority": true,
+  "sortnum": -2,
+  "flag": "mod:prominence_disabled_content"
+}

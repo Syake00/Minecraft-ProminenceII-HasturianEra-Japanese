@@ -1,0 +1,17 @@
+{
+  "name": "ウィッチクラフト：抽出",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔女術に長けるには、他の素材から魔術的な物質や特性を抽出できなければならない。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_extraction"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 1
+}

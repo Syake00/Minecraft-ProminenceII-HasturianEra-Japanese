@@ -1,0 +1,21 @@
+{
+  "name": "マナ触媒",
+  "icon": "archon:mana_catalyst",
+  "category": "archon:mana",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "マナ触媒は、範囲内にいるすべてのプレイヤーの最大マナを増加させるブロックだ。範囲と増加量はティアごとに異なる。通常は範囲16で$(#2895CB)50$()、ダイヤモンドは範囲22で$(#2895CB)100$()、ネザライトは範囲34で$(#2895CB)200$()増加する。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:mana_catalyst",
+      "recipe2": "archon:diamond_mana_catalyst"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:netherite_mana_catalyst"
+    }
+  ]
+}

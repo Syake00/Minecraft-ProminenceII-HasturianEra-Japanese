@@ -1,0 +1,43 @@
+{
+  "name": "レベル60〜80",
+  "icon": "zenith:dormant_deepshelf",
+  "category": "zenith:enchanting/progression",
+  "flag": "zenith:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "レベル70に到達",
+      "recipe": "zenith:dormant_deepshelf",
+      "text": "レベル70に到達するには、レベル60のエンチャントテーブルと、深層岩へのアクセスが必要だ。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "レベル70に到達",
+      "text": "$(9)休眠したディープシェルフ$()をクラフトしたら、それを注入する必要がある。$(p)この注入レシピでは、ステータスの基準値に達するために追加のブロックが必要になる。$(p)注入を完了すると$(9)ディープシェルフ$()が得られ、レベル70に到達できる。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "レベル75に到達",
+      "text": "レベル75に到達するには、ディープシェルフをアップグレードする必要がある。$(p)そのためには、$(9)ディープダーク$()でしか見つからない素材が必要だ。$(p)$(9)エコーの欠片$()は古代都市で略奪でき、$(9)スカルク$()はシルクタッチで採集できる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "レベル75に到達",
+      "recipe": "zenith:echoing_deepshelf",
+      "recipe2": "zenith:soul_touched_deepshelf"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:warden",
+      "title": "レベル80に到達",
+      "scale": 0.95,
+      "text": "レベル80への最後のステップは、$(9)ウォーデン$()を倒すことだ。倒すと$(9)スカルクシェルフ$()をクラフトできるようになる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "レベル80に到達",
+      "recipe": "zenith:echoing_sculkshelf",
+      "recipe2": "zenith:soul_touched_sculkshelf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "サモナー",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "サモナーは、予期せぬときに突然現れる。ただし嵐のときだけ、姿を見かけるチャンスがあるかもしれない。さまざまな呪文も操り、戦闘中にはガードを召喚して不意を突いてくる"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:summoner"
+    },
+    {
+      "type": "text",
+      "title": "スケルトンヴァンガード",
+      "text": "ヴァンガードは召喚主を守り、敵を攻撃する。盾で飛んでくる攻撃を受け流せる"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:skeleton_vanguard"
+    }
+  ]
+}

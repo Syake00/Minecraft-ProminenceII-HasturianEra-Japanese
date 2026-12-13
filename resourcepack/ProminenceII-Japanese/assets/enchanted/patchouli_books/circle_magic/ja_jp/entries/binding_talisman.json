@@ -1,0 +1,26 @@
+{
+  "name": "タリスマン",
+  "icon": "enchanted:circle_talisman",
+  "category": "enchanted:binding",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Talisman",
+      "text": "この束縛の儀式は、正しい配置のチョークの円を円のタリスマンに束縛するために用いる。この円はタリスマンを使って別の場所に設置でき、束縛された円がワールドに解き放たれる。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:bind_talisman"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Talisman",
+      "text": "この束縛の儀式は、正しい配置のチョークの円を円のタリスマンに束縛するために用いる。この円はタリスマンを使って別の場所に設置でき、束縛された円がワールドに解き放たれる。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:bind_talisman_charged"
+    }
+  ],
+  "read_by_default": true
+}

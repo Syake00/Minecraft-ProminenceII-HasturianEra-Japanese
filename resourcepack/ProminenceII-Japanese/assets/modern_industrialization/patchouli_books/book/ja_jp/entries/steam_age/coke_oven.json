@@ -1,0 +1,47 @@
+{
+  "name": "骸炭は好きか？",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:coke_oven",
+  "pages": [
+    {
+      "type": "text",
+      "text": "青銅の機械に十分慣れたら、鋼の製造を目指そう。最終目標は、鉱石を自動で掘ってくれるマルチブロック、採石場を建設すること！$(br2)最初の一歩は、石炭を無酸素状態で加熱して骸炭を作ること。そのために、コークス炉マルチブロックを建てる必要がある。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/fireclay/coke_oven",
+      "text": "この最初のマルチブロックには、もちろんコークス炉本体と、レンガ21個、そして3つの$(thing)ハッチ$()が必要になる。アイテム入力、アイテム出力、液体入力のハッチだ。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:hatches/bronze/item_input_hatch",
+      "recipe2": "modern_industrialization:hatches/bronze/item_output_hatch"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:hatches/bronze/fluid_input_hatch",
+      "recipe2": "modern_industrialization:hatches/bronze/fluid_output_hatch"
+    },
+    {
+      "type": "text",
+      "text": "ここにあるコークス炉ブロックは$(thing)コントローラー$()の役割を果たす。どのマルチブロックもコントローラーが管理するが、通常はコントローラーを直接操作することはできない。入出力はすべてハッチを通して行う。コークス炉は蒸気で動くので液体入力が、石炭用のアイテム入力と骸炭用の出力も必要になる。$(br2)ハッチを1つでも忘れると、コークス炉は起動できない！"
+    },
+    {
+      "type": "text",
+      "text": "$(l)レンチを持つと、足りないブロックやエラーが表示される！$()ハッチを持てば、設置できる場所も確認できる。$(br2)このマルチブロックにはレンガが21個必要だ！REIでは合計24個と表示されるが、ハッチが3つあるので、残りの21ブロック分のレンガだけで足りる！"
+    },
+    {
+      "type": "image",
+      "title": "コークス炉！",
+      "images": [
+        "modern_industrialization:textures/guidebook/coke_oven.png"
+      ],
+      "text": "ハッチの配置方法はたくさんある。これはその一例だ！"
+    },
+    {
+      "type": "text",
+      "text": "コークス炉に$(o)形状有効$()と表示されたら、液体入力ハッチに蒸気を注ぎ、アイテム入力ハッチに石炭を入れれば準備完了！$(br2)骸炭は鋼の製造に役立つだけでなく、強力な燃料でもある。石炭の4倍も長く燃える！"
+    }
+  ],
+  "sortnum": 9
+}

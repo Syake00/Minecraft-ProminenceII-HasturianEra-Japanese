@@ -1,0 +1,17 @@
+{
+  "name": "マナベリーの茂み",
+  "icon": "archon:textures/block/mana_berry_bush_stage3.png",
+  "category": "archon:world",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "マナベリーの茂みは、スイートベリーと同様に、タイガ系バイオーム各地で大きな群れを成して生成される。最大まで成長した状態で収穫すると、マナベリーを2～3個落とす。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:mana_berries",
+      "text": "マナベリーは食料アイテムで、満腹度を2、隠し満腹度を0.1回復する。食べるとマナも10回復する。"
+    }
+  ]
+}

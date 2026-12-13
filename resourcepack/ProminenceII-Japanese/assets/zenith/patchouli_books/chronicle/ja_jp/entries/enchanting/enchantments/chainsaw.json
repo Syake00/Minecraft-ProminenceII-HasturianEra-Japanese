@@ -1,0 +1,13 @@
+{
+  "name": "チェーンソー",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)チェーンソー$()は、斧に付けられる名匠エンチャントだ。$(p)木を壊すと、木全体が伐採される。$(p)斧の耐久値を消費する。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "不運の呪い",
+  "icon": "minecraft:ender_eye",
+  "category": "enchanted:curses",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Curse of Misfortune",
+      "text": "呪われた者が、弱体化や採掘疲労といった不運な効果をときおり受けやすくなる。"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:curse_misfortune"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

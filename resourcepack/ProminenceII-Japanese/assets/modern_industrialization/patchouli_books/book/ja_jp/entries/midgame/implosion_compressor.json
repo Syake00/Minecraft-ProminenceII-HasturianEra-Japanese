@@ -1,0 +1,19 @@
+{
+  "name": "爆縮圧縮機！",
+  "category": "modern_industrialization:midgame",
+  "icon": "modern_industrialization:implosion_compressor",
+  "pages": [
+    {
+      "type": "spotlight",
+      "title": "見覚えのある青い宝石",
+      "item": "minecraft:diamond",
+      "text": "産業用TNTを使うことで、爆縮圧縮機は最も頑丈な素材の粉やインゴットを圧縮できる。これにはタングステン、防爆合金、ベリリウム（これらは核分裂にとても重要）、そしてついにダイヤモンドも含まれる！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/implosion_compressor_asbl",
+      "text": "REIのレシピは必ず確認するクセがついているはずだ。耐爆ミックスインゴットとタングステンナゲットが圧縮機で作れることもすぐ分かるだろう……もちろん、最初の爆縮圧縮機を手に入れるまでの話だが！"
+    }
+  ],
+  "sortnum": 205
+}

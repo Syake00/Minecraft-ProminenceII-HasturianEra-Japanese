@@ -1,0 +1,17 @@
+{
+  "name": "アメジストゴーレム",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "アメジストゴーレムは晶洞に棲んでおり、人間を嫌っている。ほとんどの人間が利益しか頭になく、アメジストを掘り尽くして、愛のない空っぽの穴だけを残していくからだ。アメジストを壊すと激怒するぞ！"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:amethyst_golem",
+      "offset": 0.2
+    }
+  ]
+}

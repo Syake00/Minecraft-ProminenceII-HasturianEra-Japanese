@@ -1,0 +1,18 @@
+{
+  "name": "ラジオ",
+  "icon": "ad_astra:radio",
+  "sortnum": 7,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "ラジオ",
+      "item": "ad_astra:radio",
+      "text": "打ち上げの前に、音楽でも聴いてみないか？ ラジオは、実際のネット配信ラジオ局を再生してくれるブロックだ！ さまざまなジャンルの局がいくつか聴ける。さらに、周囲にいる全員が同じ局を聴ける。やがてはラジオを使ってローバーをクラフトできるようになり、ローバーには走り回りながら音楽を楽しめるラジオが内蔵されている。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:radio"
+    }
+  ]
+}

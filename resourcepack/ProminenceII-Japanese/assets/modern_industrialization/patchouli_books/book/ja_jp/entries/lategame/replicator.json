@@ -1,0 +1,18 @@
+{
+  "name": "E = mc²",
+  "category": "modern_industrialization:endgame",
+  "icon": "modern_industrialization:uu_matter_bucket",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:uu_matter_bucket",
+      "text": "適切な電解機の設備とシンギュラリティがあれば、大量のエネルギーを量子ホーキング放射を通じて、宇宙そのものの構成要素である万能使用可能物質、通称UU物質に変換できる。"
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:replicator",
+      "text": "UU物質が100 mBあれば、レプリケーターはゲーム内の（ほぼ）あらゆるアイテムを複製できる！$(br2)おめでとう、これで世界はあなたのものだ。Modern Industrializationをプレイしてくれてありがとう。"
+    }
+  ],
+  "sortnum": 303
+}

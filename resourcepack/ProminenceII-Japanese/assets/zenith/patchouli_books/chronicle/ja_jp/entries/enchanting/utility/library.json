@@ -1,0 +1,36 @@
+{
+  "name": "エンチャント図書館",
+  "icon": "zenith:library",
+  "category": "zenith:enchanting/utility",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "エンチャント図書館は、エンチャントの保管システムだ。$(p)エンチャント本を入れるだけで、本に付いたすべてのエンチャントがポイントとして保管される。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "各図書館には$(6)レベル容量$()があり、保管できるエンチャントの最高レベルを表す。$(p)超過したエンチャントは消滅する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "保管されたエンチャントをクリックすると、そのエンチャントを1レベル分取り出せる。$(p)保管されたエンチャントをShiftクリックすると、可能な限り多くのレベルを取り出せる。$(p)本は必要に応じて出力スロットに生成される。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "出力スロットに本を置いて、エンチャントを追加することもできる。$(p)図書館は、各エンチャントについてこれまでに入れた最大レベルを記録しており、そのレベルまでしか取り出せない。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:library",
+      "text": "標準の$(9)エンチャント図書館$()の$(6)レベル容量$()は16（XVI）だ。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:ender_library",
+      "link_recipe": true,
+      "text": "$(9)アレクサンドリア図書館$()の$(6)レベル容量$()は31（XXXI）だ。$(p)直接クラフトすることはできず、$(l:zenith:enchanting/table/infusion)注入エンチャント$()で作る必要がある。"
+    }
+  ]
+}

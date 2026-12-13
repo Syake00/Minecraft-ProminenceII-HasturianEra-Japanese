@@ -1,0 +1,17 @@
+{
+  "name": "マンモス",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "マンモスは友好的なモブで、絶滅したと言う人もいる。草で繁殖させることができ、非常に寒い環境で見つかる"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:mammoth",
+      "scale": 0.8
+    }
+  ]
+}

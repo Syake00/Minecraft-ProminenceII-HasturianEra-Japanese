@@ -1,0 +1,32 @@
+{
+  "name": "炎の呪文",
+  "icon": "archon:fireball_tome",
+  "category": "archon:spells",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "炎の呪文は、ネザー要塞やピグリンの砦で見つかる。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ファイアボール",
+      "text": "爆発する火の玉を放つ。$(li)マナ消費：20"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "不燃",
+      "text": "1分間（呪文威力1ごとに＋2秒）の耐火を付与する。$(li)マナ消費：50"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "スコーチ",
+      "text": "対象を10秒間燃やす。$(li)マナ消費：30 $(li)射程：30"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ヘルビーム",
+      "text": "熱線を素早く放ち、対象にダメージを与える。$(li)マナ消費：10"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "鍋",
+  "icon": "croptopia:cooking_pot",
+  "category": "croptopia:utensils",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cooking_pot",
+      "text": "鍋のレシピ。"
+    }
+  ]
+}

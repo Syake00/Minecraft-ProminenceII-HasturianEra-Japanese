@@ -1,0 +1,28 @@
+{
+  "name": "エンチャントの種類",
+  "icon": "minecraft:emerald",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "エンチャントの名前の色が違うものがあることに気づくかもしれない。$(p)これは、Zenithが3つの新しいサブカテゴリを導入しているためだ。$(p)各サブカテゴリにはいくつかのルールが課されている。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "名匠",
+      "text": "$(2)名匠$()エンチャントは、最も強力で希少なエンチャントだ。$(p)付与には常に最低55の$(fpower)が必要になる。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "歪み",
+      "text": "$(5)歪み$()エンチャントには、必ず良い効果と悪い効果が1つずつある。$(p)付与には常に最低45の$(fpower)が必要になる。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "堕落",
+      "text": "$(4)堕落$()エンチャントには、効果に応じた体力のコストがかかる。$(p)付与には常に最低65の$(fpower)が必要になる。$(p)これらは$(c)呪い$()とみなされる。"
+    }
+  ]
+}

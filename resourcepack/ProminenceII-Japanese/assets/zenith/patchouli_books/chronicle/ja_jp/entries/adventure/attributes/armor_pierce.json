@@ -1,0 +1,13 @@
+{
+  "name": "防具貫通",
+  "icon": "zenith:textures/mob_effect/sundering.png",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)防具貫通$()は、攻撃時に対象の防具の一定量を無視できる。$(p)防具貫通が余分にあると、対象の防具がマイナスになることがある。"
+    }
+  ]
+}

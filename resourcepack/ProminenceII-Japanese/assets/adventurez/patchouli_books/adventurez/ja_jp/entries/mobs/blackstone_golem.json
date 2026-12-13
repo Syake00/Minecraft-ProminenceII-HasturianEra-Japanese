@@ -1,0 +1,28 @@
+{
+  "name": "ブラックストーンゴーレム",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "ブラックストーンゴーレムは、マインクラフトの世界で最も危険な生き物だ。ゴーレムの祭壇で召喚すると、あなたを倒すまで世界を破壊し続ける。どうにかして倒せたとしても、体が真っ二つに分かれる"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:blackstone_golem",
+      "scale": 0.8
+    },
+    {
+      "type": "text",
+      "title": "ミニブラックストーンゴーレム",
+      "text": "ミニブラックストーンゴーレムはブラックストーンゴーレムの残骸で、玄武岩のデルタで見つかる"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:mini_blackstone_golem",
+      "scale": 0.5
+    }
+  ]
+}

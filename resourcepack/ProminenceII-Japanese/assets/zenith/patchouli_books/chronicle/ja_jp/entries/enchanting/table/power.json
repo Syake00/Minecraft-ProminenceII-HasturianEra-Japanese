@@ -1,0 +1,24 @@
+{
+  "name": "エンチャントパワー",
+  "icon": "minecraft:experience_bottle",
+  "category": "zenith:enchanting/table",
+  "flag": "zenith:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "エンチャントの際は、経験値とラピスラズリを消費してアイテムにエンチャントを付与する。$(p)その際、複雑な計算式に基づいてエンチャントがランダムに選ばれる。$(p)この章では、その仕組みを解説する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "まず、エンチャントがどのように選ばれるかを説明しよう。$(p)各エンチャントには$(5)パワー関数$()があり、どの$(fpower)で特定のレベルが利用可能になるかを決定する。$(p)利用可能なエンチャントがすべて集められたら、その重みに基づいてランダムに選ばれる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(fpower)は次の手順で計算される。$(p)まず、エンチャント時に消費したレベルである$(bpower)がある。$(p)次に、$(quanta)と修正値が$(bpower)に作用し、$(fpower)が求められる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "各ステータスが$(bpower)をどう変化させるかの詳細は、$(l:zenith:enchanting/table/stats#quanta)$(quanta)と$(l:zenith:enchanting/table/stats#rectification)修正値$()の項目で確認できる。$(p)一般に、$(fpower)が高いほど、より高レベルのエンチャントを利用できる。"
+    }
+  ]
+}

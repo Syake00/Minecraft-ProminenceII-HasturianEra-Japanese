@@ -1,0 +1,42 @@
+{
+  "name": "書",
+  "icon": "zenith:other_tome",
+  "category": "zenith:enchanting/utility",
+  "flag": "zenith:enchanting",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "書は、本の特別な種類だ。$(p)書は本と同じようにエンチャントできるが、特定のエンチャントしか付けられない。$(p)例外は$(l:zenith:enchanting/utility/scrapping)スクラップの書$()で、こちらは別の目的がある。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:other_tome",
+      "text": "書をエンチャントすると、エンチャント本に変化する。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:helmet_tome",
+      "recipe2": "zenith:chestplate_tome",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:leggings_tome",
+      "recipe2": "zenith:boots_tome",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:weapon_tome",
+      "recipe2": "zenith:pickaxe_tome",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:fishing_tome",
+      "recipe2": "zenith:bow_tome",
+      "text": ""
+    }
+  ]
+}

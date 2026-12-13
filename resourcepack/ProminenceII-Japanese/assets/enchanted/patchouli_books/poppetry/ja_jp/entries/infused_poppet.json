@@ -1,0 +1,18 @@
+{
+  "name": "付与済みポペット",
+  "icon": "enchanted:infused_poppet",
+  "category": "enchanted:creating_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "付与済みポペットは、ポペットの強化版で、人形の効果を高める。糸車では通常のポペットの代わりに使える。$(br2)付与済みポペットに失敗確率はない。"
+    },
+    {
+      "type": "enchanted:spinning_wheel_recipe",
+      "recipe": "enchanted:spinning/infused_poppet"
+    }
+  ],
+  "read_by_default": false,
+  "priority": false,
+  "flag": "mod:prominence_disabled_content"
+}

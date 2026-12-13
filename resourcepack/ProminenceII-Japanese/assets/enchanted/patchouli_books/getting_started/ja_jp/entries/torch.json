@@ -1,0 +1,16 @@
+{
+  "name": "松明の強化",
+  "icon": "enchanted:candelabra",
+  "category": "enchanted:altars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "松明系統の強化は、祭壇に1つだけ設置できる。それぞれの効果は以下の通り。$(br2)$(bold)松明$()：回復速度+0.5倍$(br)$(bold)ろうそく$()：回復速度+1倍$(br)$(bold)燭台$()：回復速度+2倍"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:candelabra"
+    }
+  ],
+  "read_by_default": true
+}

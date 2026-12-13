@@ -1,0 +1,47 @@
+{
+  "name": "ネザーバット",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "この悪夢のようなコウモリは、ネザーの巨大なキノコの森に棲みつく。$(br2)非常に日和見主義で、ホグリン狩りの獲物をさっと舞い降りて持ち去ることで知られている。$(br2)主に肉食だが、リンゴは大好物だ。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:netherbat",
+      "title": "ガ",
+      "text": "$(br)ネザーバット。",
+      "scale": 0.5,
+      "offset": 0.25,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:netherbat"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:netherbat"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:netherbat"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:netherbat"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:netherbat"
+    }
+  ]
+}

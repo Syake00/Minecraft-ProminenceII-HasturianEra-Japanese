@@ -1,0 +1,20 @@
+{
+  "name": "アップグレード！",
+  "category": "modern_industrialization:midgame",
+  "icon": "modern_industrialization:basic_upgrade",
+  "pages": [
+    {
+      "type": "spotlight",
+      "title": "オーバークロックアップグレード",
+      "item": "modern_industrialization:basic_upgrade",
+      "text": "通常の電気機械のオーバークロックは32 EU/tまで、電気マルチブロックは128 EU/tまでに制限されているのを知っているか？$(br2) 機械やマルチブロックのメニューでアップグレードを追加すれば、最大オーバークロックを引き上げられる！正確な数値はREIで確認しよう。"
+    },
+    {
+      "type": "spotlight",
+      "title": "マシンハルのアップグレード",
+      "item": "modern_industrialization:advanced_machine_hull",
+      "text": "もちろんできる！機械を上級マシンハルで右クリックすると、MVティアに変更できる。以後はMVケーブルの接続のみを受け付ける。マシンハルはユーザーインターフェースからの設定や解除も可能だ。"
+    }
+  ],
+  "sortnum": 200
+}

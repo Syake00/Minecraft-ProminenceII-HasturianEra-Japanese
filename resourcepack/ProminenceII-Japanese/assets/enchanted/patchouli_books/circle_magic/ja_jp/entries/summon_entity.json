@@ -1,0 +1,13 @@
+{
+  "name": "エンティティ召喚（無効）",
+  "icon": "minecraft:barrier",
+  "category": "enchanted:transposition",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "エンティティ召喚",
+      "text": "$(bold)この儀式はプロミネンスIIでは無効化されている。$()$(br2)ウェイストーンはプロミネンスIIでは無効化されている。エンティティ召喚にはウェイストーンが必要なため、実行できない。"
+    }
+  ],
+  "read_by_default": true
+}

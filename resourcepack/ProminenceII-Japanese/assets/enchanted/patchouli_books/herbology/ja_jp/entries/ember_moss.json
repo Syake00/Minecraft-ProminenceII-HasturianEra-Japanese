@@ -1,0 +1,29 @@
+{
+  "name": "エンバーモス",
+  "icon": "enchanted:textures/block/ember_moss.png",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "エンバーモス（タカキア属）は、わずかに触れたり刺激を与えたりするだけで燃え上がるという、非常に特異な防衛機構を持つ植物だ。$(br2)破壊されないよう、ハサミで収穫しよう。$(br)$(br2)$(bold)入手方法：$()$(br)小さな植物から変異させる。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:ember_moss"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

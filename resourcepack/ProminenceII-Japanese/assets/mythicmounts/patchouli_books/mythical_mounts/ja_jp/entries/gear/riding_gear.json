@@ -1,0 +1,13 @@
+{
+  "name": "騎乗用装備",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:gear",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "マウントにきちんと乗るには、鞍を装備させる必要がある。$(br2)リードを使って、マウントを導いたりつないだりすることもできる。$(br2)飛行できるマウントは、つながれていると飛び立たない。"
+    }
+  ],
+  "sortnum": 0
+}

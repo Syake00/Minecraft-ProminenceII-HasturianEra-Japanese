@@ -1,0 +1,17 @@
+{
+  "name": "初めての鋼",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:steel_ingot",
+  "pages": [
+    {
+      "type": "text",
+      "text": "骸炭を粉砕すると骸炭の粉が手に入り、これを鉄と組み合わせると未加工の鋼の粉になる。もちろん混合機を使えば、より良い比率で作れる。これを鋼にするには蒸気溶鉱炉が必要だ。$(br2)コントローラー、耐火粘土レンガ29個、そしてコークス炉と同じ3つのハッチを作ろう。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/fireclay/steam_blast_furnace",
+      "text": "溶鉱炉の構造はコークス炉と同じで、レンガが耐火粘土レンガに置き換わり、上に空洞の層が1つ追加される。"
+    }
+  ],
+  "sortnum": 10
+}

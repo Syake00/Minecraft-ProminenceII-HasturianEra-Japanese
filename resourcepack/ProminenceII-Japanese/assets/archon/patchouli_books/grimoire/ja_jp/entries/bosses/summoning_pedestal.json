@@ -1,0 +1,16 @@
+{
+  "name": "召喚の台座",
+  "icon": "archon:summoning_pedestal",
+  "category": "archon:bosses",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "召喚の台座を使うと、捧げたアイテムに応じてボスを召喚できる。ブロックを右クリックしてアイテムを置き、スニーク＋右クリックですべてのアイテムを取り除く。ボスに必要なアイテムがすべてそろうと、雷が落ち始める。これはボスが現れる合図なので、備えよう！"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:summoning_pedestal"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "スクラップの書",
+  "icon": "zenith:scrap_tome",
+  "category": "zenith:enchanting/utility",
+  "flag": "zenith:enchanting",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "スクラップの書は、アイテムからエンチャントを回収する手段だ。$(p)金床でこれを別のアイテムと組み合わせると、そのアイテムは破壊され、エンチャントの一部をランダムに宿した本ができる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:scrap_tome",
+      "text": "エンチャントの半分（端数切り上げ）は必ず得られる。$(p)選ばれるエンチャントは、あなたの$(l:zenith:enchanting/table/seed)エンチャントシード$()に基づく。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "上位スクラップ",
+      "item": "zenith:improved_scrap_tome",
+      "text": "$(9)上位スクラップの書$()は、スクラップの書の強化版だ。$(p)アイテムのエンチャントを半分ではなく、すべて抽出する。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:extraction_tome",
+      "text": "$(9)抽出の書$()は、スクラップの書の完成形だ。$(p)アイテムのすべてのエンチャントを抽出し、その際にアイテムを破壊しない。"
+    }
+  ]
+}

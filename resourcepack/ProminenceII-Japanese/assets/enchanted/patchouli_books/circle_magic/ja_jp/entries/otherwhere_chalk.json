@@ -1,0 +1,16 @@
+{
+  "name": "異界のチョーク",
+  "icon": "enchanted:otherwhere_chalk",
+  "category": "enchanted:performing_rites",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "異界のチョークは、鮮やかな紫色のチョークで、主にテレポート・転移、移転、エンドにまつわる儀式に使われる。"
+    },
+    {
+      "type": "enchanted:cauldron_recipe",
+      "recipe": "enchanted:witch_cauldron/otherwhere_chalk"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,16 @@
+{
+  "name": "飛行の軟膏",
+  "icon": "enchanted:flying_ointment",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "飛行の軟膏は、重力に逆らうかのような液体だ。これを付与されたものは飛行の性質を得て、飲んだプレイヤーも例外ではない。$(br2)ほうきの付与に使う。"
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/flying_ointment"
+    }
+  ],
+  "read_by_default": true
+}

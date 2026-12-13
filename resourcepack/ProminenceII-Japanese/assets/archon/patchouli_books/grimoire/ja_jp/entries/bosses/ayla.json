@@ -1,0 +1,17 @@
+{
+  "name": "アイラ",
+  "icon": "archon:angelic_star",
+  "category": "archon:bosses",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "アイラは風の攻撃を放つ空のボスだ。倒すと天使の星をドロップする。召喚に必要なアイテムは次のページにある。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "archon:ayla",
+      "text": "羽根、金インゴット、スカイエッセンス2個"
+    }
+  ]
+}

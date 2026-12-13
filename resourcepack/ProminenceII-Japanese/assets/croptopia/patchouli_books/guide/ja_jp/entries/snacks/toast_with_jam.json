@@ -1,0 +1,12 @@
+{
+  "name": "ジャムトースト",
+  "icon": "croptopia:toast_with_jam",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:toast_with_jam",
+      "text": "ジャムを塗ったトーストの作り方。"
+    }
+  ]
+}

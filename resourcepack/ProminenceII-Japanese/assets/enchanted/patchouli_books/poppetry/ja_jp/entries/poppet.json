@@ -1,0 +1,19 @@
+{
+  "name": "ポペット",
+  "icon": "enchanted:poppet",
+  "category": "enchanted:creating_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ポペットとは、他者を模して作られた人形のことだ。この人形を魔術的なアイテムと織り合わせて効果を得たのち、タグロックキットを左手に持った状態でポペットを使うことでプレイヤーに紐づけられる。$(br2)$(bold)基本のポペットには30%の確率で失敗する。$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:poppet"
+    }
+  ],
+  "read_by_default": false,
+  "priority": false,
+  "sortnum": -1,
+  "flag": "mod:prominence_disabled_content"
+}

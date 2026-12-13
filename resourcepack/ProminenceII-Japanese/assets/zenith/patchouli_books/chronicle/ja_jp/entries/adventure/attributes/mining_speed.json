@@ -1,0 +1,13 @@
+{
+  "name": "採掘速度",
+  "icon": "minecraft:netherite_pickaxe",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)採掘速度$()を上げると、ブロックを壊す速さが上がる。基本値の1.0では、通常どおりにブロックを壊せる。$(p)ピッケルやシャベルに付いている。"
+    }
+  ]
+}

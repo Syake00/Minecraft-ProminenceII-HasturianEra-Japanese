@@ -1,0 +1,24 @@
+{
+  "name": "月",
+  "icon": "ad_astra:/textures/environment/moon.png",
+  "sortnum": 9,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "月",
+      "item": "ad_astra:desh_ingot",
+      "text": "月への到達おめでとう！ 月は見渡す限り灰色の死せる不毛の荒野だが、地下にはAd Astraの次なる主要資源、デッシュが眠っている！ デッシュは高度な機械、宇宙ステーション、ティア2ロケットのクラフトに使う。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "環境",
+      "text": "月の環境は地球とは大きく異なる。月には酸素がなく極寒のため、水を置こうとしても凍りつき、トーチのような発光ブロックは壊れてしまう。植物や作物もすぐに枯れる。これらの影響に対抗するには酸素分配機を建設するといい。これについては後ほど解説する。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "帰還",
+      "text": "地球へ帰還するには、着陸機を開き（Shift＋右クリック）、ロケット、燃料、発射台を回収しよう。着陸機を撤去するには、殴ればよい。発射台を設置してロケットを置き、燃料を満タンにする。$(k:jump)を押して地球へ飛び立とう。"
+    }
+  ]
+}

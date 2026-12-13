@@ -1,0 +1,29 @@
+{
+  "name": "グリントウィード",
+  "icon": "enchanted:textures/block/glint_weed.png",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "周囲に光を放ち、松明のように働くこの魔法の雑草は、ほぼどんな地面でも生き延びるが、草・土・砂の上でしか広がらない。$(br2)収穫に特別な条件は必要ない。$(br2)$(br2)$(bold)入手方法：$()$(br)小さな植物から変異させる。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:glint_weed"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

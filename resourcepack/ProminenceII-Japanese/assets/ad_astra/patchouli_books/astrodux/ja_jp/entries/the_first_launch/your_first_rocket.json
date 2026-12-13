@@ -1,0 +1,42 @@
+{
+  "name": "最初のロケット",
+  "icon": "ad_astra:nasa_workbench",
+  "sortnum": 3,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "NASAワークベンチ",
+      "item": "ad_astra:nasa_workbench",
+      "text": "ロケットを造るには、まず部品をすべて集める必要がある。ノーズコーン、板、フィン、タンク、エンジンだ。そろったらNASAワークベンチでロケットを作れる。ロケット専用に設計された特別な作業台だ。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "NASAワークベンチ",
+      "recipe": "ad_astra:nasa_workbench"
+    },
+    {
+      "type": "multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "ad_astra:launch_pad"
+        },
+        "symmetrical": true
+      },
+      "text": "完成したロケットを設置するには、発射台を建設しなければならない。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "発射台",
+      "recipe": "ad_astra:launch_pad",
+      "text": "発射台が完成したら、中央にロケットを置こう。お望みなら、発射台のどこかに給電しておけば、燃料が満たされた時点でロケットが自動的に打ち上がる。"
+    }
+  ]
+}

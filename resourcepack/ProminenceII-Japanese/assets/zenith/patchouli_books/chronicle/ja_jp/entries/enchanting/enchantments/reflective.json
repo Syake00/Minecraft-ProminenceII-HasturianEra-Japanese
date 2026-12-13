@@ -1,0 +1,17 @@
+{
+  "name": "反射の防御",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)反射の防御$()は、盾用のエンチャントだ。$(p)防いだ攻撃のダメージの一部を攻撃者に返す。$(p)具体的には、防いだダメージの15%が反射される。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "反射されたダメージは魔法ダメージに変換される。$(p)$(9)反射の防御$()のレベルが十分に高いと、元のダメージより大きなダメージを与える。"
+    }
+  ]
+}

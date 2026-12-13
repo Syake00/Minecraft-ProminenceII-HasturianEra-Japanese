@@ -1,0 +1,17 @@
+{
+  "name": "グラヴィチェストプレート",
+  "category": "modern_industrialization:endgame",
+  "icon": "modern_industrialization:gravichestplate",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:gravichestplate",
+      "text": "グラヴィチェストプレートは、高度な超伝導技術によって、着用者の周囲の重力場を反転させる。$(br2)EUを消費し、エネルギーを出力できるブロックを右クリックすると充電できる。"
+    },
+    {
+      "type": "text",
+      "text": "現在のGSP技術は飛行を可能にし、落下ダメージを防ぐが、他の種類のダメージは防げない点に注意。$(br2)Modern Industrializationの技術者たちが解決策を探っているが、R&Dは予想以上に難航している。"
+    }
+  ],
+  "sortnum": 300
+}

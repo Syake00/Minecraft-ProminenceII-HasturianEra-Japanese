@@ -1,0 +1,21 @@
+{
+  "name": "アンデッドの杖",
+  "icon": "archon:undead_staff",
+  "category": "archon:necromancy",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:undead_staff",
+      "text": "アンデッドの杖は$(l:archon:necromancy/summons)召喚$()に使うアイテムだ。召喚するには、ワールド各地で$(l:archon:necromancy/soul_tomes)魂の書$()を見つけ、作業台で杖に紐づける必要がある。$(l:archon:necromancy/souls)魂$()を拾うたびに、杖にソウルパワーが溜まり、召喚が強化される。注意：召喚されたものは、あなたではなく杖にのみ紐づけられる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "杖に召喚を紐づけたら、右クリックで召喚できる。消費マナは100。召喚されたものは短時間で消滅する。杖と同様に、スニーク＋右クリックで所持している召喚を切り替えられる。ソウルパワーが増えるほど、召喚の持続時間、体力、ダメージ、速度が上昇する。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:undead_staff"
+    }
+  ]
+}

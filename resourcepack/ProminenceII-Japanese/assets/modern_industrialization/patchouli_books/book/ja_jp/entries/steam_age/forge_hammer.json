@@ -1,0 +1,31 @@
+{
+  "name": "はじめの一歩",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:forge_hammer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "青銅を作る前に、鍛冶ハンマーを作る必要がある。基本的な加工工程に使う道具だ。$(br2)鉄、銅、スズの鉱石を鍛冶ハンマーに入れると、鉱石1つにつき粗鉱石が2つ手に入る。ハンマーを使えば、この倍率を上げられる。粗鉱石はすべてインゴットに精錬できる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:materials/iron/craft/hammer",
+      "text": "ハンマーを使うと、鍛冶ハンマーでの倍率が上がり、より多くのレシピが解放される。代わりに耐久値が減る。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:forge_hammer",
+      "text": "次は、シルクタッチ付きのツルハシがなくても鉱石をそのまま入手できる、蒸気採掘ドリルの製作を考えてみよう。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:tools/steam_mining_drill",
+      "text": "蒸気採掘ドリルは一度に3x3ブロックを採掘でき、序盤の採掘にぴったり！シルクタッチも備えており、鍛冶ハンマーとの相性も良い。"
+    },
+    {
+      "type": "text",
+      "text": "蒸気採掘ドリルには、水と固形燃料（石炭など）の両方が必要。$(br2)水源を右クリックして水を補給し、インベントリ内の燃料アイテムをドリルに右クリックして、常に燃料を入れておこう。燃料は採掘中にゆっくり消費される。"
+    }
+  ],
+  "sortnum": 0
+}

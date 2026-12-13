@@ -1,0 +1,17 @@
+{
+  "name": "治療術",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:care",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "応急処置の知識は、神話の生き物の世話をする者にとって必須だ。騎乗中にはさまざまな危険に遭遇するため、優れた厩務員は適切なタイミングで手当てを施せなければならない。$(br2)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br2)基本的な応急処置としては、投げられる回復ポーションや食べ物を使う方法がある。$(br2)休ませて体力を回復させることもできる。眠る機会があれば、体力が少しずつ回復していく。"
+    }
+  ],
+  "sortnum": 4
+}

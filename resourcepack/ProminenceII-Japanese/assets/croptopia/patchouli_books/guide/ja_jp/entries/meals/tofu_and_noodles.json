@@ -1,0 +1,12 @@
+{
+  "name": "豆腐と団子",
+  "icon": "croptopia:tofu_and_dumplings",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tofu_and_dumplings",
+      "text": "豆腐と団子のレシピ。"
+    }
+  ]
+}

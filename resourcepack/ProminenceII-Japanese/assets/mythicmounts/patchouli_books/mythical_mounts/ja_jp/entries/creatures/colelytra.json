@@ -1,0 +1,47 @@
+{
+  "name": "コレリトラ",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "伝説のキノコ島に生息するこの色鮮やかな甲虫は、ムーシュルームと平和に暮らしている。$(br2)成虫は幼虫の世話をし、甲羅が固まるまで守り育てる。$(br2)甲殻の色は、キノコ中心の食事に含まれる天然の色素の影響を受けると考えられている。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:colelytra",
+      "title": "コレリトラ",
+      "text": "$(o)作者より:この素晴らしい獣を最初に記録してくれた$(l)@Atlan$()$(o)に特別な感謝を！",
+      "scale": 0.6,
+      "offset": 0.2,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:colelytra"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:colelytra"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:colelytra"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:colelytra"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:colelytra"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ポペット術は無効",
+  "icon": "minecraft:barrier",
+  "category": "enchanted:disabled",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "無効",
+      "text": "$(bold)ポペット術はプロミネンスIIでは無効化されている。$()$(br2)このモッドパックではポペットの作成も使用もできないため、この本の内容は削除されている。$(br2)ウィッチクラフトの他の本は影響を受けない。"
+    }
+  ],
+  "read_by_default": true,
+  "priority": true
+}

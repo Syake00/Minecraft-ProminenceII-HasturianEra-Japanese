@@ -1,0 +1,21 @@
+{
+  "name": "宝石の粉",
+  "icon": "zenith:gem_dust",
+  "category": "zenith:adventure/affix_loot",
+  "flag": "zenith:adventure",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:gem_dust",
+      "link_recipe": true,
+      "text": "アポセオティックの宝石はすべて、粉砕して$(br)$(9)宝石の粉$()にできる。$(p)方法の1つは、ワールド内で$(br)金床を使って砕くことだ。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:salvaging_table",
+      "title": "宝石の分解",
+      "text": "金床でいくつか宝石を砕いたら、代わりに$(9)分解台$()を作って使えるようになる。"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "植物",
+  "icon": "croptopia:eggplant_seed",
+  "category": "croptopia:crops",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "作物はワールド各地で見つかり、それぞれ決まったバイオームに生える。バージョン2.0.0からは、作物の生成はバイオームの「カテゴリ」ではなく、データパックによりバイオーム名で決まるようになった。MODで追加されたバイオームに特定の作物を生やしたい場合は、私のGitHubページでIssueを立ててほしい。"
+    }
+  ]
+}

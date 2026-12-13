@@ -1,0 +1,17 @@
+{
+  "name": "クリティカル率",
+  "icon": "minecraft:netherite_sword",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)クリティカル率$()は、与えるダメージがクリティカルヒットになる確率だ。100%を超えると、多重クリティカルが可能になる。$(p)武器に付いている。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "クリティカルヒットのダメージ量は、$(l:zenith:adventure/attributes/crit_damage)クリティカルダメージ$()に依存する。"
+    }
+  ]
+}

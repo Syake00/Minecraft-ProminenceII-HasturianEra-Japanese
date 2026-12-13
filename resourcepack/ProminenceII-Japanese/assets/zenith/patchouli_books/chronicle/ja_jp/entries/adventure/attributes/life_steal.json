@@ -1,0 +1,13 @@
+{
+  "name": "ライフスティール",
+  "icon": "zenith:textures/mob_effect/bleeding.png",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)ライフスティール$()は、与えた物理ダメージのうち、体力に直接加算される割合だ。$(p)一般的に、このステータスを提供するのは武器だけだ。"
+    }
+  ]
+}

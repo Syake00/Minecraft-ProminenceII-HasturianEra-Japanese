@@ -1,0 +1,28 @@
+{
+  "name": "電気溶鉱炉",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:electric_blast_furnace",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/electric_blast_furnace_asbl",
+      "text": "電気溶鉱炉は蒸気溶鉱炉の電気版だ。新しいレシピが解放され、他の電気マルチブロック機械と同様に、オーバークロックはデフォルトで128 EU/tまでに制限される。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:materials/cupronickel/craft/coil",
+      "text": "EBFは、耐熱機械ケーシングの層が1つ、白銅コイルの空洞の層が2つ、そして耐熱機械ケーシングの層がもう1つで構成される。コントローラーは最下層に置き、ハッチは最上層か最下層に置く必要がある。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:hatches/basic/energy_input_hatch",
+      "text": "エネルギー入力ハッチを忘れずに追加しよう。ないとEBFにエネルギーが供給されない！LVエネルギー入力ハッチは、LVケーブルにしか接続しない。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:hatches/advanced/energy_input_hatch",
+      "text": "MVエネルギー入力ハッチはMVケーブルにしか接続しない。EBFに大量のエネルギーが必要なときに役立つ！まだ作れないが、存在することは覚えておこう……"
+    }
+  ],
+  "sortnum": 106
+}

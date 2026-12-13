@@ -1,0 +1,44 @@
+{
+  "name": "永遠の儀式",
+  "icon": "betterend:eternal_pedestal",
+  "read_by_default": true,
+  "category": "betterend:rituals",
+  "pages": [
+    {
+      "type": "text",
+      "text": "「オーバーワールドへ帰るための、あまり簡単とは言えない方法」$(br2)エンドの世界を旅していると、古代の遺跡に出くわすことがある。"
+    },
+    {
+      "type": "image",
+      "text": "$(bold)ルーンの刻まれたフラヴォライト$()でできた枠（壊れている場合もある）と、その周囲にある6つの台座がある。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/portal_structure.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "これらは、かつてエンドとオーバーワールドを結んでいた壮麗なポータルの名残だ。$(br2)ポータルを起動するには、枠（壊れている場合）を修復する必要がある。"
+    },
+    {
+      "type": "image",
+      "text": "そして、台座に6つの$(bold)永久のクリスタル$()を置く。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/portal_frame_full.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "最後のクリスタルを置くと、ポータルが起動する。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/ritual_finished.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "$(bold)ルーンの刻まれたフラヴォライト$()（枠の修復用）と$(bold)永久のクリスタル$()は、$(l:rituals/infusion_ritual)注入の儀式$(/l)で入手できる。"
+    }
+  ]
+}

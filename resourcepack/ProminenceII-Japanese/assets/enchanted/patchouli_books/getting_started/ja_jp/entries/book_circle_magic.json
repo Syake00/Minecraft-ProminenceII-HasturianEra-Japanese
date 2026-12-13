@@ -1,0 +1,17 @@
+{
+  "name": "ウィッチクラフト：魔法円",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔法円は、魔力を引き出して特定の効果に集中させる強力な手法だ。詳細は「ウィッチクラフト：魔法円」に記されている。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_circle_magic"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 3
+}

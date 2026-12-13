@@ -1,0 +1,13 @@
+{
+  "name": "火炎ダメージ",
+  "icon": "minecraft:blaze_powder",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)火炎ダメージ$()は、近接攻撃に加わる追加の魔法ダメージだ。対象をしばらく炎上させる効果もあり、ダメージが高いほど燃焼時間が延びる。$(p)近接武器に付いている。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ソースストーン",
+  "icon": "adventurez:source_stone",
+  "category": "adventurez:item_category",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "adventurez:source_stone",
+      "text": "ソースストーンはヴォイド・シャドウがドロップする。名も忘れられた古の闇の魔術師が作り上げた伝説の石だ。右クリックで虚無の弾を発射する。Shift + 右クリックでブロックをすり抜けようとする"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

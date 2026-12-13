@@ -1,0 +1,17 @@
+{
+  "name": "モブスポナー",
+  "icon": "minecraft:spawner",
+  "category": "zenith:spawner/spawner",
+  "flag": "zenith:spawner",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)モブスポナー$()は、虚無からエンティティを呼び込む魔法のブロックだ。$(p)だが、それはすでにご存じだろうから、新しい要素の話に移ろう。$(p)Zenithでは、スポナーを$(9)シルクタッチ$()で回収できる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "この方法でスポナーを採取すると、耐久値を追加で消費する。$(p)モブスポナーには、その機能を制御する一連の$(l:zenith:spawner/stats)スポナーのステータス$()がある。$(p)これらのステータスは、$(l:zenith:spawner/modifiers)スポナー改造$()で変更できる。"
+    }
+  ]
+}

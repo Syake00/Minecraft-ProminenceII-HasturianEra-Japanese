@@ -1,0 +1,20 @@
+{
+  "name": "レベル1〜30",
+  "icon": "minecraft:bookshelf",
+  "category": "zenith:enchanting/progression",
+  "flag": "zenith:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "レベル30に到達",
+      "recipe": "minecraft:bookshelf",
+      "text": "レベル30への到達は、15個の本棚を使う通常の方法で行える。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "その他のステータス",
+      "item": "minecraft:skeleton_skull",
+      "text": "この段階では、他のステータスを上げる基本的な方法がいくつかある。$(p)ろうそくで$(arcana)、頭蓋骨で$(quanta)、アメジストの塊で$(rectification)を上げられる。"
+    }
+  ]
+}

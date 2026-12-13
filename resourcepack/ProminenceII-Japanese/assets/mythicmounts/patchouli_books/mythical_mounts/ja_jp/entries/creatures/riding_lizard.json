@@ -1,0 +1,47 @@
+{
+  "name": "ライディングリザード",
+  "icon": "mythicmounts:textures/gui/book/dash.png",
+  "category": "mythicmounts:creatures",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "俊敏で賢い、砂漠に棲む小型の獣脚類で、群れを作り、協力して獲物を狩る。$(br2)激しい縄張り意識を持つが、食べ物で落ち着かせることができ、社会性が高いため、乗り手と強い絆を結ぶことが多い。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mythicmounts:ridinglizard",
+      "title": "ガ",
+      "text": "$(br)ライディングリザード。",
+      "scale": 0.65,
+      "offset": 0.35,
+      "rotate": true,
+      "border": true
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Habitats",
+      "entity_id": "mythicmounts:ridinglizard"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Taming Items",
+      "entity_id": "mythicmounts:ridinglizard"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Food",
+      "entity_id": "mythicmounts:ridinglizard"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Breeding Items",
+      "entity_id": "mythicmounts:ridinglizard"
+    },
+    {
+      "type": "mythicmounts:server_page",
+      "page_title": "Base Stats",
+      "entity_id": "mythicmounts:ridinglizard"
+    }
+  ]
+}

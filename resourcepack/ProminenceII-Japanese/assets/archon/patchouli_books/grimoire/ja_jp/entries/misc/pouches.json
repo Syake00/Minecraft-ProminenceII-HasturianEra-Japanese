@@ -1,0 +1,18 @@
+{
+  "name": "経験値の小袋",
+  "icon": "archon:super_experience_pouch",
+  "category": "archon:misc",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:experience_pouch",
+      "text": "経験値の小袋は、XPを手軽に貯蔵するためのものだ。右クリックでメニューを開き、XPを小袋に貯めたり取り出したりできる。XPの貯蔵容量は設定で変更できる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:experience_pouch",
+      "recipe2": "archon:super_experience_pouch"
+    }
+  ]
+}

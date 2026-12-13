@@ -1,0 +1,18 @@
+{
+  "name": "ブードゥー防御",
+  "icon": "enchanted:voodoo_protection_poppet",
+  "category": "enchanted:infusing_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ブードゥー防御のポペットは、その名の通り、受益者をブードゥーのポペットから守る。$(br2)$(bold)頑丈$() 使用回数が1回増える。$(br)$(bold)付与$() 攻撃者に罰を与える。"
+    },
+    {
+      "type": "enchanted:spinning_wheel_recipe",
+      "recipe": "enchanted:spinning/voodoo_protection_poppet"
+    }
+  ],
+  "read_by_default": true,
+  "priority": false,
+  "flag": "mod:prominence_disabled_content"
+}

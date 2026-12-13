@@ -1,0 +1,37 @@
+{
+  "name": "水の呪文",
+  "icon": "archon:freeze_tome",
+  "category": "archon:spells",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "水の呪文は、海底遺跡や釣りで見つかる。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "アクアシールド",
+      "text": "使用者に耐性4を10秒間（呪文威力1ごとに＋2秒）付与する。$(li)マナ消費：50"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "フリーズ",
+      "text": "雪の塊を撃ち出し、対象を凍らせて鈍化させる。$(li)マナ消費：10"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "メンド",
+      "text": "使用者の体力をハート4個分（呪文威力が高いほど増加）回復し、すべての悪い効果を解除する。$(li)マナ消費：40"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "オーバーキャスト",
+      "text": "使用者が天候を雨にできる。$(li)マナ消費：90"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "バブルビーム",
+      "text": "ダメージを与え、時間とともに浮き上がる泡を放つ。$(li)マナ消費：10"
+    }
+  ]
+}

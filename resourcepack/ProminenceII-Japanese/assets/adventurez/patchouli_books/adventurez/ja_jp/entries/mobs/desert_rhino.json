@@ -1,0 +1,17 @@
+{
+  "name": "デザートサイ",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "デザートサイは砂漠や砂漠の井戸の近くにいる。攻撃的で、あなたに向かって走り、角で突いてくるぞ！"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:desert_rhino",
+      "scale": 0.6
+    }
+  ]
+}

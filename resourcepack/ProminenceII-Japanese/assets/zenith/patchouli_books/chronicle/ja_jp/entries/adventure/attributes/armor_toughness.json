@@ -1,0 +1,17 @@
+{
+  "name": "防具強度",
+  "icon": "minecraft:netherite_chestplate",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)防具強度$()は、受ける防具軽減の効果を弱めるステータスだ。$(p)通常は防具アイテムや盾が提供する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "防具強度1ポイントごとに、防具貫通と防具粉砕の効果が2%低下する（最大60%）。$(p)この機能は.zenith.固有のものだ。バニラのMinecraftでは、防具強度はダメージ軽減に寄与する。"
+    }
+  ]
+}

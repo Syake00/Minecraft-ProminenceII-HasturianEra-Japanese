@@ -1,0 +1,16 @@
+{
+  "name": "マナの基本",
+  "icon": "minecraft:lapis_lazuli",
+  "category": "archon:mana",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "画面左下にカウンターがあることに、すでに気づいているかもしれない。それがあなたのマナと最大マナを表している。マナはすべての生物を巡っており、プレイヤーはさまざまな用途に使える。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "マナは基本速度の$(#2895CB)毎秒1マナ$()で自然に生成される。マナの回復速度と最大マナは、$(l:archon:mana/scrolls)スクロール$()などのアイテムで強化できる。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "ネクロマンサー",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "闇のネクロマンサーはネザー要塞を住処にした。闇の魔術の使い方を身につけ、敵から身を守るためにウィザーパペットを召喚する"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:necromancer",
+      "offset": 0.2
+    },
+    {
+      "type": "text",
+      "title": "ウィザーパペット",
+      "text": "ウィザーパペットは親玉に操られ、敵に衰弱効果を与える。親玉を倒せば、その意志を砕ける"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:wither_puppet",
+      "scale": 1.1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "呪文の書",
+  "icon": "minecraft:book",
+  "category": "archon:spells",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "呪文の書は、呪文を習得するための知識が記された特別な本だ。呪文を習得するには、その書を使用するだけでよい。習得できる呪文の数に制限はないが、$(l:archon:spells/wands)杖$()の属性と一致する呪文しか唱えられない。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "呪文の書は、経典台でクラフトするか、さまざまな構造物で見つかる。経典台には、3つの材料、ラピスラズリ、そして呪文を書き込むための本が必要だ。レシピはREIなどのMODで確認できる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:scripture_table"
+    }
+  ]
+}

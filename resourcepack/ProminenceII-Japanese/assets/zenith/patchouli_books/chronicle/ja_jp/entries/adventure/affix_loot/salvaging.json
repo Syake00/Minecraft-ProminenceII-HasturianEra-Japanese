@@ -1,0 +1,44 @@
+{
+  "name": "分解",
+  "icon": "zenith:salvaging_table",
+  "category": "zenith:adventure/affix_loot",
+  "flag": "zenith:adventure",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:salvaging_table",
+      "text": "$(9)分解台$()は、アフィックスアイテムを対応する$(9)レアリティ素材$()に分解するために使う。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:common_material",
+      "link_recipe": true,
+      "text": "正体不明の金属でできた、奇妙な形の欠片。$(p)この素材はコモンのアイテムを分解すると得られる。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:uncommon_material",
+      "link_recipe": true,
+      "text": "数えきれない歳月ですり減った、驚くほど丈夫な布。破れ目は一つもない。$(p)アンコモンのアイテムを分解すると見つかる。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:rare_material",
+      "link_recipe": true,
+      "text": "かつて存在した最も明るい結晶の一片。欠片にすぎないが、強大な魔力を秘めている。$(p)レアのアイテムを分解して入手できる。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:epic_material",
+      "link_recipe": true,
+      "text": "奥義の魔法があらゆる生命を歪める魔法の領域の砂粒。$(p)エピックのアイテムを分解すると、この姿になる。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:mythic_material",
+      "link_recipe": true,
+      "text": "浄化された神のごときエネルギーの真珠。内に封じられた計り知れない力のため、かなり不安定だ。$(p)この並外れた創造物は、神話級のアイテムを分解することでのみ入手できる。"
+    }
+  ]
+}

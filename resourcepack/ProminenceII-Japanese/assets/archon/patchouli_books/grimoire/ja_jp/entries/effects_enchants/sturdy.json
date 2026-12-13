@@ -1,0 +1,12 @@
+{
+  "name": "頑強",
+  "icon": "archon:textures/mob_effect/sturdy.png",
+  "category": "archon:effects_enchants",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "頑強のステータス効果は、ほとんどの飛び道具を使用者の体で弾き返す。$(l:archon:weapons/earth#terranean)テラニアンの斧$()を使うか、コマンドで付与できる。"
+    }
+  ]
+}

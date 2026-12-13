@@ -1,0 +1,17 @@
+{
+  "name": "エンダーウォートホッグ",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "エンダーウォートホッグはエンドディメンションに現れ、あなたを虚空へ突き落とそうとする"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:enderwarthog",
+      "scale": 0.6
+    }
+  ]
+}

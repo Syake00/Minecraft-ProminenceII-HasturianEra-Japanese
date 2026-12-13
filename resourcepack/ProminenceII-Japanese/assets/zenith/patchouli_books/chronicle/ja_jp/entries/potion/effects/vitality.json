@@ -1,0 +1,17 @@
+{
+  "name": "弾ける活力",
+  "icon": "zenith_attributes:textures/mob_effect/vitality.png",
+  "category": "zenith:potion/effects",
+  "flag": "zenith:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)弾ける活力$()のポーションは良い効果を持つ。$(p)効果中は、受ける回復量がすべて増加する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "回復量の増加は1レベルにつき20%。"
+    }
+  ]
+}

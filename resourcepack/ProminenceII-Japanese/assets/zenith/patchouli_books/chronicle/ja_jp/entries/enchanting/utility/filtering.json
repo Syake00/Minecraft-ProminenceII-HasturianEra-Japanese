@@ -1,0 +1,27 @@
+{
+  "name": "エンチャントのフィルタリング",
+  "icon": "zenith:filtering_shelf",
+  "category": "zenith:enchanting/utility",
+  "flag": "zenith:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "エンチャントの過程で、特定のエンチャントを完全に避けたいことがある。$(p)$(9)水のろ過のシーシェルフ$()を使えば、まさにそれができる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:filtering_shelf",
+      "title": "水のろ過",
+      "text": "この棚には、単一エンチャントの本を最大6冊まで入れることができ、それらのエンチャントが出現しなくなる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "使うには、除外したいエンチャントの単一エンチャント本を入れるだけだ。$(p)そのエンチャントはエンチャントテーブルで選ばれなくなる。$(p)また、入れた本の数に応じて、この棚は$(eterna)と$(arcana)を得る。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "注意：本は、彫り込まれた本棚と同じ要領で入れられる。また、この棚は機能するために有効な本棚スロットにある必要がある。$(p)ブラックリストに入れたエンチャントは$(l:zenith:enchanting/table/info)エンチャント情報画面$()に反映される。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "抹消",
+  "icon": "minecraft:enchanted_book",
+  "category": "zenith:enchanting/enchantments",
+  "flag": "zenith:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:zenith:enchanting/anvil/obliteration)抹消$()を参照。"
+    }
+  ]
+}

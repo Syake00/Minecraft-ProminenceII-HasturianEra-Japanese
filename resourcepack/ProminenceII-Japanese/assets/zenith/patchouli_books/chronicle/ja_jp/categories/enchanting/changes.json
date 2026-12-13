@@ -1,0 +1,7 @@
+{
+  "name": "バニラの変更点",
+  "description": "この項目では、新たにエンチャント可能になったアイテムと、仕様面の変更を扱う。$(p)細かなコンテンツの変更があれば、ここに記載される。",
+  "icon": "minecraft:trident",
+  "flag": "zenith:enchanting",
+  "parent": "zenith:enchanting/enchanting"
+}

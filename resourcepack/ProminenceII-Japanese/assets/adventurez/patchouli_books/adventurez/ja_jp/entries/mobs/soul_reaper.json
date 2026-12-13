@@ -1,0 +1,16 @@
+{
+  "name": "ソウルリーパー",
+  "icon": "adventurez:blackstone_golem_heart",
+  "category": "adventurez:mob_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "ソウルリーパーは、これまで見たどのウィザースケルトンよりも危険だ。ウィザーの矢を放ち、ネザライトの剣で真っ二つに斬り裂く、あらゆる事態に備えた存在だ。素早く移動するため、普段はナイトメアに乗っており、ソウルサンドの谷で見つかる"
+    },
+    {
+      "type": "entity",
+      "name": "ショーケース",
+      "entity": "adventurez:soul_reaper"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "蒸気機械",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:bronze_furnace",
+  "pages": [
+    {
+      "type": "text",
+      "text": "いよいよ青銅の機械を作る時だ。ボイラーは蒸気を自動で生成し、隣接する機械へ1ティックあたり最大8ミリバケツ送り込む。$(br2)青銅の機械は最大2 EU/tまでのレシピしか処理できない。つまり、レシピは1ティックあたり2エネルギーユニットを消費する。蒸気1ミリバケツ=1 EUなので、最大温度のボイラーは4台の機械を同時に動かせる！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/bronze/compressor_asbl",
+      "text": "圧縮機はインゴットを1:1の比率で板材にする。二重インゴット1つから板材2枚を作ることもできる。おそらく最初に作りたくなる機械だろう！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/bronze/mixer_asbl",
+      "text": "混合機は粉を混ぜ合わせ、青銅、耐火粘土、そして後に未加工の鋼の粉をより良い比率で作れる。丸石や粘土も作成できる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/bronze/macerator_asbl",
+      "text": "粉砕機は、砕いた粉や粗鉱石3個を粉4.5個に変える。鉱石1.5倍化万歳！あらゆる素材を粉にして、リサイクルすることもできる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/bronze/cutting_machine_asbl",
+      "text": "切断機を使うと、ボルト、歯車、リング、ロッドをより良い比率で作れる。使うたびに少量の潤滑剤を消費する。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/bronze/furnace_asbl",
+      "text": "かまどは……まあ、かまどだ。通常のかまどと同じ遅さだが、蒸気は非常に効率が良いため、燃料は10分の1で済む。"
+    },
+    {
+      "type": "text",
+      "text": "蒸気機械は、アイテム、蒸気、その他の液体を問わず、どの面からでも入力を受け付ける。$(br2)インターフェースの錠前アイコンをクリックすると、スロットをロックできる。ロックされたスロットは1種類のアイテムまたは液体しか受け付けない。$(br2)すべての機械には出力面があり、インターフェースから自動出力を有効にできる。もちろん、ホッパーやパイプなどのオートメーションは、どの面からでも出力アイテムを取り出せる。スクロールで、スロットの最大アイテム数を減らすこともできる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:tools/wrench",
+      "text": "レンチを使えば、右クリックで機械を回転できる。スニーク中にシフトクリックすると、出力面を回転できる。$(br2)レンチで機械を壊してもドロップしない点に注意。その場合はツルハシを使おう！"
+    }
+  ],
+  "sortnum": 3
+}

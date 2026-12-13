@@ -1,0 +1,27 @@
+{
+  "name": "古代のスクロール",
+  "icon": "archon:capacity_scroll",
+  "category": "archon:mana",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "古代のスクロールは、使用するとプレイヤーに特定のマナ強化をもたらす特別なアイテムだ。自分に紐づけられるスクロールは同時に$(#2895CB)1つ$()だけなので、慎重に選ぼう！"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:capacity_scroll",
+      "text": "キャパシティのスクロールは、$(l:archon:world/wizard)ウィザード$()の村人との取引か、$(l:archon:world/spires)尖塔$()で入手でき、プレイヤーの$(#2895CB)最大マナを200（設定変更可）$()に増やす。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:accelerate_scroll",
+      "text": "アクセラレートのスクロールは、$(l:archon:world/wizard)ウィザード$()の村人との取引か、$(l:archon:world/spires)尖塔$()で入手でき、プレイヤーのマナ回復を大幅に速める（設定変更可）$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:removal_scroll",
+      "text": "除去のスクロールは、$(l:archon:world/wizard)ウィザード$()の村人との取引か、$(l:archon:world/spires)尖塔$()で入手できる。使用すると、現在適用されているスクロールをプレイヤーから取り除く。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "破砕",
+  "icon": "zenith_attributes:textures/mob_effect/sundering.png",
+  "category": "zenith:potion/effects",
+  "flag": "zenith:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)破砕$()のポーションは悪い効果を持つ。$(p)効果中は、受けるダメージがすべて1レベルにつき20%増加する。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "これは耐性への直接的な対抗手段で、耐性とは加算で打ち消し合う。$(p)破砕IIと耐性IIの両方がかかっていれば、受けるダメージは通常どおりになる。"
+    }
+  ]
+}

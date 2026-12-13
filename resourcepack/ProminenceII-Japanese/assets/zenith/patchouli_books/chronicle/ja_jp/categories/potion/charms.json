@@ -1,0 +1,8 @@
+{
+  "name": "ポーションチャーム",
+  "parent": "zenith:potion/potion",
+  "description": "この項目では、$(9)ポーションチャーム$()とそのあらゆる用途や特徴を解説する。$(p)ほかのモジュールが無効だったり、一部のMODが導入されていなかったりすると、この項目は少し寂しくなるかもしれない。",
+  "icon": "zenith:potion_charm",
+  "flag": "zenith:potion",
+  "sortnum": 1
+}

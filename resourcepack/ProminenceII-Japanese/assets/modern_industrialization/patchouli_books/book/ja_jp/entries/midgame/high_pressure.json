@@ -1,0 +1,33 @@
+{
+  "name": "高圧！",
+  "category": "modern_industrialization:midgame",
+  "icon": "modern_industrialization:pressurizer",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/pressurizer_asbl",
+      "text": "加圧機はチタン製の新しいマルチブロックで、水を高圧（HP）水に、蒸気をHP蒸気に変換でき、その逆もできる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/high_pressure_large_steam_boiler_asbl",
+      "text": "HP水が手に入ったら、高圧大型蒸気ボイラーでHP蒸気を生産できる。$(br2)HP蒸気1ミリバケツは通常の蒸気8 mbに相当する。つまり8 EUだ。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/large_steam_turbine_asbl",
+      "text": "大型蒸気タービンは、通常の蒸気（1 mb = 1 EU）とHP蒸気（1 mb = 8 EU）の両方を受け付けてEUに変換し、最大16384 EU/tを発電する！$(l)ただし、通常の水もHP水も返してくれない。$()"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/heat_exchanger_asbl",
+      "text": "水を加圧してHP水にするには大量のエネルギーがかかるが、タービンはそれを返してくれないことを忘れずに！熱交換器を使えば、HP水を回収して再利用できる。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/hv_steam_turbine_asbl",
+      "text": "小規模な設備なら、HV蒸気タービンを使う手もある。他のHV発電機と同様に、512 EU/tを生産する。こちらは通常の蒸気しか受け付けない。"
+    }
+  ],
+  "sortnum": 202
+}

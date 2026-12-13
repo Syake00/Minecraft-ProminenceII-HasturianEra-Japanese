@@ -1,0 +1,12 @@
+{
+  "name": "生地",
+  "icon": "croptopia:dough",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:dough",
+      "text": "生地のレシピ。"
+    }
+  ]
+}

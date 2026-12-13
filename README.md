@@ -12,12 +12,13 @@ CurseForge の Modpack **Prominence™ II: Hasturian Era v4.1.12**（Minecraft 1
 | パス | 内容 |
 |---|---|
 | `dist/ProminenceII-Japanese.zip` | 日本語化リソースパック（ビルド済み）。全MODの不足している `ja_jp` を補完 |
-| `resourcepack/ProminenceII-Japanese/` | 上記リソースパックのソース（`assets/<modid>/lang/ja_jp.json`） |
+| `resourcepack/ProminenceII-Japanese/` | 上記リソースパックのソース（`assets/<modid>/lang/ja_jp.json`、`assets/<modid>/patchouli_books/<book>/ja_jp/`） |
 | `overrides/config/ftbquests/` | 日本語化済みクエストブック（FTB Quests）。`config/config/ftbquests` も同内容 |
 | `overrides/config/fancymenu/` | タイトル画面・ESCメニュー・ようこそ画面・ロード画面ヒント等の日本語化 |
 | `overrides/config/starterkit/` | スターターキットの説明文 |
 | `overrides/config/memorysettings.json` ほか | メモリ不足警告・バージョン不一致メッセージ |
 | `tools/` | 抽出・ビルドに使ったスクリプト（再ビルド・更新用） |
+| `docs/glossary.md` | 翻訳ガイドと用語集（訳語・文体・書式コードのルール） |
 
 ### 翻訳範囲
 - **MOD の言語ファイル**：パックに含まれる 667 ファイル（MOD・リソースパック・データパック、jar 内同梱 MOD も含む）を解析し、
@@ -26,6 +27,8 @@ CurseForge の Modpack **Prominence™ II: Hasturian Era v4.1.12**（Minecraft 1
   - 残りは用語集に基づいて新規翻訳。Prominent（パック専用MOD）の伝承・NPC台詞・アーティファクト武器・タレント等は特に口調と世界観を重視。
   - Chipped の装飾ブロック約 7,000 種は「素材名（装飾の種類）」形式で統一。
   - パック側リソースパックが英語を書き換えている箇所（スキル→タレント 等）は、書き換え後の英文に合わせて再翻訳。
+- **手引き書（Patchouli）**：Zenith（年代記）、Modern Industrialization、Enchanted: Witchcraft、Ad Astra（Astrodux）、Archon（グリモワール）、
+  AdventureZ、Mythic Mounts、Croptopia、BetterEnd の各ガイドブック本文（約2.9万語）を日本語化。Botania・Mine Cells の手引き書は言語キー方式のため言語ファイル側で対応。
 - **クエスト**：全32章・約3,400行。英語／スペイン語併記のページは英語ページを日本語に置き換え（`&8日本語`）、スペイン語ページは残しています。
 - **UI**：FancyMenu で作られたメニュー、ヒント（Did you know?）、キャラクター作成画面、チュートリアル武器選択など。
 

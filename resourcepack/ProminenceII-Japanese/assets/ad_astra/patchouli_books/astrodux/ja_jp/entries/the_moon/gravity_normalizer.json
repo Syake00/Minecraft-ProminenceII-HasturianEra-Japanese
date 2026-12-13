@@ -1,0 +1,19 @@
+{
+  "name": "重力制御機",
+  "icon": "ad_astra:gravity_normalizer",
+  "sortnum": 3,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "重力制御機",
+      "item": "ad_astra:gravity_normalizer",
+      "text": "重力制御機を使えば、酸素分配機と同様に、密閉された空間に人工重力を作り出せる。スライダーで目標重力を0Gから2Gまで設定可能だ。重力制御機は動作にかなりの電力を消費するので、必要のない構造物では使用を避けよう。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "重力制御機のレシピ",
+      "recipe": "ad_astra:gravity_normalizer"
+    }
+  ]
+}

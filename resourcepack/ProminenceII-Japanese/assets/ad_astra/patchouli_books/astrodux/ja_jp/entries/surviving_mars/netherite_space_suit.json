@@ -1,0 +1,24 @@
+{
+  "name": "ネザライトの宇宙服",
+  "icon": "ad_astra:netherite_space_helmet",
+  "sortnum": 7,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "ネザライトの宇宙服",
+      "item": "ad_astra:netherite_space_helmet",
+      "text": "ネザライトの宇宙服は通常の宇宙服の強化版で、恒久的な火炎耐性、高い防御力、そして金星と水星で生き延びる能力を備える。これらの惑星へ向かう前に、必ずネザライトの宇宙服の防具をクラフトしよう。さもなければ焼け死ぬことになる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:netherite_space_helmet",
+      "recipe2": "ad_astra:netherite_space_suit"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:netherite_space_pants",
+      "recipe2": "ad_astra:netherite_space_boots"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "コーヒー",
+  "icon": "croptopia:coffee",
+  "category": "croptopia:drinks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:coffee",
+      "text": "コーヒーのレシピ。"
+    }
+  ]
+}

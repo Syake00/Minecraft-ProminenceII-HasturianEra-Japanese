@@ -1,0 +1,17 @@
+{
+  "name": "タール",
+  "icon": "archon:terranite_stone",
+  "category": "archon:bosses",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "タールは大地のボスで、5体の中で最も弱い。倒すとテラナイトの石をドロップする。召喚に必要なアイテムは次のページにある。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "archon:tar",
+      "text": "深層岩、アースエッセンス2個、エメラルド"
+    }
+  ]
+}

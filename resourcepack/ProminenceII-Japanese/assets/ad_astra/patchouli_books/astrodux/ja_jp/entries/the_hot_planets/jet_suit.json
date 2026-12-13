@@ -1,0 +1,28 @@
+{
+  "name": "ジェットスーツ",
+  "icon": "ad_astra:jet_suit_helmet",
+  "sortnum": 0,
+  "category": "ad_astra:the_hot_planets",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "ジェットスーツ",
+      "item": "ad_astra:jet_suit_helmet",
+      "text": "ジェットスーツはネザライト製宇宙服の強化版で、防御力と酸素貯蔵量が増え、飛行もできる。製作費は高いが、高速で飛び回れるため移動がぐっと楽になる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "飛行モードは2種類ある。上昇（$(k:jump)）と加速（$(k:jump) + $(k:sprint)）だ。上昇では真上へ飛び上がり、加速では花火で推進し続けるエリトラのように飛べる。ジェットスーツはエネルギーで動くため、飛ぶには充電が必要になる。充電するには、ジェットスーツを持ってエナジャイザーを右クリックしよう。スーツの飛行の切り替えは（$(k:ad_astra.toggle_suit_flight)）で行える。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:jet_suit_helmet",
+      "recipe2": "ad_astra:jet_suit"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:jet_suit_pants",
+      "recipe2": "ad_astra:jet_suit_boots"
+    }
+  ]
+}

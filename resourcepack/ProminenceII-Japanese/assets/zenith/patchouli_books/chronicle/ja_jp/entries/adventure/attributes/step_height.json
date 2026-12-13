@@ -1,0 +1,13 @@
+{
+  "name": "段差の高さ",
+  "icon": "minecraft:iron_boots",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)段差の高さ$()は、ブロックを自動で登れる高さを変える。$(p)ブーツにのみ付いている。"
+    }
+  ]
+}

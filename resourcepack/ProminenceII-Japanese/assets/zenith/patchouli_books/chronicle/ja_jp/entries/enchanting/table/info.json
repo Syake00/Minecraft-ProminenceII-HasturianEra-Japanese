@@ -1,0 +1,64 @@
+{
+  "name": "情報メニュー",
+  "icon": "zenith:textures/gui/book/question_mark.png",
+  "category": "zenith:enchanting/table",
+  "flag": "zenith:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "エンチャントテーブルには、利用可能なエンチャントを確認できる便利な画面がある。$(p)開くには、エンチャントテーブルにアイテムを置き、右上のクエスチョンマークをクリックしよう。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "この章では、この画面の概要と使い方を解説する。$(p)画面を完全に理解すれば、エンチャントで迷うことはもうないだろう。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "スロットセレクター",
+      "images": [
+        "zenith:textures/gui/book/slot_selector.png"
+      ],
+      "text": "調べたいエンチャントスロットを選択できる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "現在選択中のスロットはハイライト表示され、使用できないスロットはグレーアウトされる。$(p)スロットにカーソルを合わせると、レベル、$(4)最小パワー$()、$(9)最大パワー$()が表示される。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "エンチャント一覧ウィンドウ",
+      "images": [
+        "zenith:textures/gui/book/enchantments_window.png"
+      ],
+      "text": "利用可能なエンチャントが表示される。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "現在のアイテムと選択中のパワーレベルに応じて、付与可能なエンチャントが決まる。$(p)このウィンドウには、各エンチャントのレベル、レア度、選ばれる確率が表示される。$(p)また、互いに排他的なエンチャントも確認できる。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "パワースライダー",
+      "images": [
+        "zenith:textures/gui/book/power_slider.png"
+      ],
+      "text": "シミュレーション上のパワーレベルを変更できる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "スロットを選択すると、パワースライダーは自動的にパワー範囲のちょうど中央のレベルに設定される。$(p)スライダーは、そのスロットの$(4)最小パワー$()から$(9)最大パワー$()までの範囲でのみ動かせる。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "レア度の重み",
+      "images": [
+        "zenith:textures/gui/book/weights.png"
+      ],
+      "text": "各レア度の重みが表示される。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "すべてのエンチャントにはレア度があり、各レア度には重みが設定されている。$(p)エンチャントが選ばれる確率は、そのエンチャントの重みを、利用可能な全エンチャントの重みの合計で割った値になる。$(p)$(arcana)はレア度の重みを変化させる。"
+    }
+  ]
+}

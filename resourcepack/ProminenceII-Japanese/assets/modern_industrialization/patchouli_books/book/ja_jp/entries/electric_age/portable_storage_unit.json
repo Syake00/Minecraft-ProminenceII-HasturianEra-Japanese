@@ -1,0 +1,17 @@
+{
+  "name": "ポータブルストレージユニット",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:portable_storage_unit",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/battery/portable_storage_unit_asbl",
+      "text": "ポータブルストレージユニット（PSU）は、インベントリ内でエネルギーを持ち運ぶために作れる。任意のストレージユニットを右クリックすると、充電・放電できる。"
+    },
+    {
+      "type": "text",
+      "text": "デフォルトでは、エネルギー貯蔵容量はない。容量を追加するには、PSUをバッテリーで右クリックするか、バッテリーをPSUで右クリックして、バッテリーを詰める必要がある。バッテリーのレベルが高いほど、追加される容量も大きい。空のスロットを右クリックするとバッテリーを取り戻せるが、余剰エネルギーは失われる。"
+    }
+  ],
+  "sortnum": 112
+}

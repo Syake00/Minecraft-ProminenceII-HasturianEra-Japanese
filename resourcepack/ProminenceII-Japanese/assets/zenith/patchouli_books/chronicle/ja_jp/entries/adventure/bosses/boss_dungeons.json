@@ -1,0 +1,17 @@
+{
+  "name": "ボスダンジョン",
+  "icon": "minecraft:spawner",
+  "category": "zenith:adventure/bosses",
+  "flag": "zenith:adventure",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "大地の古の洞窟の奥深くには、アフィックスの計り知れない力を宿した隠された建造物がある。その力が自由に手に入るならうれしい驚きだが、あいにくボスによって守られている。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "地下には、ボスダンジョンと呼ばれる建造物がいくつかの種類で存在する。各ダンジョンにはボススポナーと数個の戦利品チェストがある。スポナーは近づくと作動し、中に封じられたボスを解き放つ。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "ノード",
+  "icon": "archon:end_node",
+  "category": "archon:world",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:earth_node",
+      "text": "アースノードの鉱脈は、オーバーワールドの高度-64から0の間の地下に生成される（設定変更可）。アースエッセンスを1つ落とす。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:water_node",
+      "text": "ウォーターノードの鉱脈は、海バイオームの高度40から27の間の地下に生成される（設定変更可）。ウォーターエッセンスを1つ落とす。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:fire_node",
+      "text": "ファイアノードの鉱脈は、ネザーの高度10から117の間に生成される（設定変更可）。ファイアエッセンスを1つ落とす。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:end_node",
+      "text": "エンドノードの鉱脈は、エンド各地のエンド島の内部のどこにでも生成される。エンドエッセンスを1つ落とす。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:sky_node",
+      "text": "スカイノードの鉱脈は、オーバーワールドの小さな雲の中に生成される。雲は高度192から196の間に生成され、少量の鉄も含む。スカイエッセンスを1つ落とす。設定で雲の生成が無効になっている場合、スカイノードの鉱脈は山岳バイオームの高度128から192の間に生成される。"
+    }
+  ]
+}

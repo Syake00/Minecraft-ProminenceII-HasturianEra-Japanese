@@ -1,0 +1,19 @@
+{
+  "name": "火星",
+  "icon": "ad_astra:/textures/environment/mars.png",
+  "sortnum": 8,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "火星",
+      "text": "月を探索し、デシュを扱えるようになったなら、さらに先、赤い惑星へ向かいたくなるだろう。火星へ行けるティア2のロケットの製作は、ティア1のロケットとほぼ同じだが、スチールの代わりにデシュの素材を使う。パーツを作り、NASAワークベンチでロケットを組み立て、燃料を入れれば、いざ火星へ！"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "オストラム",
+      "item": "ad_astra:ostrum_ingot",
+      "text": "オストラムは、赤い惑星で次に探し求める素材だ。より強力な宇宙用防具や、並外れた機械の製作に使われるほか、極度の高温に耐えるロケットの建造にも使い、灼熱の惑星へ旅できるようになる。"
+    }
+  ]
+}

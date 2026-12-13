@@ -1,0 +1,26 @@
+{
+  "name": "石油精製",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:diesel_bucket",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:oil/oil_drilling_rig_asbl",
+      "text": "石油掘削リグは、液体パイプを使って岩盤の下にある原油を掘り当てる巨大なマルチブロックだ。要するに、石油の採石場である。石油精製では、大量の副産物とエネルギーが手に入る！"
+    },
+    {
+      "type": "text",
+      "text": "このマルチブロックの構造は、鋼の機械ケーシング、鋼のパイプ機械ケーシング、チェーンで構成される。コントローラーを設置してレンチを持てば確認できる。ハッチは鋼の機械ケーシングで置き換えられるが、少なくともアイテム入力、液体出力、エネルギー入力のハッチは必ず用意しよう！$(br2)原油は様々な燃料に精製でき、より効率的なゴムシートの生産にも使える。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:electric_age/machine/mv_diesel_generator_asbl",
+      "text": "様々な燃料をディーゼル発電機で燃やせる。各燃料が何EUを生み出すかはREIで確認できる。ディーゼル発電機は最大256 EU/tを生産し、MVケーブルにしか接続しない。"
+    },
+    {
+      "type": "text",
+      "text": "ディーゼル発電機は必要なときだけ燃料を使うが、常にエネルギーを供給し続けたいなら、大型蒸気ボイラーにアイテムではなく液体燃料を入れる手もある。$(br2)完全に加熱された大型蒸気ボイラーは、同じ量の燃料でディーゼル発電機のおよそ2倍のエネルギーを生み出す。"
+    }
+  ],
+  "sortnum": 109
+}

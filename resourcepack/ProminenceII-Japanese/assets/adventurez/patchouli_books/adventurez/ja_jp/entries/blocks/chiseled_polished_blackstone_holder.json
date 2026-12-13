@@ -1,0 +1,19 @@
+{
+  "name": "装飾入り磨かれたブラックストーンの台座",
+  "icon": "adventurez:chiseled_polished_blackstone_holder",
+  "category": "adventurez:block_category",
+  "pages": [
+    {
+      "type": "spotlight",
+      "title": "装飾入り磨かれたブラックストーンの台座",
+      "item": "adventurez:chiseled_polished_blackstone_holder",
+      "link_recipe": true,
+      "text": "金のブラックストーンの欠片を保持する力を秘めている。ブラックストーン・ゴーレムの召喚に必須。"
+    },
+    {
+      "type": "stonecutting",
+      "title": "石切り",
+      "recipe": "adventurez:chiseled_polished_blackstone_holder"
+    }
+  ]
+}

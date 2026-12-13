@@ -1,0 +1,17 @@
+{
+  "name": "燃焼チャージ",
+  "icon": "archon:combustion_charge",
+  "category": "archon:misc",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "archon:combustion_charge",
+      "text": "燃焼チャージは、床や壁の7x7の範囲を掘り抜き、ドロップ品をその場に残す。素早い大規模採掘に便利だ。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "archon:combustion_charge"
+    }
+  ]
+}

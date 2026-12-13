@@ -1,0 +1,19 @@
+{
+  "name": "ポペットの棚",
+  "icon": "enchanted:poppet_shelf",
+  "category": "enchanted:creating_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ポペットの棚を使えば、魔女は自分のインベントリにポペットを持ち続けなくても使用できる。ディメンションをまたいで機能し、極めて強力になりうる。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:poppet_shelf"
+    }
+  ],
+  "read_by_default": false,
+  "priority": false,
+  "sortnum": -1,
+  "flag": "mod:prominence_disabled_content"
+}

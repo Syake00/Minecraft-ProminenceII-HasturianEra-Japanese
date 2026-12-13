@@ -1,0 +1,17 @@
+{
+  "name": "ミニボス",
+  "icon": "minecraft:skeleton_skull",
+  "category": "zenith:adventure/bosses",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ワールドのあちこちで、名前付きや強化されたモブを見かけることがあるかもしれない。$(p)それはおそらく$(9)アポティックのミニボス$()だ。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "これらのモブは、通常の個体の代わりにランダムに出現する。$(p)警戒を怠らないように。"
+    }
+  ]
+}

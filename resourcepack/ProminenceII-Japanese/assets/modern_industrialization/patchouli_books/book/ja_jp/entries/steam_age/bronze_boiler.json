@@ -1,0 +1,27 @@
+{
+  "name": "熱湯",
+  "category": "modern_industrialization:steam_age",
+  "icon": "modern_industrialization:bronze_boiler",
+  "pages": [
+    {
+      "type": "text",
+      "text": "蒸気機械が動くには蒸気が必要で、それを供給するのがボイラーだ。$(br2)ボイラーは燃料をゆっくり消費して加熱され、十分に熱くなると蒸気を生み出し始める。"
+    },
+    {
+      "type": "smelting",
+      "recipe": "modern_industrialization:vanilla_recipes/steam_bucket",
+      "text": "水入りバケツを精錬して、蒸気入りバケツにすることもできる。ボイラーを作る前に、最初の$(l:modern_industrialization:steam_age/steam_machines)青銅の圧縮機$()を作っておけば、板材を大幅に節約できる！$(br2)ボイラー本体については、次のページへ……"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:steam_age/bronze/boiler_asbl",
+      "text": "今は高価に見えるかもしれないが、鍛冶ハンマーを使えば鉱石を3倍にできることを忘れずに。最初の2台の機械が手に入れば、必要コストは半分以下になる！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:materials/fire_clay_dust",
+      "text": "耐火粘土レンガを作るには、耐火粘土の粉を焼く必要があり、その粉を作るにはレンガの粉が必要になる。レンガの粉は、レンガを鍛冶ハンマーに入れて作ろう。蒸気機械やハンマーを使うと、加工効率が上がる。"
+    }
+  ],
+  "sortnum": 2
+}

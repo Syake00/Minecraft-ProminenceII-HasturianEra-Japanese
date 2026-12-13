@@ -1,0 +1,20 @@
+{
+  "name": "尖塔",
+  "icon": "minecraft:deepslate_bricks",
+  "category": "archon:world",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "尖塔は、森林や山岳バイオームの高所に生成される。この構造物には、$(l:archon:mana/scrolls)スクロール$()、グリステルのインゴット、パン、ラピスラズリなどの戦利品がある。天井から湧き出す$(l:archon:misc/mana_leech)マナリーチ$()にも出くわすだろう。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "archon:textures/gui/book/spire.png"
+      ],
+      "title": "尖塔",
+      "border": true
+    }
+  ]
+}

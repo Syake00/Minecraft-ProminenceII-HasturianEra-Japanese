@@ -1,0 +1,13 @@
+{
+  "name": "クリティカルダメージ",
+  "icon": "minecraft:netherite_axe",
+  "category": "zenith:adventure/attributes",
+  "flag": "zenith:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)クリティカルダメージ$()は、クリティカルヒットのダメージ倍率だ。$(p)ジャンプクリティカルも、通常の1.5倍ではなくこのクリティカルダメージの値を使う。$(p)武器に付いている。"
+    }
+  ]
+}

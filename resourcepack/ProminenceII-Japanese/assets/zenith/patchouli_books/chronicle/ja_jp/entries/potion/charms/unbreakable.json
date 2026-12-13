@@ -1,0 +1,17 @@
+{
+  "name": "不壊のチャーム",
+  "icon": "minecraft:enchanting_table",
+  "category": "zenith:potion/charms",
+  "flag": "&zenith:potion,zenith:enchanting",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:zenith:enchanting/table/infusion)注入エンチャント$()によって、チャームを不壊にできる。$(p)これにより、あらゆるポーション効果を無制限の持続時間で得られる。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不壊チャームの注入レシピはかなり難しい。$(p)達成するには、$(l:zenith:enchanting/table/stats)エンチャントステータス$()をしっかり理解している必要がある。"
+    }
+  ]
+}
