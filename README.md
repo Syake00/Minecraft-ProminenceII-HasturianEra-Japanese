@@ -1,10 +1,10 @@
 # Prominence™ II: Hasturian Era - 日本語化プロジェクト
 
-CurseForge の Modpack **Prominence™ II: Hasturian Era v4.1.12**（Minecraft 1.20.1 / Fabric、2026年12月10日公開）を、
+CurseForge の Modpack **Prominence™ II: Hasturian Era**（Minecraft 1.20.1 / Fabric、2026年12月10日公開）を、
 原作の文脈・雰囲気（ダークファンタジー／クトゥルフ風の伝承、キャラクターの口調、ジョーク）を保ったまま
 日本語で遊べるようにするための翻訳ファイル一式です。
 
-> 対応バージョン：**v4.1.12 専用**です。他のバージョンでも大半は機能しますが、クエストファイルは上書きするため
+> 現状、v4.1.12にのみ対応しています。他のバージョンでも大半は機能しますが、クエストファイルは上書きするため
 > バージョンが違うとクエスト内容が巻き戻る可能性があります。
 
 ## 内容
@@ -40,16 +40,17 @@ CurseForge の Modpack **Prominence™ II: Hasturian Era v4.1.12**（Minecraft 1
 ## 導入方法
 
 ### 方法A：リソースパックだけ使う（MODの日本語化のみ）
-1. `dist/ProminenceII-Japanese.zip` をインスタンスの `resourcepacks` フォルダーに入れます。
+1. [Release](https://github.com/Syake00/Minecraft-ProminenceII-HasturianEra-Japanese/releases)から`ProminenceII-Japanese.zip`をダウンロードしてください。
+1. ダウンロードしたファイルをインスタンスの `resourcepacks` フォルダーに入れます。
 2. ゲーム内の「設定 → リソースパック」で **ProminenceII-Japanese を一番上** に移動して有効化します。
 3. 「設定 → 言語」で **日本語** を選びます。
 
 ### 方法B：完全日本語化（推奨）
+1. [Release](https://github.com/Syake00/Minecraft-ProminenceII-HasturianEra-Japanese/releases)から`overrides.zip`をダウンロードしてください。
 1. インスタンスフォルダー（`mods` フォルダーがある場所）を開きます。
-2. このリポジトリの `overrides/` の中身を、インスタンスフォルダーに **上書きコピー** します。
+2. `overrides/` の中身(config)を、インスタンスフォルダーに **上書きコピー** します。
    - `overrides/config/...` → インスタンスの `config/...`
-3. `dist/ProminenceII-Japanese.zip` を `config/paxi/resourcepacks/` に入れます（Paxi により自動で常時読み込まれます）。
-   - Paxi を使わない場合は方法Aと同様に `resourcepacks` に入れて有効化してください。
+   - リソースパックは上書き時点で読み込まれますが、Paxi（`config/paxi/resourcepacks/`）を使わない場合は方法Aと同様に `resourcepacks` に入れて有効化してください。
 4. 「設定 → 言語」で **日本語** を選びます。
 
 > ⚠ クエストファイルを上書きしても進行状況（クリア状況）はワールド側に保存されているため消えません。
