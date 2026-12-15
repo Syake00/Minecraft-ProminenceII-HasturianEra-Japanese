@@ -949,7 +949,7 @@
 		}
 		{
 			dependencies: ["37525863A9E5509D"]
-			description: ["&eOnce the trade is unlocked, it will not have stock until a day passes."]
+			description: ["&eこの取引が解放されても、1日経つまで在庫は入荷しない。"]
 			hide_lock_icon: true
 			hide_until_deps_complete: true
 			id: "1B9101B42DCED261"
@@ -1042,7 +1042,7 @@
 		{
 			can_repeat: true
 			dependencies: ["37525863A9E5509D"]
-			description: ["&2Normal Eye of Enders do not work. You need specific Eyes, that can either be found, or traded for here. There is no guarantee you will get the eye you want."]
+			description: ["&2普通のエンダーアイは使えない。特定のアイが必要で、見つけるか、ここで取引して手に入れられる。欲しいアイが手に入る保証はない。"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			hide_until_deps_complete: true
@@ -1203,7 +1203,7 @@
 		}
 		{
 			dependencies: ["7D82D37287E1AE9A"]
-			description: ["&7You can feel the Shadows watching you. This place isnt made for you to stay. Something is following you. Bring light into this forsaken Place."]
+			description: ["&7影に見られているのを感じる。ここは長居するための場所ではない。何かがついてきている。この見捨てられた地に光をもたらせ。"]
 			hide_until_deps_complete: true
 			id: "7BA9CD493FB66021"
 			rewards: [{
@@ -1316,7 +1316,7 @@
 		}
 		{
 			dependencies: ["34830F8A8A4C01E3"]
-			description: ["&7Collect some Aurora Crystals. For some Classes this is a very vital Resource."]
+			description: ["&7オーロラクリスタルを集めよう。一部のクラスにとっては非常に重要な資源だ。"]
 			hide_until_deps_complete: true
 			id: "03C8A562B7B085BC"
 			rewards: [{
@@ -1334,7 +1334,7 @@
 		}
 		{
 			dependencies: ["405ECED2C34FC488"]
-			description: ["&7This is a great Place to farm Chorus Fruit. You will need Chorus to make Galena, the &5best Material to reforge Items.&r"]
+			description: ["&7ここはコーラスフルーツを集めるのに最適な場所だ。コーラスフルーツは方鉛鉱を作るのに必要で、方鉛鉱は&5アイテムをリフォージするための最高の素材だ。&r"]
 			id: "21DB9F756402FE99"
 			rewards: [{
 				id: "5710B3059F24EF5E"
@@ -1425,7 +1425,7 @@
 				"402B764F72A6E30D"
 				"103203350DABF6BB"
 			]
-			description: ["&7Kill it."]
+			description: ["&7倒せ。"]
 			hide_until_deps_complete: true
 			icon: "bosses_of_mass_destruction:obsidian_heart"
 			id: "065D169B3FC3AFC8"
@@ -1461,7 +1461,7 @@
 		}
 		{
 			dependencies: ["405ECED2C34FC488"]
-			description: ["&7No Bees or Dogs allowed."]
+			description: ["&7ハチと犬はお断り。"]
 			icon: "betterend:amber_moss"
 			id: "2D897C539190F312"
 			rewards: [{
@@ -1652,7 +1652,7 @@
 		}
 		{
 			dependencies: ["405ECED2C34FC488"]
-			description: ["&7This Region has been abandoned not too long ago, you can still see some marks in the Rock."]
+			description: ["&7この地域はそう遠くない昔に放棄された。岩にはまだいくつか痕跡が残っている。"]
 			icon: "betterend:umbralith"
 			id: "05A1A7ABDA3ACD3F"
 			rewards: [{
@@ -1694,7 +1694,7 @@
 		}
 		{
 			dependencies: ["405ECED2C34FC488"]
-			description: ["&7These Shipwrecks have similar Loot as End Cities, worth exploring for sure!"]
+			description: ["&7この難破船にはエンドシティと似た戦利品がある。探索する価値は間違いなくある！"]
 			icon: "eldritch_end:primordial_boat"
 			id: "5CCC87B841CF1BCB"
 			rewards: [{
@@ -1716,7 +1716,7 @@
 		}
 		{
 			dependencies: ["405ECED2C34FC488"]
-			description: ["&7These Villages tend to contain a ton of Ender Pearls, Smithing templates and the occasional Ingot. "]
+			description: ["&7この村には大量のエンダーパールや鍛冶型、ときにはインゴットもある。"]
 			icon: "betterend:shadow_berry_jelly"
 			id: "481A46B1A8D7DEBF"
 			rewards: [{
@@ -1778,7 +1778,7 @@
 		}
 		{
 			dependencies: ["4B1BEDBB8D2DB24C"]
-			description: ["&7So annoying, yet so useful..."]
+			description: ["&7とても厄介だが、とても役に立つ……"]
 			hide_until_deps_complete: true
 			icon: "minecraft:shulker_box"
 			id: "41922BF8A10343B3"
@@ -1830,7 +1830,7 @@
 		}
 		{
 			dependencies: ["400CF2A570FC3814"]
-			description: ["&7You did it! Not many undertake in the Restoration of this ancient Artifact. "]
+			description: ["&7やり遂げた！この古代のアーティファクトの修復に挑む者は多くない。"]
 			hide_until_deps_complete: true
 			id: "3BA590EA7252CD1F"
 			rewards: [
@@ -1858,7 +1858,7 @@
 		}
 		{
 			dependencies: ["624C916A1347DBB7"]
-			description: ["&7To open the Portal again, you will need to restore it first. Once you have restored the Portal to its old shape, find the six Pedestals around it. Place all of the Crystals on them."]
+			description: ["&7ポータルを再び開くには、まず修復しなければならない。ポータルを元の形に戻したら、その周りにある6つの台座を見つけ、すべてのクリスタルを置こう。"]
 			hide_until_deps_complete: true
 			icon: "betterend:eternal_pedestal"
 			id: "400CF2A570FC3814"
@@ -1880,7 +1880,7 @@
 		}
 		{
 			dependencies: ["422E507CE6A53B7C"]
-			description: ["&7There is a Ton of things to find in the End that can be of use. Whether its rare Ores or Trinkets, finding a End City should be your main Priority."]
+			description: ["&7エンドには役立つものがたくさん見つかる。珍しい鉱石であれトリンケットであれ、エンドシティを見つけることを最優先にすべきだ。"]
 			hide_lock_icon: true
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
@@ -1904,7 +1904,7 @@
 		}
 		{
 			dependencies: ["4A46A563FE486A35"]
-			description: ["&7These weird Logs Mesmerize you in a weird way. You want them."]
+			description: ["&7この奇妙な原木は、不思議と心を奪う。欲しくてたまらない。"]
 			hide_until_deps_complete: true
 			id: "74409F6413DCA7DC"
 			rewards: [{
@@ -1931,7 +1931,7 @@
 		}
 		{
 			dependencies: ["45E85B95F4D8B7AB"]
-			description: ["&7I'd be careful with keeping these, they reek of Sulfur."]
+			description: ["&7これを持ち続けるなら気をつけたほうがいい。硫黄の臭いがする。"]
 			hide_until_deps_complete: true
 			id: "686AF3C40B2C2830"
 			rewards: [{
@@ -1951,7 +1951,7 @@
 		}
 		{
 			dependencies: ["1C087F6048B1D89F"]
-			description: ["&7This place is just dreadful, get some of its things and don't go here again. Damn Spiders."]
+			description: ["&7ここはひたすら恐ろしい場所だ。必要なものを手に入れたら、二度と来るな。クソったれのクモどもめ。"]
 			hide_until_deps_complete: true
 			icon: "promenade:dark_amaranth_stem"
 			id: "23735EF40AE7D130"
@@ -2049,7 +2049,7 @@
 		}
 		{
 			dependencies: ["05A1A7ABDA3ACD3F"]
-			description: ["&7Collect some Umbralith as a keepsake and possible scientific Usage. Where have these Pigs gone?"]
+			description: ["&7記念品として、そして科学的な用途もあるかもしれないので、アンブラリスを集めよう。あの豚たちはどこへ行ったのだろう？"]
 			hide_until_deps_complete: true
 			id: "642B50C17F82E65F"
 			rewards: [{
@@ -2069,7 +2069,7 @@
 		}
 		{
 			dependencies: ["46EDABE48D816A5B"]
-			description: ["&7Not really made for Popcorn, not like you wanna glow, right?"]
+			description: ["&7ポップコーン向きではない。光りたくはないだろう？"]
 			hide_until_deps_complete: true
 			id: "4760AE66CBC29443"
 			rewards: [{
@@ -2194,7 +2194,7 @@
 		}
 		{
 			dependencies: ["52B8FFA8E721BE05"]
-			description: ["&7Kill this wretched Abomination before it becomes any trouble to you."]
+			description: ["&7この忌まわしき化け物が厄介事を起こす前に始末しろ。"]
 			hide_until_deps_complete: true
 			icon: {
 				Count: 1
@@ -2379,7 +2379,7 @@
 		}
 		{
 			dependencies: ["5CCC87B841CF1BCB"]
-			description: ["&7These can come in handy, not just for building but also if you wanna do Tech. Its best if you collect some and keep them."]
+			description: ["&7建築だけでなく、テック系をやるなら役に立つこともある。いくつか集めて取っておくのが一番だ。"]
 			hide_until_deps_complete: true
 			id: "0DF7D1A42CF5C386"
 			rewards: [{
@@ -2418,7 +2418,7 @@
 		}
 		{
 			dependencies: ["3AF0AAB04A784FE2"]
-			description: ["&7Galena Chunks have the highest chance of getting a &4Mythic Roll&r &7on your Weapons, Tools and Armors! You will need a ton of these to get everything to Mythic."]
+			description: ["&7方鉛鉱の塊は、武器・ツール・防具で&4ミシック&r&7を引く確率が最も高い！すべてをミシックにするには大量に必要になる。"]
 			hide_until_deps_complete: true
 			id: "7D339BE12B3D500A"
 			rewards: [
@@ -2472,7 +2472,7 @@
 		}
 		{
 			dependencies: ["5122BBD24637C17B"]
-			description: ["&7These Logs do great for Decoration, you should for sure get some."]
+			description: ["&7この原木は装飾にぴったりだ。ぜひいくつか手に入れておこう。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "55A99787ABAF18D9"
@@ -2500,7 +2500,7 @@
 		}
 		{
 			dependencies: ["67F94147E6403F5F"]
-			description: ["&7This sometimes pesky Rock can maybe have some use later."]
+			description: ["&7ときに厄介なこの岩も、後で何かの役に立つかもしれない。"]
 			hide_until_deps_complete: true
 			id: "15C0C0463C99F485"
 			rewards: [{
@@ -2520,7 +2520,7 @@
 		}
 		{
 			dependencies: ["4B1BEDBB8D2DB24C"]
-			description: ["&7Killing Monsters in the End with a Knife can Yield valueable Ingredients for Cooking incredibly powerful Foods."]
+			description: ["&7エンドでナイフを使ってモンスターを倒すと、とても強力な料理を作るための貴重な食材が手に入ることがある。"]
 			hide_until_deps_complete: true
 			icon: "ends_delight:dragon_leg"
 			id: "725105B81E806A55"
@@ -2608,7 +2608,7 @@
 		}
 		{
 			dependencies: ["37525863A9E5509D"]
-			description: ["&7This Compass, even though its gonna set you back a bunch of Trophies, is the best Thing to make as it makes finding Structures incredibly easy and saves you hours."]
+			description: ["&7このコンパスはトロフィーをかなり消費するが、構造物を見つけるのがとても簡単になり、何時間も節約できるので、作っておくのが一番だ。"]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
@@ -2647,7 +2647,7 @@
 		}
 		{
 			dependencies: ["405ECED2C34FC488"]
-			description: ["&7You'll need it."]
+			description: ["&7必要になるぞ。"]
 			hide_until_deps_complete: true
 			id: "3FF0B07B7BCC9CDF"
 			rewards: [

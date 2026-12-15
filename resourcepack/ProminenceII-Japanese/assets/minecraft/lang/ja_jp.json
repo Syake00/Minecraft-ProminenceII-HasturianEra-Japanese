@@ -124,9 +124,9 @@
   "key.leawind_third_person.force_aiming": "長押しで強制照準",
   "key.leawind_third_person.toggle_aiming": "短押しで照準状態を切り替え",
   "key.leawind_third_person.toggle_pitch_lock": "ピッチ固定を切り替え",
-  "entity.minecraft.ender_dragon": "",
-  "entity.minecraft.wither": "",
-  "event.minecraft.raid": "",
+  "entity.minecraft.ender_dragon": "",
+  "entity.minecraft.wither": "",
+  "event.minecraft.raid": "",
   "event.minecraft.raid.defeat": "",
   "event.minecraft.raid.raiders_remaining": "",
   "event.minecraft.raid.victory": ""

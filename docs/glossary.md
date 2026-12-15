@@ -52,7 +52,7 @@
 | The Faceless One / Faceless | 顔なき者 / 顔なき |
 | Timekeep / The Timekeep | 時の城塞 |
 | Artifact (weapon) | アーティファクト |
-| Mythic (challenge level) | 神話級 |
+| Mythic (challenge level) | ミシック |
 | Affix(es) | アフィックス |
 | Challenge | チャレンジ |
 | Talent / Talent Tree / Fate Talent | タレント / タレントツリー / 運命のタレント |

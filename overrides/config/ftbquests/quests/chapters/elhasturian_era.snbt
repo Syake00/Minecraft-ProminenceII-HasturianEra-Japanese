@@ -1591,7 +1591,7 @@
 		}
 		{
 			dependencies: ["2D24C45915E27222"]
-			description: ["&7With Gu'mas now defeated, nothing should interfere with the stone's powers."]
+			description: ["&7グマスが倒された今、石の力を妨げるものは何もないはずだ。"]
 			hide_until_deps_complete: true
 			id: "3B4199AF98C58326"
 			rewards: [{
@@ -1641,7 +1641,7 @@
 		}
 		{
 			dependencies: ["22F6869970216C4A"]
-			description: ["&7While the Flameborn Stone was hijacked by Hastur, Vaaz has been attacked by their followers."]
+			description: ["&7フレイムボーンの石がハスターに乗っ取られている間に、ヴァーズはその信奉者たちに襲撃された。"]
 			hide_until_deps_complete: true
 			icon: {
 				Count: 1
@@ -1765,7 +1765,7 @@
 		}
 		{
 			dependencies: ["7BFDABFDF6FB2206"]
-			description: ["&7Cultists have invaded Vaaz alongside a unknown threat. It is time for you to send them back where they came from and repel the invasion for good."]
+			description: ["&7教団員たちが未知の脅威とともにヴァーズへ侵入した。奴らを元いた場所へ送り返し、侵攻を完全に撃退する時だ。"]
 			icon: "prominent:broken_cultist_mark"
 			id: "5F57F194C4A133B9"
 			subtitle: "&8[ここをクリックして説明を読む]"
@@ -1832,7 +1832,7 @@
 		}
 		{
 			dependencies: ["7A5CB6E08A7DD96C"]
-			description: ["&7The Primordial Forge is ready to finish its last stages, find Mirgaff, the master of the forge, to know what's left to finish it."]
+			description: ["&7原初の炉は最終段階を迎えようとしている。炉の親方ミルガフを見つけ、完成までに何が残っているかを聞こう。"]
 			hide_until_deps_complete: true
 			icon: {
 				Count: 1
@@ -1859,7 +1859,7 @@
 				"06A13B152F9C731F"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&7Find the beast's lair and locate its egg, break it and kill the beast to recover the lost item."]
+			description: ["&7獣の巣を見つけて卵を探し出し、それを壊して獣を倒し、失われた品を取り戻そう。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			icon: "derelict:arachnite"
@@ -1943,7 +1943,7 @@
 		}
 		{
 			dependencies: ["07F912CCB09E8B1C"]
-			description: ["&7The secret ingredient seemed to be much less special than you thought. Classic Dwarf... Head back over to Mirgaff and bring the barrel back to her."]
+			description: ["&7秘密の材料は、思っていたよりずっとありふれたものだったようだ。いかにもドワーフらしい……。ミルガフのもとへ戻り、樽を届けよう。"]
 			hide_until_deps_complete: true
 			id: "1927685D184EE33C"
 			subtitle: "&8[ここをクリックして説明を読む]"
@@ -2188,7 +2188,7 @@
 				"69D19F5D76C81CB8"
 				"3030011D88FE9091"
 			]
-			description: ["&7Create your first piece of Primordial Armor, our first step towards the counter attack."]
+			description: ["&7初めての原初の防具を作り上げよう。反撃への第一歩だ。"]
 			id: "6968FB1EFC901F50"
 			rewards: [
 				{
@@ -2250,7 +2250,7 @@
 		}
 		{
 			dependencies: ["4F5307B3779A6AB9"]
-			description: ["&7Finish the creation of the Primordial Forge by aiding with resources for all stages."]
+			description: ["&7すべての段階に資源を提供し、原初の炉の完成を手伝おう。"]
 			id: "69D19F5D76C81CB8"
 			rewards: [
 				{
@@ -2314,7 +2314,7 @@
 		}
 		{
 			dependencies: ["136FB0F96260D6A5"]
-			description: ["&7After studying the creature's info in the library, you have learned that it likes to make \"outposts\" above the ground. These \"outposts\" may potentially have more hints that could help you locate the beast."]
+			description: ["&7図書館でその生き物の情報を調べた結果、地上に「前哨基地」を作る習性があるとわかった。その「前哨基地」には、獣の居場所を突き止める手がかりがさらにあるかもしれない。"]
 			hide_dependency_lines: true
 			id: "06A13B152F9C731F"
 			optional: true
@@ -2353,9 +2353,9 @@
 		{
 			dependencies: ["2070C70B2AB53F23"]
 			description: [
-				"&e神話級チャレンジは、レベル付きのエンドゲームのボス戦だ。制限時間内にボスを倒さなければならない。"
+				"&eミシックチャレンジは、レベル付きのエンドゲームのボス戦だ。制限時間内にボスを倒さなければならない。"
 				""
-				"&7神話級チャレンジの仕組みの詳細については、次のページを読もう。"
+				"&7ミシックチャレンジの仕組みの詳細については、次のページを読もう。"
 				""
 				"{@pagebreak}"
 				"&l砂時計のアップグレード"
@@ -2413,7 +2413,7 @@
 				title: "不浄の砂時計を使い、いずれかのチャレンジに勝利する"
 				type: "custom"
 			}]
-			title: "&e神話級チャレンジ"
+			title: "&eミシックチャレンジ"
 			x: 2.0d
 			y: 9.5d
 		}
@@ -2424,7 +2424,7 @@
 				""
 				"&7所持しているシンダーの量は、ヴァーズ内のNPCと取引することで確認できる。"
 				""
-				"&7シンダーは神話級チャレンジで手に入る。高いレベルに到達するほど、より多くのシンダーを獲得できる。"
+				"&7シンダーはミシックチャレンジで手に入る。高いレベルに到達するほど、より多くのシンダーを獲得できる。"
 				""
 				"&7シンダーは原初の防具に必要なほか、売買や取引の通貨としても使われる。"
 			]

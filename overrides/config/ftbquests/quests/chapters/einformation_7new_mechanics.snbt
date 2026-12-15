@@ -807,7 +807,7 @@
 				"3F794C7D175F14C0"
 				"479F0EDD5681A06D"
 			]
-			description: ["&eHybrid stats either are a mix of two stats, or a stat that applies globally to both melee and ranged classes."]
+			description: ["&eハイブリッドステータスとは、2つのステータスを組み合わせたもの、または近接クラスと遠距離クラスの両方に共通して適用されるステータスのことだ。"]
 			hide_until_deps_complete: false
 			hide_until_deps_visible: true
 			icon: {
@@ -970,11 +970,11 @@
 			description: [
 				"&eこれらの力は、呪文詠唱メイジの詠唱過程を強化する。"
 				""
-				"&e呪文会心率&7は、呪文が会心ダメージを与える確率を上昇させる。"
+				"&e呪文クリティカル率&7は、呪文がクリティカルダメージを与える確率を上昇させる。"
 				""
-				"&e呪文会心ダメージ&7は、会心呪文のダメージを一定割合上昇させる。"
+				"&e呪文クリティカルダメージ&7は、クリティカル呪文のダメージを一定割合上昇させる。"
 				""
-				"&e呪文加速&7は詠唱速度を上昇させ、詠唱時間を短くする。"
+				"&e呪文ヘイスト&7は詠唱速度を上昇させ、詠唱時間を短くする。"
 			]
 			icon: {
 				Count: 1
@@ -991,7 +991,7 @@
 				title: "続ける"
 				type: "checkmark"
 			}]
-			title: "&b呪文会心 \\& 呪文加速"
+			title: "&b呪文クリティカル \\& 呪文ヘイスト"
 			x: 2.4750000000000014d
 			y: -6.517857142857146d
 		}
@@ -2145,7 +2145,7 @@
 				""
 				"&e氷は、敵の移動を遅くするなどのユーティリティを提供しつつ、中程度のダメージを与えることに重点を置く。"
 				""
-				"&7氷の力のほか、できるだけ速く詠唱するための&e呪文加速&7が主な重点だ。&e会心率と会心ダメージ&7も良いステータスだが、優先度は高くない。"
+				"&7氷の力のほか、できるだけ速く詠唱するための&e呪文ヘイスト&7が主な重点だ。&eクリティカル率とクリティカルダメージ&7も良いステータスだが、優先度は高くない。"
 			]
 			hide_until_deps_visible: true
 			icon: "wizards:frost_spell_book"
@@ -2242,7 +2242,7 @@
 				""
 				"&e秘術は、遅いが強力な呪文に重点を置く高ダメージの元素だ。"
 				""
-				"&73つの中で最もバースト寄り。会心呪文のダメージを最大化する&e会心ダメージ&7を重視する。&e会心率&7も重要なので、両方のバランスを取るのが良い。"
+				"&73つの中で最もバースト寄り。クリティカル呪文のダメージを最大化する&eクリティカルダメージ&7を重視する。&eクリティカル率&7も重要なので、両方のバランスを取るのが良い。"
 			]
 			hide_until_deps_visible: true
 			icon: "wizards:arcane_spell_book"
@@ -3010,9 +3010,9 @@
 			description: [
 				"&6難易度：&a易しい"
 				""
-				"&e炎は、ユーティリティこそ提供しないが、会心率を重視して非常に高いダメージを出す高ダメージの元素だ。"
+				"&e炎は、ユーティリティこそ提供しないが、クリティカル率を重視して非常に高いダメージを出す高ダメージの元素だ。"
 				""
-				"&7炎のメイジは高い継続ダメージを出せるが、高いバーストの選択肢に欠ける。これを補うには&e会心ダメージ&7を重視するのもよいが、最優先すべきは、できるだけ安定して会心を出すための&e会心率&7だ。"
+				"&7炎のメイジは高い継続ダメージを出せるが、高いバーストの選択肢に欠ける。これを補うには&eクリティカルダメージ&7を重視するのもよいが、最優先すべきは、できるだけ安定してクリティカルを出すための&eクリティカル率&7だ。"
 			]
 			hide_until_deps_visible: true
 			icon: "wizards:fire_spell_book"
@@ -3470,7 +3470,7 @@
 		{
 			dependencies: ["59C45FA337989B0C"]
 			dependency_requirement: "one_completed"
-			description: ["&7Obtain the &9Ekavar&7 Artifact Weapon and use its Upgrade Tree to evolve it to &eAd'anel, Secret of Ain&7."]
+			description: ["&7&9エカヴァル&7のアーティファクト武器を入手し、アップグレードツリーを使って&eアインの秘密、アダネル&7へと進化させよう。"]
 			hide_until_deps_visible: true
 			icon: {
 				Count: 1
@@ -3740,7 +3740,7 @@
 				""
 				"&7メイガスセットは次の防具の強化先で、メイガスのドロップ品からクラフトする。メイガスは虚無の侵攻チャプターIIのボスなので、レベル50以降が推奨だ。"
 				""
-				"&7会心ダメージを優先したいなら、魔導師狩りの帽子を使うのもよい。"
+				"&7クリティカルダメージを優先したいなら、魔導師狩りの帽子を使うのもよい。"
 				""
 				"&eアーティファクトの選択"
 				"&7多くのアーティファクトは何らかの呪文威力も与えるため、スペルブレードとして使える。炎なら&6アズハル&7、氷なら&6フロストモーン&7、炎と秘術なら&6アシェダル&7、そして最後に、アストラルなら&6スーパーノヴァ&7だ。"
@@ -3865,7 +3865,7 @@
 						}
 					}
 					optional_task: true
-					title: "&e代替の帽子：&7魔導師狩りの帽子 &e（会心呪文）"
+					title: "&e代替の帽子：&7魔導師狩りの帽子 &e（クリティカル呪文）"
 					type: "item"
 				}
 			]
@@ -5066,7 +5066,7 @@
 				"5728EF143DC9B7DB"
 				"1079F098AE98FCF6"
 			]
-			description: ["&eEnough Knowledge to understand all Tier IV Builds. Good job."]
+			description: ["&eティアIVのすべてのビルドを理解するのに十分な知識。よくやった。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
 			icon: {
@@ -5087,7 +5087,7 @@
 					}
 				}
 				id: "56AA5E5504D0E336"
-				title: "&eヒント：&7ビルドは極めた。だが、アーティファクトはどうだ？それを使って神話級チャレンジに挑んでみよう。"
+				title: "&eヒント：&7ビルドは極めた。だが、アーティファクトはどうだ？それを使ってミシックチャレンジに挑んでみよう。"
 				type: "custom"
 			}]
 			shape: "hexagon"
@@ -5202,7 +5202,7 @@
 		{
 			dependencies: ["059B370119A41869"]
 			dependency_requirement: "one_completed"
-			description: ["&7Obtain the &9Apophis&7 Artifact Weapon and use its Upgrade Tree to either go more defensive(recommended with other players) with the oath of protection or go on the full offensive with the oath of Healing. The choice is yours."]
+			description: ["&7&9アポフィス&7のアーティファクト武器を入手し、アップグレードツリーで、守護の誓いを選んでより防御寄りにする（他プレイヤーとの協力時におすすめ）か、癒しの誓いを選んで完全な攻撃寄りにするかを決めよう。選ぶのは君だ。"]
 			hide_until_deps_visible: true
 			icon: {
 				Count: 1
@@ -5570,7 +5570,7 @@
 		}
 		{
 			dependencies: ["080F23071FA8CFC9"]
-			description: ["&7This is THE Tank Armor. Does this make it the best armor out there? For tanks yes."]
+			description: ["&7これこそがタンク用防具。では、これが最強の防具なのか？タンクにとってはそうだ。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/juggernaut_helmet"
@@ -5678,7 +5678,7 @@
 		}
 		{
 			dependencies: ["184216BC651DD776"]
-			description: ["&7For the Protector and the Tank, this armor gets better the more friends you have."]
+			description: ["&7プロテクターとタンクのための防具。仲間が多いほど強くなる。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/paladin_helmet"
@@ -5786,7 +5786,7 @@
 		}
 		{
 			dependencies: ["5728EF143DC9B7DB"]
-			description: ["&7The Armor for Priest. Adorned in golden robes."]
+			description: ["&7プリーストのための防具。黄金のローブに身を包む。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/priest_helmet"
@@ -5894,7 +5894,7 @@
 		}
 		{
 			dependencies: ["0DFD6849156C0709"]
-			description: ["&7The Armor for every Astral mage. This armor has different buffs depending on the Artifact you wield. Can be combined with other robes well."]
+			description: ["&7すべてのアストラルメイジのための防具。手にしているアーティファクトによって異なるバフを得る。他のローブとも相性がいい。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/astral_mage_helmet"
@@ -6002,7 +6002,7 @@
 		}
 		{
 			dependencies: ["53391B7A86496FCB"]
-			description: ["&7The Rogue's set is made to deal damage, but also evade it. Pair the 4 piece set bonus with rolling to be as slippery as a eel."]
+			description: ["&7ローグのセットは、ダメージを与えるだけでなく、ダメージをかわすためにも作られている。4部位セットボーナスとローリングを組み合わせれば、ウナギのようにつかみどころがなくなる。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/rogue_helmet"
@@ -6110,7 +6110,7 @@
 		}
 		{
 			dependencies: ["1079F098AE98FCF6"]
-			description: ["&7The Archer's Set is perfect to pin down and miss less arrows in the future. It has great supportive capabilities on top of that."]
+			description: ["&7アーチャーのセットは、敵を釘付けにし、今後の矢の外れを減らすのに最適だ。そのうえ、優れたサポート性能も備えている。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/archer_helmet"
@@ -6218,7 +6218,7 @@
 		}
 		{
 			dependencies: ["6A594976300D5DCC"]
-			description: ["&7Brute force has always been the speciality of the Warrior. Now featuring even more Punch."]
+			description: ["&7力押しは昔からウォリアーの得意技。今回はさらに強烈なパンチ力を搭載。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/warrior_helmet"
@@ -6326,7 +6326,7 @@
 		}
 		{
 			dependencies: ["6A594976300D5DCC"]
-			description: ["&7Can you hear the thunder? This set summons even more lightnings."]
+			description: ["&7雷鳴が聞こえるか？このセットはさらに多くの雷を呼び寄せる。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/valkyrie_helmet"
@@ -6434,7 +6434,7 @@
 		}
 		{
 			dependencies: ["1F1202929D2C5195"]
-			description: ["&7Being able to brittle opponents, the Frost Deathknight can increase even frost mages damage tremendously."]
+			description: ["&7敵を脆くすることができる氷のデスナイトは、氷のメイジのダメージまでも劇的に高められる。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/frost_dk_helmet"
@@ -6541,7 +6541,7 @@
 		}
 		{
 			dependencies: ["1F1202929D2C5195"]
-			description: ["&7A major issue for any Unholy user, was the lack of AOE, now that you can spread diseases without doing anything. You need to shower."]
+			description: ["&7不浄の使い手にとって大きな問題は、範囲攻撃の不足だった。今や何もしなくても病を広められる。シャワーを浴びたほうがいい。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/unholy_dk_helmet"
@@ -6648,7 +6648,7 @@
 		}
 		{
 			dependencies: ["53391B7A86496FCB"]
-			description: ["&7For the Forcemaster. Combining Physical Damage and Soul Spell Power for the ultimate punches through the soul."]
+			description: ["&7フォースマスターのための防具。物理ダメージと魂の呪文威力を組み合わせ、魂まで貫く究極の拳を放つ。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/monk_helmet"
@@ -6756,7 +6756,7 @@
 		}
 		{
 			dependencies: ["01F49526727B35F1"]
-			description: ["&7The Armor for every Fire mage. This armor has different buffs depending on the Artifact you wield."]
+			description: ["&7すべての炎のメイジのための防具。手にしているアーティファクトによって異なるバフを得る。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/fire_mage_helmet"
@@ -6864,7 +6864,7 @@
 		}
 		{
 			dependencies: ["01F49526727B35F1"]
-			description: ["&7The Armor for every Frost mage. This armor has different buffs depending on the Artifact you wield."]
+			description: ["&7すべての氷のメイジのための防具。手にしているアーティファクトによって異なるバフを得る。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/frost_mage_helmet"
@@ -6972,7 +6972,7 @@
 		}
 		{
 			dependencies: ["01F49526727B35F1"]
-			description: ["&7The Armor for every Arcane mage. This armor has different buffs depending on the Artifact you wield."]
+			description: ["&7すべての秘術のメイジのための防具。手にしているアーティファクトによって異なるバフを得る。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/arcane_mage_helmet"
@@ -7080,7 +7080,7 @@
 		}
 		{
 			dependencies: ["080F23071FA8CFC9"]
-			description: ["&7The Crimson Lord set is the ultimate Armor for any Blood Death Knight."]
+			description: ["&7クリムゾンロードセットは、血のデスナイトのための究極の防具だ。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/blood_dk_helmet"
@@ -7188,7 +7188,7 @@
 		}
 		{
 			dependencies: ["080F23071FA8CFC9"]
-			description: ["&7As a off-tank Fire Bruiser, you have ample amount of resistances whilst still having some damage, great for people who cannot decide on what build or who remember the good old days."]
+			description: ["&7オフタンクの炎ブルーザーとして、ある程度のダメージを保ちつつ十分な耐性を得られる。どのビルドにするか決められない人や、古き良き時代を覚えている人にぴったりだ。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/forge_guard_helmet"
@@ -7447,7 +7447,7 @@
 		}
 		{
 			dependencies: ["172EE533B61F2259"]
-			description: ["&7Made for people who can't choose, Bard is the jack of all trades, master of none."]
+			description: ["&7選べない人のために作られた。バードは器用貧乏――何でもこなせるが、何も極められない。"]
 			icon: {
 				Count: 1
 				id: "prominent:armor/bard_helmet"

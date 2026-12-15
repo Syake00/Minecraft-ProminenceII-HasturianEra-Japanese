@@ -32,7 +32,7 @@
 				""
 				"&7 &4クアンタ&7 - 純粋なる混沌。多いほどすべてがランダムになる。最大まで上げるのはおすすめしない。"
 				""
-				"&7 &5アルカナ&7 - エンチャントのレア度と数を変えるステータス。ダメージ軽減や太陽の炎のようなものを狙うなら、最大にはしないほうがいい。"
+				"&7 &5アルカナ&7 - エンチャントのレアリティと数を変えるステータス。ダメージ軽減や太陽の炎のようなものを狙うなら、最大にはしないほうがいい。"
 			]
 			id: "2F8B1BF5905F954D"
 			rewards: [{
@@ -106,7 +106,7 @@
 				"379C7E6854F4F226"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&7You're gonna need to make a lot of these too, &45-10&7, though more is always okay, best to overshoot than to not have enough."]
+			description: ["&7これも大量に作る必要がある。&45〜10&7個、もっと多くても構わない。足りないよりは多めに作るほうがいい。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "2B99DDA42BB7716C"
@@ -132,7 +132,7 @@
 				"379C7E6854F4F226"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&7Craft a couple of these, maybe a couple more for later, &45-10&7 should be enough for the future."]
+			description: ["&7これをいくつか、後のためにもう少し多めにクラフトしておこう。&45〜10&7個あれば今後も足りるはずだ。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "75D6FF466F4DA932"
@@ -251,7 +251,7 @@
 				"55DC0E4792D27682"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&7These are your next step, you will learn to hate them, or to love them, depending on if you are still hooked or not. Make sure you take everything from a Ancient city, trust me, you'll need it. Echo shards and will be pretty important in the next step"]
+			description: ["&7これが次のステップだ。まだハマっているかどうか次第で、嫌いになるか、好きになるかが決まる。古代都市にあるものは根こそぎ持ち帰ろう。信じてくれ、必要になる。残響の欠片は次のステップでかなり重要になる。"]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
@@ -274,7 +274,7 @@
 		}
 		{
 			dependencies: ["3638B82292E58322"]
-			description: ["&7Don't worry, they dont bite, they are your next step, mostly used for crafting though, so make as many as you can until you can make about 8!"]
+			description: ["&7心配はいらない、噛みついたりはしない。これが次のステップだ。もっとも主にクラフトに使うものなので、8個ほど作れるようになるまで、できるだけたくさん作っておこう！"]
 			id: "181E4D8DC20A161F"
 			rewards: [{
 				id: "1A26975999222863"
@@ -294,7 +294,7 @@
 		}
 		{
 			dependencies: ["181E4D8DC20A161F"]
-			description: ["&7You will need 8 of these, these and or the other ones to get to where you wanna get, infusions and good enchants. "]
+			description: ["&7これが8個必要になる。これか、もう一方のものを使って、目指すところ――注入と強力なエンチャント――へたどり着こう。"]
 			id: "14688027AF83AD58"
 			rewards: [{
 				id: "7667E39FE00B63FD"
@@ -312,7 +312,7 @@
 		}
 		{
 			dependencies: ["181E4D8DC20A161F"]
-			description: ["&7You will need 8 of these, these and or the other ones to get to where you wanna get, infusions and good enchants. "]
+			description: ["&7これが8個必要になる。これか、もう一方のものを使って、目指すところ――注入と強力なエンチャント――へたどり着こう。"]
 			id: "7BE41C566915CAC0"
 			rewards: [{
 				id: "3C1E9BFF3F769D2E"
@@ -369,7 +369,7 @@
 		{
 			dependencies: ["5D65F9ABAFC04598"]
 			dependency_requirement: "one_completed"
-			description: ["&7&4You can infuse Tomes&7, Tomes are great to extract Enchants from gear, splitting them, with, for example a &eAnvil enchanted with Splitting&7, this will make the book split into its components, super handy if you found something cool but the weapon sucks! Make sure to READ them before you use them, some can make you lose the item you are using it on."]
+			description: ["&7&4トームには魔力を注入できる&7。トームは装備からエンチャントを取り出して分割するのに最適だ。たとえば&e「分割」のエンチャントを付けた金床&7を使えば、本を構成要素ごとに分割できる。いいエンチャントを見つけたのに武器がイマイチなとき、すごく便利だ！使う前に必ず説明を「読む」こと。対象のアイテムを失ってしまうものもある。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			icon: "minecraft:enchanting_table"
@@ -408,7 +408,7 @@
 		}
 		{
 			dependencies: ["14688027AF83AD58"]
-			description: ["&7Upgrade the Shelves you just made, you will need these for the next step!"]
+			description: ["&7作ったばかりの本棚をアップグレードしよう。次のステップで必要になる！"]
 			id: "5D65F9ABAFC04598"
 			rewards: [{
 				id: "61E5B6DC54ED44D9"
@@ -428,7 +428,7 @@
 		}
 		{
 			dependencies: ["2F8B1BF5905F954D"]
-			description: ["&7Sometimes you encounter items yielding curses, these curses cannot be removed in normal ways, but require a Special Cobweb, otherwise they dont come off."]
+			description: ["&7呪いの付いたアイテムに出くわすこともある。この呪いは通常の方法では外せず、特別なクモの巣が必要だ。それがなければ外れない。"]
 			id: "39501B35F8A9520C"
 			rewards: [
 				{
@@ -541,7 +541,7 @@
 		}
 		{
 			dependencies: ["01683B1B161E67AB"]
-			description: ["&7This does the same, but bigger, fancier too if you ask me."]
+			description: ["&7同じ働きをするが、もっと大きい。個人的には、もっとおしゃれだと思う。"]
 			id: "6E555092C38226CC"
 			subtitle: "焼け落ちたと思っていたのに…"
 			tasks: [{
@@ -559,7 +559,7 @@
 				"5CC063470E38D1AA"
 				"286D2A30B3320935"
 			]
-			description: ["&7You're gonna need this for the Library of Alexandria, most, if not all are also needed for the next step, don't worry."]
+			description: ["&7これはアレクサンドリア図書館に必要になる。ほとんど、いや全部が次のステップでも必要になるけど、心配はいらない。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			icon: "minecraft:enchanting_table"
@@ -618,7 +618,7 @@
 		}
 		{
 			dependencies: ["2684EE4739B501F6"]
-			description: ["&7Similar to the Draconic Endshelves, you will need more of these aswell, best to always make a couple more. End rods can be crafted and found in End Cities, you shouldnt have a issue finding any!"]
+			description: ["&7竜のエンドシェルフと同様、これももっと必要になるので、いつも少し多めに作っておくのが一番だ。エンドロッドはクラフトできるほか、エンドシティでも見つかるので、入手に困ることはないはずだ！"]
 			id: "5CC063470E38D1AA"
 			rewards: [{
 				id: "56673431B588EF62"
@@ -637,7 +637,7 @@
 		}
 		{
 			dependencies: ["2684EE4739B501F6"]
-			description: ["&7Ender Dragon Heads can be found on ships, you will need a couple of these shelves later on, its best if you make about 5-6 if you can spare the heads."]
+			description: ["&7ドラゴンの頭はエンドシップで見つかる。このシェルフは後でいくつか必要になるので、頭に余裕があれば5～6個作っておくのがベストだ。"]
 			id: "286D2A30B3320935"
 			rewards: [{
 				id: "680672A17BE230CA"
@@ -656,7 +656,7 @@
 		}
 		{
 			dependencies: ["2684EE4739B501F6"]
-			description: ["&7They are expensive, but you wont get around them, their stats are great and so is their effect. Make a couple aswell if you can spare the resources"]
+			description: ["&7高価だが、避けては通れない。ステータスも効果も優秀だ。資源に余裕があるなら、これもいくつか作っておこう"]
 			id: "3CBCFFD3B30E10E0"
 			rewards: [{
 				id: "75459C34259B5713"
@@ -676,7 +676,7 @@
 		}
 		{
 			dependencies: ["56C00181CBB95EB0"]
-			description: ["&7Use either setup to infuse charms."]
+			description: ["&7どちらかの構成でチャームに注入しよう。"]
 			icon: "minecraft:enchanting_table"
 			id: "379E8A63DC6E5A5C"
 			rewards: [{
@@ -716,7 +716,7 @@
 		}
 		{
 			dependencies: ["56C00181CBB95EB0"]
-			description: ["&7Use either setup to be able to infuse charms!"]
+			description: ["&7どちらかの構成を使えば、チャームに注入できるようになる！"]
 			icon: "minecraft:enchanting_table"
 			id: "049AF60D64091458"
 			rewards: [{
@@ -762,7 +762,7 @@
 		}
 		{
 			dependencies: ["01B622F25CE780AF"]
-			description: ["&7This is all you need, Max everything. Filter with the Seashelf of Aquatic Filtration, you can have as many as you want, make sure to lower Arcana if you want things like Protection or Class enchants like Sunfire. Its best to bulk enchant and dump everything into a Enchanting Library."]
+			description: ["&7必要なのはこれだけ。すべてを最大まで上げよう。水の濾過のシーシェルフでフィルターをかけられ、いくつでも置ける。ダメージ軽減や、太陽の炎のようなクラスエンチャントが欲しいなら、アルカナを下げること。まとめてエンチャントして、すべてエンチャント書庫に放り込むのが一番だ。"]
 			icon: "minecraft:enchanting_table"
 			id: "6D36893D5374B38B"
 			rewards: [
@@ -839,7 +839,7 @@
 		}
 		{
 			dependencies: ["01B622F25CE780AF"]
-			description: ["&7This is the moment you can finally make them unbreakable, like promised before, next two quests show you your best options."]
+			description: ["&7約束どおり、ついにこれらを壊れないようにできる瞬間が来た。次の2つのクエストで最良の選択肢を紹介する。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "56C00181CBB95EB0"
@@ -903,7 +903,7 @@
 		}
 		{
 			dependencies: ["2F8B1BF5905F954D"]
-			description: ["&7With the Ender Lead you &4can capture most, if not all passive mobs&r, &ehostiles and other players do not work&7, for that you will need SpatialIO. Use this for your beloved pet, some sheep you wanna bring back to your base or maybe even to fill your Aquarium."]
+			description: ["&7エンダーリードを使えば、&4すべてとは言わないまでも、ほとんどの友好モブを捕まえられる&r。&e敵対モブや他のプレイヤーには使えない&7。それにはSpatialIOが必要だ。大事なペットや、拠点に連れ帰りたい羊、あるいは水槽を満たすのに使おう。"]
 			id: "7E791BE2C0D74016"
 			rewards: [{
 				id: "4E675E0EE80B1604"
@@ -969,7 +969,7 @@
 		}
 		{
 			dependencies: ["2F8B1BF5905F954D"]
-			description: ["&7Anvils can be enchanted with Obliteration and Splitting, the latter is insanely useful for splitting up a bigger enchanted book you got into smaller ones, one of the only ways to extract only some enchants from a weapon or book includes this."]
+			description: ["&7金床には「抹消」と「分割」のエンチャントを付けられる。後者は、大きなエンチャントの本を小さな本に分割するのにとてつもなく便利だ。武器や本から一部のエンチャントだけを取り出す数少ない方法の一つにも、これが関わっている。"]
 			id: "5D62225195633904"
 			rewards: [{
 				id: "59493EE82EBCFA4B"
@@ -989,7 +989,7 @@
 		{
 			dependencies: ["52D4F78DE9C64FF3"]
 			dependency_requirement: "one_started"
-			description: ["&7Ghast Tears can be traded by the Journeyman Alchemist - which needs an Alchemist Table, sometimes Ghast Tears can be found in Nether dungeons. Ghasts tend to have a lower spawn rate, so good luck. "]
+			description: ["&7ガストの涙は一人前の錬金術師（錬金術師のテーブルが必要）との取引で手に入る。ネザーのダンジョンで見つかることもある。ガストは出現率が低めなので、幸運を祈る。"]
 			id: "65967FFB6D25BD30"
 			rewards: [{
 				id: "24EA0CB52EC9C2CA"
@@ -1009,7 +1009,7 @@
 		{
 			dependencies: ["379C7E6854F4F226"]
 			dependency_requirement: "all_started"
-			description: ["&7These two can come out of bulk haunting with a encased fan and some way to get some Rotational Force, like a Hand crank, in front of soul fire. This method can also be used to Bulk haunt horses for the Undead Soul."]
+			description: ["&7この2つは、魂の炎の前でケース入りファンと何らかの回転力（ハンドクランクなど）を使って一括憑霊すると手に入る。この方法は、馬を一括憑霊してアンデッドソウルを得るのにも使える。"]
 			icon: "minecraft:prismarine_shard"
 			id: "0AACB9207417BB72"
 			rewards: [{

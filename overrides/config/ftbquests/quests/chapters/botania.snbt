@@ -36,7 +36,7 @@
 		}
 		{
 			dependencies: ["37BA64F19E80BE8B"]
-			description: ["Don't forget to check the Advancements for more hints too."]
+			description: ["さらなるヒントを得るために、進捗もチェックするのを忘れずに。"]
 			id: "34B46C9D3C9F486F"
 			rewards: [
 				{

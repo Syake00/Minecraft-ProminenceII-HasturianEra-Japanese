@@ -148,7 +148,7 @@
 				"&8- &3レア"
 				"&8- &dエピック"
 				"&8- &6レジェンダリー"
-				"&8- &c神話級"
+				"&8- &cミシック"
 				""
 				"{@pagebreak}"
 				""
@@ -270,7 +270,7 @@
 				"&8- &3レア"
 				"&8- &dエピック"
 				"&8- &6レジェンダリー"
-				"&8- &c神話級"
+				"&8- &cミシック"
 			]
 			id: "2DE7359A85169236"
 			shape: "diamond"
@@ -286,7 +286,7 @@
 		}
 		{
 			dependencies: ["2DE7359A85169236"]
-			description: ["&eOne hundred Mythic items... You truly have became the master of reforging."]
+			description: ["&eミシックアイテム100個……。君はまさにリフォージの達人となった。"]
 			hide_until_deps_visible: true
 			id: "014ABD8E6E102E16"
 			invisible: true
@@ -315,11 +315,11 @@
 				}
 				id: "14E96A8846C480E8"
 				stat: "prominent:mythic_reforges"
-				title: "&e神話級の鍛冶師になる"
+				title: "&eミシック鍛冶師になる"
 				type: "stat"
 				value: 100
 			}]
-			title: "&c神話級の鍛冶師"
+			title: "&cミシック鍛冶師"
 			x: 5.0d
 			y: 0.0d
 		}
@@ -331,7 +331,7 @@
 				"2DE7359A85169236"
 				"4D3F0D8217067D24"
 			]
-			description: ["&8You've became a very renowned blacksmith. What are you going to do with this knowledge?"]
+			description: ["&8君は名高い鍛冶師となった。この知識をどう使う？"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
 			icon: {

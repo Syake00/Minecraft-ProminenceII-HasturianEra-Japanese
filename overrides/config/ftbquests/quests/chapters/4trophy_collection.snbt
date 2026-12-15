@@ -109,7 +109,7 @@
 				"49C9DC2F3D131A14"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&7These Trophies can be obtained from completing Quests in the storyline. If you see this, you have gotten your first one already! Congrats!"]
+			description: ["&7これらのトロフィーは、ストーリーのクエストを達成すると手に入る。これが見えているなら、もう最初のひとつを手に入れているということだ！おめでとう！"]
 			id: "5675731BD892A014"
 			min_required_dependencies: 1
 			rewards: [{
@@ -187,7 +187,7 @@
 		}
 		{
 			dependencies: ["0953F58E223F0EC2"]
-			description: ["&7Expensive yet useful. Not recommended if you haven't gotten the Explorer's Compass, at least one Spell book, Nature's Compass and the Pocket Wormhole."]
+			description: ["&7高価だが便利。冒険者のコンパス、最低1冊の呪文書、自然のコンパス、ポケットワームホールをまだ手に入れていないなら、おすすめしない。"]
 			id: "29B862369BADE58F"
 			rewards: [{
 				id: "6D62913A039497A6"
@@ -242,7 +242,7 @@
 		}
 		{
 			dependencies: ["5675731BD892A014"]
-			description: ["&7Whilst this item offers massive Comfort, one should not forget that early on you may miss out on incredibly useful items because of it. Recommended to craft after the End."]
+			description: ["&7このアイテムは非常に快適だが、序盤に作るとそのせいで非常に役立つアイテムを取り逃がすかもしれないことを忘れてはならない。エンドの後にクラフトするのがおすすめ。"]
 			id: "0C1FBFE401C27A26"
 			rewards: [{
 				id: "10ED516AC70B477D"
@@ -260,7 +260,7 @@
 		}
 		{
 			dependencies: ["5675731BD892A014"]
-			description: ["&7This is the Best item to make with Trophies that gives you a lot of utility. Massively Recommended as soon as you can craft it. It will save you hours of searching."]
+			description: ["&7トロフィーで作れるアイテムの中でも最高の一品で、非常に多くの利便性をもたらす。クラフトできるようになったらすぐに作ることを強く推奨する。何時間もの探索の手間が省けるだろう。"]
 			id: "7AAD2112843038CC"
 			rewards: [{
 				id: "71E2C2DBDEC1385B"
@@ -282,7 +282,7 @@
 		}
 		{
 			dependencies: ["5675731BD892A014"]
-			description: ["&7This Compass offers many opportunities, yet you can still find most of the biomes if you know your way around Structures via the Explorer's Compass. Highly recommended after the End."]
+			description: ["&7このコンパスは多くの可能性をもたらすが、冒険者のコンパスで構造物を巡り慣れていれば、ほとんどのバイオームは見つけられる。エンドの後なら強く推奨する。"]
 			id: "0419784E7F5972C4"
 			rewards: [{
 				id: "6954CF31496B37F6"
@@ -304,7 +304,7 @@
 		}
 		{
 			dependencies: ["5675731BD892A014"]
-			description: ["&7Are you seriously too lazy for these?"]
+			description: ["&7まさか、これすら面倒くさいのか？"]
 			id: "0DADFB6B16AB9487"
 			rewards: [
 				{
@@ -330,7 +330,7 @@
 		}
 		{
 			dependencies: ["34C3284620E16342"]
-			description: ["&7Copper."]
+			description: ["&7銅。"]
 			id: "25D03BCD4D240D90"
 			rewards: [{
 				id: "5BDA2D962A9E4325"

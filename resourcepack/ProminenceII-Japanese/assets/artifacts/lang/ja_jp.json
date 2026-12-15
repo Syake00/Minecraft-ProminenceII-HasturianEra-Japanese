@@ -50,6 +50,8 @@
   "text.autoconfig.artifacts.option.common.archaeologyChance": "考古学の確率",
   "text.autoconfig.artifacts.option.common.archaeologyChance.@Tooltip": "不審なサンドやグラベルからアーティファクトが生成される確率",
   "text.autoconfig.artifacts.option.common.artifactRarity.@PrefixText": "特定のアイテムの効果を無効化または変更するには、/gamerule コマンドを使用できる。利用可能なゲームルールとその効果の一覧は、GitHubのwikiで確認できる。",
+  "text.autoconfig.artifacts.option.common.artifactRarity": "アーティファクトのレアリティ",
+  "text.autoconfig.artifacts.option.common.artifactRarity.@Tooltip[1]": "1 を超える値はアーティファクトのレアリティを高めます",
   "text.autoconfig.artifacts.option.common.campsite.allowLightSources": "光源を許可",
   "text.autoconfig.artifacts.option.common.campsite.allowLightSources.@Tooltip": "キャンプ地に光を発するブロックを含められるかどうか",
   "text.autoconfig.artifacts.option.common.entityEquipmentChance": "エンティティの装備確率",

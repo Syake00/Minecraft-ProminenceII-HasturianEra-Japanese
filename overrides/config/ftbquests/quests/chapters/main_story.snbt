@@ -2077,7 +2077,7 @@
 				"5B31D4D4029F1891"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&eMeet S'kellak at Vaaz to discuss the events after the Fallen Kings."]
+			description: ["&eヴァーズでスケラクと会い、堕ちし王たちの後の出来事について話し合おう。"]
 			hide_until_deps_complete: true
 			icon: "prominent:skellak_spawn_egg"
 			id: "7907D42E7950D773"
@@ -2217,7 +2217,7 @@
 		}
 		{
 			dependencies: ["6EEFBD329C02E34A"]
-			description: ["&7Resetting the Artifact skill tree can be done with the Primordial Scroll, similar to the Knowledge Scroll. You will need to buy this item from &6S'kellak&7 himself using a Cinderstone Trophy."]
+			description: ["&7アーティファクトのスキルツリーは、知識の巻物と同様に原初の巻物でリセットできる。このアイテムは&6スケラク&7本人からシンダーストーンのトロフィーで購入する必要がある。"]
 			id: "70718BBE282CD31E"
 			rewards: [{
 				id: "3907E20CB6E46FB3"

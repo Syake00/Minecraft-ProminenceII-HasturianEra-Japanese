@@ -1,4 +1,8 @@
 {
+  "advancements.ad_astra.tier_1_rocket.description": "ティア1ロケットを作成する",
+  "advancements.ad_astra.tier_2_rocket.description": "ティア2ロケットを作成する",
+  "advancements.ad_astra.tier_3_rocket.description": "ティア3ロケットを作成する",
+  "advancements.ad_astra.tier_4_rocket.description": "ティア4ロケットを作成する",
   "config.ad_astra.deshTierEnergyCapacity": "デッシュティアのエネルギー容量",
   "config.ad_astra.deshTierFluidCapacity": "デッシュティアの最大液体容量",
   "config.ad_astra.deshTierMaxEnergyInOut": "デッシュティアの最大エネルギー入出力",
@@ -9,5 +13,15 @@
   "config.ad_astra.ostrumTierMaxEnergyInOut": "オストラムティアの最大エネルギー入出力",
   "config.ad_astra.steelTierEnergyCapacity": "鋼鉄ティアのエネルギー容量",
   "config.ad_astra.steelTierFluidCapacity": "鋼鉄ティアの最大液体容量",
-  "config.ad_astra.steelTierMaxEnergyInOut": "鋼鉄ティアの最大エネルギー入出力"
+  "config.ad_astra.steelTierMaxEnergyInOut": "鋼鉄ティアの最大エネルギー入出力",
+  "entity.ad_astra.tier_1_rocket": "ティア1ロケット",
+  "entity.ad_astra.tier_1_rover": "ティア1探査車",
+  "entity.ad_astra.tier_2_rocket": "ティア2ロケット",
+  "entity.ad_astra.tier_3_rocket": "ティア3ロケット",
+  "entity.ad_astra.tier_4_rocket": "ティア4ロケット",
+  "item.ad_astra.tier_1_rocket": "ティア1ロケット",
+  "item.ad_astra.tier_1_rover": "ティア1探査車",
+  "item.ad_astra.tier_2_rocket": "ティア2ロケット",
+  "item.ad_astra.tier_3_rocket": "ティア3ロケット",
+  "item.ad_astra.tier_4_rocket": "ティア4ロケット"
 }

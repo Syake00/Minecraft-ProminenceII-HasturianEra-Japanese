@@ -18,7 +18,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Remember, this guidebook is very very important in order to progress in case you're lost on what to do. Please take the time and read them when needed."]
+			description: ["覚えておこう。何をすればいいか迷ったとき、先へ進むためにこのガイドブックはとてもとても重要だ。必要なときは時間をかけて読んでほしい。"]
 			icon: "modern_industrialization:guidebook"
 			id: "6F6196A606D3A8EF"
 			rewards: [{
@@ -88,7 +88,7 @@
 		}
 		{
 			dependencies: ["385079198388468C"]
-			description: ["Steam machines will accept inputs from any side, be it items, steam or another fluid. You can lock their slots by clicking on the lock in the interface. Locked slots only accept one type of item or fluid."]
+			description: ["蒸気機械は、アイテム、蒸気、その他の流体を問わず、どの面からでも搬入を受け付ける。インターフェースの鍵をクリックすればスロットをロックできる。ロックしたスロットは1種類のアイテムまたは流体しか受け付けない。"]
 			icon: "modern_industrialization:bronze_ingot"
 			id: "4661838E492BDE53"
 			rewards: [{
@@ -1317,7 +1317,7 @@
 		}
 		{
 			dependencies: ["0A0931D04AE50D4B"]
-			description: ["Smelting stainless steel dust in an EBF will give you hot ingots, which you can cool back into regular ingots with a Vacuum Freezer."]
+			description: ["電動高炉でステンレス鋼の粉を精錬すると熱いインゴットができる。これは真空冷却機で普通のインゴットに冷やせる。"]
 			id: "64BACF5B60AD2406"
 			rewards: [{
 				id: "16BD1A2AE7B30382"
@@ -1868,7 +1868,7 @@
 		}
 		{
 			dependencies: ["4661838E492BDE53"]
-			description: ["Don't break it with the wrench, use a pickaxe."]
+			description: ["レンチで壊さないこと。ツルハシを使おう。"]
 			id: "2DB9C3C383C91BC0"
 			rewards: [{
 				id: "2975DAD665501B19"
@@ -1956,7 +1956,7 @@
 		}
 		{
 			dependencies: ["7C5C1CA5A7954896"]
-			description: ["You can now automate double ingots and pipes, for example! Again, check REI."]
+			description: ["これで、たとえば二重インゴットやパイプを自動化できる！繰り返すが、REIを確認しよう。"]
 			id: "324B15844FC6C305"
 			rewards: [{
 				id: "06CDD11D0F136DDC"
