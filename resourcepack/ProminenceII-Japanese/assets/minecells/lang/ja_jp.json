@@ -36,7 +36,7 @@
   "item.minecells.assassins_dagger": "暗殺者の短剣",
   "item.minecells.assassins_dagger.description": "敵の背後を攻撃するとクリティカルダメージを与える",
   "item.minecells.blood_sword": "血の剣",
-  "item.minecells.blood_sword.description": "敵に出血を与える。効果はレベル3まで重複する",
+  "item.minecells.blood_sword.description": "敵に出血を与える。効果はレベル3までスタックする",
   "item.minecells.cursed_sword": "呪われた剣",
   "item.minecells.cursed_sword.description": "一撃もらえば即死",
   "item.minecells.tentacle": "コンジャンクティヴィウスの触手",

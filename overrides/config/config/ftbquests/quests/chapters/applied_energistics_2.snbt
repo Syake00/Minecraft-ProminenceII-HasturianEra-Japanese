@@ -948,7 +948,7 @@
 		}
 		{
 			dependencies: ["515A836404CA1374"]
-			description: ["&7Used for some later game items."]
+			description: ["&7後半のアイテムの素材に使われる。"]
 			hide_dependent_lines: true
 			id: "126B63BE0CB0D54B"
 			rewards: [{
@@ -978,7 +978,7 @@
 				"515A836404CA1374"
 				"78928965010FE03A"
 			]
-			description: ["&7Same as its non crushed friend, it is also a very important part, mainly used for additions to AE2."]
+			description: ["&7粉砕されていない相方と同じく、これも非常に重要な素材で、主にAE2のアドオン関連で使われる。"]
 			id: "31FA79C3BEBB98E5"
 			rewards: [
 				{
@@ -1003,7 +1003,7 @@
 		}
 		{
 			dependencies: ["515A836404CA1374"]
-			description: ["&7Made from Sky Stone, this is mostly for MEGA Cells and the beloved Wireless Connectors."]
+			description: ["&7スカイストーンから作られる。主にMEGAセルと、みんな大好き無線接続器に使う。"]
 			hide_dependent_lines: true
 			id: "6B5493F80C24051C"
 			rewards: [
@@ -1104,7 +1104,7 @@
 		}
 		{
 			dependencies: ["515A836404CA1374"]
-			description: ["&7You will need a lot of this."]
+			description: ["&7これは大量に必要になる。"]
 			id: "3D5BF7E05FE7FF71"
 			rewards: [
 				{
@@ -1445,7 +1445,7 @@
 		}
 		{
 			dependencies: ["6F34909783DD3D8A"]
-			description: ["&7Are you proud of yourself?"]
+			description: ["&7さぞ誇らしいだろうね？"]
 			id: "3C670B8D50E994C1"
 			optional: true
 			rewards: [
@@ -1994,7 +1994,7 @@
 		}
 		{
 			dependencies: ["1C3D02337D74236D"]
-			description: ["Ever felt like drowning in a endless ocean? No? Just me? Well now you can anyways."]
+			description: ["果てしない海で溺れているような気分になったことはある？ない？自分だけ？まあ、どのみち今からその気分を味わえるよ。"]
 			id: "3CDD62549F889825"
 			rewards: [
 				{
@@ -2027,7 +2027,7 @@
 		}
 		{
 			dependencies: ["1C3D02337D74236D"]
-			description: ["This item is great for any automation, it saves you a ton of work and is easily crafted. A must have for every Tech enthusiast!"]
+			description: ["このアイテムはあらゆる自動化に最適で、手間を大幅に省いてくれるうえ、簡単にクラフトできる。テック好きなら必携！"]
 			id: "6C334F83DD405381"
 			rewards: [
 				{
@@ -2076,7 +2076,7 @@
 		}
 		{
 			dependencies: ["3E16A507D824EBC4"]
-			description: ["&7The charger has some less important, but still necessary Recipes. The Charger itself has no interface and using a Hopper or other item transportation way is recommended."]
+			description: ["&7チャージャーには、重要度は低いものの欠かせないレシピがいくつかある。チャージャー自体にはGUIがないので、ホッパーなどのアイテム搬送手段を使うのがおすすめ。"]
 			id: "71124D23985D4D8E"
 			rewards: [
 				{
@@ -2102,7 +2102,7 @@
 		}
 		{
 			dependencies: ["71124D23985D4D8E"]
-			description: ["&7This little Compass only leads you to Meteorites."]
+			description: ["&7この小さなコンパスは隕石の場所しか指し示さない。"]
 			id: "5985458AE3930D26"
 			optional: true
 			rewards: [{
@@ -2166,7 +2166,7 @@
 		}
 		{
 			dependencies: ["71124D23985D4D8E"]
-			description: ["&7The Hand Crank is the simplest way of powering a Charger, it's also the worst. Please only use this until you find a better solution."]
+			description: ["&7ハンドクランクはチャージャーに動力を供給する最も簡単な方法だが、最悪の方法でもある。もっと良い手段が見つかるまでのつなぎとしてだけ使おう。"]
 			id: "17C370946B391D6C"
 			rewards: [{
 				id: "054E6948EA139974"
@@ -2184,7 +2184,7 @@
 		}
 		{
 			dependencies: ["71124D23985D4D8E"]
-			description: ["&7Other power solutions also include the Generator from Tech Reborn, Solar Panels, Wind mills and even Water Mills."]
+			description: ["&7その他の動力手段としては、Tech Rebornの発電機、ソーラーパネル、風車、さらには水車もある。"]
 			icon: "techreborn:solid_fuel_generator"
 			id: "05159E51D0CEE4E8"
 			rewards: [
@@ -2210,7 +2210,7 @@
 		}
 		{
 			dependencies: ["7E285F99BE4AE6D6"]
-			description: ["&7Finding the Patterns is the most important part, as without them, it's impossible to progress any further. You can always dupe the presses."]
+			description: ["&7金型を見つけることが最も重要だ。これがなければ、それ以上先へ進むことは不可能だ。金型はいつでも複製できる。"]
 			id: "48264769D5A5B3E4"
 			rewards: [
 				{
@@ -2391,7 +2391,7 @@
 		}
 		{
 			dependencies: ["31FA79C3BEBB98E5"]
-			description: ["&7Mostly used for Formation Planes and Export buses."]
+			description: ["&7主に形成プレーンとエクスポートバスに使う。"]
 			id: "0EF8916F6F832917"
 			rewards: [{
 				id: "69F327965C39317F"
@@ -2409,7 +2409,7 @@
 		}
 		{
 			dependencies: ["31FA79C3BEBB98E5"]
-			description: ["&7Mostly used for Annihilation Planes and Import buses."]
+			description: ["&7主に消滅プレーンとインポートバスに使う。"]
 			id: "275B3ADEFB7FE735"
 			rewards: [{
 				id: "7208579873305D70"
@@ -2459,7 +2459,7 @@
 		}
 		{
 			dependencies: ["78928965010FE03A"]
-			description: ["&7The Crystal Resonance Generator is the easiest way to power tiny AE2 systems or smaller subnets, without having them dependant on the bigger one. This little guy also needs no power, with a whopping 20 AE it can hold it's own."]
+			description: ["&7水晶共振発電機は、小規模なAE2システムや小さなサブネットに、大きなシステムに頼らず電力を供給する最も簡単な方法だ。しかもこいつは燃料も電力も不要で、20 AEもの出力で自力でやっていける。"]
 			id: "20E2AE3D528A2E70"
 			rewards: [{
 				id: "6F7C55D66BA22322"
@@ -2508,7 +2508,7 @@
 		}
 		{
 			dependencies: ["515A836404CA1374"]
-			description: ["&7Made in the Inscriber, this is a vital component to everything in AE2"]
+			description: ["&7刻印機で作られる、AE2のあらゆるものに欠かせない部品"]
 			id: "45119607CAB35179"
 			rewards: [{
 				count: 16
@@ -2526,7 +2526,7 @@
 		}
 		{
 			dependencies: ["45119607CAB35179"]
-			description: ["&7Glass, but no liner."]
+			description: ["&7ガラス。ただしライナーはなし。"]
 			id: "167B049E0F50FEFE"
 			rewards: [
 				{
@@ -2551,7 +2551,7 @@
 		}
 		{
 			dependencies: ["167B049E0F50FEFE"]
-			description: ["&7Glows, thats basically it."]
+			description: ["&7光る。基本的にはそれだけ。"]
 			id: "184DECF8F8641439"
 			rewards: [{
 				id: "77F3E1A78287C34D"
@@ -2569,7 +2569,7 @@
 		{
 			dependencies: ["71124D23985D4D8E"]
 			dependency_requirement: "all_started"
-			description: ["&7Unlike all other mods using Power(Ignoring Botania), AE2 has a conversion rate of 1 E = 2 AE."]
+			description: ["&7動力を使う他のすべてのMOD（Botaniaは除く）とは違い、AE2の変換レートは1 E = 2 AEだ。"]
 			id: "66DEA0F523CF482A"
 			rewards: [{
 				id: "5979C361039AFB5F"
@@ -2623,7 +2623,7 @@
 		}
 		{
 			dependencies: ["5A35DC8E1B5C5C1C"]
-			description: ["&7This little guy can be crafted with a Singularity and some presses, quite expensive, but you'll learn more about that later."]
+			description: ["&7こいつはシンギュラリティといくつかの金型でクラフトできる。かなり高価だが、詳しくは後で学べる。"]
 			id: "5CFD1A5DA7441452"
 			rewards: [{
 				id: "4FDA83EEC6046732"
@@ -2651,7 +2651,7 @@
 		}
 		{
 			dependencies: ["45119607CAB35179"]
-			description: ["&7Quartz Fiber is not a cable yet, but it can be used to only transport power into a subnet for example."]
+			description: ["&7クォーツファイバーはまだケーブルではないが、例えばサブネットに電力だけを送るのに使える。"]
 			id: "537E6D452013907C"
 			rewards: [{
 				count: 12
@@ -2731,7 +2731,7 @@
 		}
 		{
 			dependencies: ["537E6D452013907C"]
-			description: ["&7The Fluix ME Glass Cable is the first cable and holds 8 Channels."]
+			description: ["&7フルーシュのMEガラスケーブルは最初のケーブルで、8チャンネルを扱える。"]
 			id: "5CDBA8488B2C383B"
 			rewards: [{
 				count: 16
@@ -2777,7 +2777,7 @@
 		}
 		{
 			dependencies: ["5CDBA8488B2C383B"]
-			description: ["&7The ME drive can hold up to 10 Storage Cells of any type, meaning Fluid, Item or else."]
+			description: ["&7MEドライブには、液体、アイテムなど種類を問わず、最大10個のストレージセルを収納できる。"]
 			id: "3B33284690D03544"
 			rewards: [{
 				id: "4FF49A8DE4191D05"
@@ -2795,7 +2795,7 @@
 		}
 		{
 			dependencies: ["5CDBA8488B2C383B"]
-			description: ["&7Same as the normal one, but covered."]
+			description: ["&7通常のものと同じだが、被覆されている。"]
 			id: "728B9647DF17E039"
 			rewards: [{
 				id: "04C6AC2A0A1866E5"
@@ -2812,7 +2812,7 @@
 		}
 		{
 			dependencies: ["728B9647DF17E039"]
-			description: ["&7Same Channel amount as the basic one, this Cable shows you how many Channels you have left."]
+			description: ["&7チャンネル数は基本のものと同じだが、このケーブルは残りのチャンネル数を表示してくれる。"]
 			id: "4E708B78C061F5D7"
 			rewards: [{
 				id: "25BA7CDDF5B7D217"
@@ -2829,7 +2829,7 @@
 		}
 		{
 			dependencies: ["728B9647DF17E039"]
-			description: ["&7A Thicker Cable that has a total of 32 Channels."]
+			description: ["&7合計32チャンネルを扱える、より太いケーブル。"]
 			id: "7B0CEA0D85847FAA"
 			rewards: [{
 				id: "0131A72460AA8E1A"
@@ -2850,7 +2850,7 @@
 				"4E708B78C061F5D7"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&7Like the normal Dense ME Cable, this one also has 32 Channels, but like the normal Smart cable, you can see how many you have left."]
+			description: ["&7通常のME高密度ケーブルと同じく32チャンネルを扱えるが、通常のスマートケーブルのように残りのチャンネル数を確認できる。"]
 			id: "1A5E58FCABEBADA2"
 			rewards: [{
 				id: "441E7D2F943B6018"
@@ -3082,7 +3082,7 @@
 		}
 		{
 			dependencies: ["5CDBA8488B2C383B"]
-			description: ["&7Channels are what keeps AE2 \"balanced\". Basic cables have 8 channels and Dense Cables have 32. Once above the limit, the newly plugged in machines won't work."]
+			description: ["&7チャンネルはAE2の「バランス」を保つ仕組みだ。基本のケーブルは8チャンネル、高密度ケーブルは32チャンネル。上限を超えると、新たに接続した機械は動作しない。"]
 			id: "39D1FCFF776D6027"
 			tasks: [{
 				id: "3BB078591D5422C9"
@@ -3183,7 +3183,7 @@
 		}
 		{
 			dependencies: ["2AA2D0140E9B0F88"]
-			description: ["&7The Patternb Encoding Terminal is only needed for creating Crafting and Processing Patterns for Autocrafting, if you do not wish to use Autocrafting, then this is useless for you."]
+			description: ["&7パターンエンコーディングターミナルは、自動クラフト用のクラフトパターンや処理パターンを作るためだけに必要だ。自動クラフトを使うつもりがないなら、これは無用の長物だ。"]
 			id: "7387F332F811734B"
 			rewards: [{
 				id: "05CB6645A2B706E6"
@@ -3200,7 +3200,7 @@
 		}
 		{
 			dependencies: ["5CDBA8488B2C383B"]
-			description: ["&7Crafting units are not actual functional blocks, they are only filler blocks for autocrafting and crafting components for Crafting CPUs."]
+			description: ["&7クラフトユニットは実際に機能を持つブロックではなく、自動クラフト用の埋め合わせブロックであり、クラフトCPUを組むための部品にすぎない。"]
 			id: "6561B5CD3C72BBAE"
 			rewards: [{
 				id: "038AF2DC40D4F277"
@@ -3217,7 +3217,7 @@
 		}
 		{
 			dependencies: ["167B049E0F50FEFE"]
-			description: ["&7This is used for autocrafting. You need to encode it in a Pattern Encoding Terminal to make this useful, can be wiped by sneak right clicking or just by overwriting it in the Encoding Terminal."]
+			description: ["&7自動クラフトに使う。役立てるにはパターンエンコーディングターミナルでエンコードする必要がある。スニーク右クリック、またはエンコーディングターミナルで上書きすれば消去できる。"]
 			id: "74D064D0233C8A8B"
 			rewards: [{
 				id: "338F7316A5449668"
@@ -3247,7 +3247,7 @@
 		}
 		{
 			dependencies: ["4EE628A11EB6D43D"]
-			description: ["&7Can do more things at once."]
+			description: ["&7より多くの処理を同時にこなせる。"]
 			id: "272F61CDA6380050"
 			rewards: [{
 				id: "76EFAAEFF7B5010A"
@@ -3294,7 +3294,7 @@
 		}
 		{
 			dependencies: ["6561B5CD3C72BBAE"]
-			description: ["&7Crafting Co-Processing Units increase the speed at which Pattern Providers put items into the adjacent machine. They do not increase crafting speed, if the machine is too slow."]
+			description: ["&7並列クラフトユニットは、パターンプロバイダーが隣接する機械にアイテムを送り込む速度を上げる。機械自体が遅い場合、クラフト速度は上がらない。"]
 			id: "755C8CB813A610CE"
 			rewards: [{
 				id: "67F28B16F0860A5B"
@@ -3311,7 +3311,7 @@
 		}
 		{
 			dependencies: ["6561B5CD3C72BBAE"]
-			description: ["&7Similar to storage cells, these Crafting Storage blocks, have bytes too. This means, the bigger and more complicated your Pattern is, the more bytes are consumed. This obviously also increases with the amount you craft an item."]
+			description: ["&7ストレージセルと同様に、これらのクラフトストレージブロックにもバイト容量がある。つまり、パターンが大きく複雑になるほど、多くのバイトを消費する。当然、クラフトする個数が増えるほど消費量も増える。"]
 			id: "012D045CC6FC44D0"
 			rewards: [{
 				id: "048E2B0D04C5F806"
@@ -3443,7 +3443,7 @@
 		}
 		{
 			dependencies: ["3A37B0D15CBE248A"]
-			description: ["&7Now i want you to be honest with me, why would you EVER need this much crafting storage?????"]
+			description: ["&7正直に答えてほしい。いったい何をしたら、こんなに大量のクラフトストレージが必要になるんだ？？？？？"]
 			id: "6872B0B2F3FEB3BB"
 			rewards: [{
 				id: "17DD33EA3921BE30"
@@ -3463,7 +3463,7 @@
 				"0EF8916F6F832917"
 				"275B3ADEFB7FE735"
 			]
-			description: ["&7This thing is basically a Import bus and a Export bus in one."]
+			description: ["&7これは要するに、インポートバスとエクスポートバスがひとつになったものだ。"]
 			id: "341E6DC3142F8D67"
 			rewards: [{
 				id: "717DD42CF95E3631"
@@ -3480,7 +3480,7 @@
 		}
 		{
 			dependencies: ["0EF8916F6F832917"]
-			description: ["&7Export busses send items from the ME System &lOUT&r &7of the System"]
+			description: ["&7エクスポートバスはMEシステムのアイテムをシステムの&l外へ&r &7送り出す"]
 			id: "7C5B6A6798EFB9DF"
 			rewards: [{
 				id: "2DD27E7C37E5D160"
@@ -3497,7 +3497,7 @@
 		}
 		{
 			dependencies: ["275B3ADEFB7FE735"]
-			description: ["&7Import Buses take items out of inventories and brings them &linto&r &7the ME system"]
+			description: ["&7インポートバスはインベントリからアイテムを取り出し、MEシステムの&l中へ&r &7送り込む"]
 			id: "5FC57A6A135DC8F7"
 			rewards: [{
 				id: "253153DA8CFCE1B4"
@@ -3514,7 +3514,7 @@
 		}
 		{
 			dependencies: ["341E6DC3142F8D67"]
-			description: ["&7The Storage Bus is a very unique AE2 block, as it can make any storage that it is connected to, into a \"Storage Cell\". This means you can format it, you can access it from your AE2 system and you can also filter it, via Storages buses, like the Tag Storage bus."]
+			description: ["&7ストレージバスは非常にユニークなAE2ブロックで、接続した任意のストレージを「ストレージセル」にできる。つまり、フォーマットしたり、AE2システムからアクセスしたり、ストレージバス(タグ)のようなストレージバスでフィルターをかけたりもできる。"]
 			id: "67A681FD26A6CEC3"
 			rewards: [{
 				count: 2
@@ -3532,7 +3532,7 @@
 		}
 		{
 			dependencies: ["0CC65A484FBC8631"]
-			description: ["&7Same as the Terminal before, just with a crafting Grid."]
+			description: ["&7前のターミナルと同じだが、クラフトグリッドが付いている。"]
 			icon: {
 				Count: 1
 				id: "ae2:wireless_crafting_terminal"
@@ -3590,7 +3590,7 @@
 		}
 		{
 			dependencies: ["4C4938A6253E94EE"]
-			description: ["&7One of the two components for a Quantum Link Chamber."]
+			description: ["&7クァンタムリンクチェンバーを構成する2つの部品のうちのひとつ。"]
 			id: "6BACD7084BB795B0"
 			rewards: [{
 				id: "1D0470108CAFD578"
@@ -3608,7 +3608,7 @@
 		}
 		{
 			dependencies: ["4C4938A6253E94EE"]
-			description: ["&7One of the two components for a Quantum Link Chamber."]
+			description: ["&7クァンタムリンクチェンバーを構成する2つの部品のうちのひとつ。"]
 			id: "1DBAA45791630D40"
 			rewards: [{
 				id: "7DF47A03C565C6EA"
@@ -3649,7 +3649,7 @@
 		}
 		{
 			dependencies: ["06A587267F284FC8"]
-			description: ["&7The Magnet card gives insane utility to the Wireless Terminal. Not only are you the Number one Thief, but you can also pick up items from incredibly far away, you can even choose if it sends the items into your ME system or into your inventory, there is nothing that makes Mining easier!"]
+			description: ["&7マグネットカードは無線ターミナルに桁外れの利便性をもたらす。ナンバーワンの泥棒になれるだけでなく、とてつもなく遠くのアイテムまで拾える。拾ったアイテムをMEシステムに送るかインベントリに入れるかも選べる。これほど採掘を楽にするものはない！"]
 			id: "7533888FB2ED079B"
 			rewards: [
 				{
@@ -3678,7 +3678,7 @@
 				"3D550CD9EEE29E6F"
 			]
 			dependency_requirement: "all_started"
-			description: ["&7Acceleration Cards are the best friend of anyone who likes not wasting their time watching some Inscribers do their job. They are a Must-Have for anyone who plans big."]
+			description: ["&7加速カードは、刻印機が働くのをただ眺めて時間を無駄にしたくない人の親友だ。大きな計画を立てる人には必須アイテム。"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "40540D5FA0B7D7F4"
@@ -3699,7 +3699,7 @@
 		}
 		{
 			dependencies: ["2AA2D0140E9B0F88"]
-			description: ["&7The Wireless Terminal is the first step towards access to all of your storage. It can only access the Storage and can't craft."]
+			description: ["&7無線ターミナルは、すべてのストレージにアクセスするための第一歩だ。ストレージへのアクセスしかできず、クラフトはできない。"]
 			id: "0CC65A484FBC8631"
 			rewards: [{
 				id: "2137AE8FA68896B6"
@@ -3717,7 +3717,7 @@
 		}
 		{
 			dependencies: ["06A587267F284FC8"]
-			description: ["&7Makes you store more energy into your Terminal."]
+			description: ["&7ターミナルにより多くのエネルギーを蓄えられるようになる。"]
 			id: "17F7769F7E8AED32"
 			rewards: [{
 				id: "0BFB117EBB17D7C8"
@@ -3734,7 +3734,7 @@
 		}
 		{
 			dependencies: ["17F7769F7E8AED32"]
-			description: ["&7Same thing but even bigger energy storage."]
+			description: ["&7同じものだが、エネルギー容量がさらに大きい。"]
 			id: "35EF2F2766F8D9C1"
 			rewards: [{
 				id: "564F8D731682F62F"
@@ -3765,7 +3765,7 @@
 				"6BACD7084BB795B0"
 				"1DBAA45791630D40"
 			]
-			description: ["&7The Matter Condenser can be used to make Singularities, as a trash can and also to make Matter Balls, used by the Matter Cannon, a pretty fun and lethal Ranged weapon."]
+			description: ["&7マターコンデンサーは、シンギュラリティの作成、ゴミ箱、そしてマターキャノンで使う物質ボールの作成に使える。マターキャノンはかなり楽しく、殺傷力も高い遠距離武器だ。"]
 			id: "0A623086FF2017E3"
 			rewards: [{
 				id: "0828B9ED0019A487"
@@ -3782,7 +3782,7 @@
 		}
 		{
 			dependencies: ["7387F332F811734B"]
-			description: ["&7This Terminal can access every single Pattern Provider that you have in your AE2 System. It is a great tool for massive Systems with many duplicate Machines and such."]
+			description: ["&7このターミナルは、AE2システム内のすべてのパターンプロバイダーにアクセスできる。同じ機械を多数並べた大規模システムなどに最適なツールだ。"]
 			id: "5F53EDEFAADB7C1F"
 			rewards: [{
 				id: "47FEC6449096C2C5"
@@ -3799,7 +3799,7 @@
 		}
 		{
 			dependencies: ["7387F332F811734B"]
-			description: ["&7Pattern Providers are placed next to machines to make them send the items from the Processing Pattern to the Machine. They also collect the items, if able."]
+			description: ["&7パターンプロバイダーは機械の隣に設置し、処理パターンのアイテムをその機械へ送り込ませる。可能であれば、完成品の回収も行う。"]
 			id: "5E520FA94363E9E9"
 			rewards: [{
 				id: "42E0D9CF31C0D0BB"
@@ -3816,7 +3816,7 @@
 		}
 		{
 			dependencies: ["5E520FA94363E9E9"]
-			description: ["&7This has 4x the Slots the normal Pattern Provider has, great value!"]
+			description: ["&7通常のパターンプロバイダーの4倍のスロットを持つ。お得！"]
 			icon: "extendedae:ex_pattern_provider"
 			id: "249D86491E0FDC89"
 			rewards: [{
@@ -3905,7 +3905,7 @@
 		}
 		{
 			dependencies: ["6B5493F80C24051C"]
-			description: ["&7The Wireless Connector is the greatest way of saving you from a Spaghetti base. Simply pair them in a 255 block range and load both parts and you will be fine."]
+			description: ["&7無線接続器は、スパゲッティ配線だらけの拠点から救ってくれる最高の手段だ。255ブロックの範囲内でペアリングし、両側をチャンクロードしておけば問題ない。"]
 			hide_dependency_lines: false
 			id: "62813BD0CE2CC2A4"
 			rewards: [{
@@ -3924,7 +3924,7 @@
 		}
 		{
 			dependencies: ["62813BD0CE2CC2A4"]
-			description: ["&7This is used to pair two Wireless Connectors together."]
+			description: ["&72つの無線接続器をペアリングするのに使う。"]
 			id: "0D898949477581C8"
 			rewards: [{
 				id: "49092C7D0AB10809"
@@ -3941,7 +3941,7 @@
 		}
 		{
 			dependencies: ["3B33284690D03544"]
-			description: ["&7You have older lower tier Storage Cells you wanna get empty? This is the item for you, increase the speed with Acceleration Cards."]
+			description: ["&7中身を空にしたい古い低ティアのストレージセルがある？そんなときはこのアイテム。加速カードで速度を上げられる。"]
 			id: "2D3436BB20BE002B"
 			rewards: [{
 				id: "5A98B26E8DA2AB1C"
@@ -3981,7 +3981,7 @@
 		}
 		{
 			dependencies: ["1E4939F30B9D32CE"]
-			description: ["&7Whilst not the best for shanking, its great for making Cable Anchors"]
+			description: ["&7人を刺すのには向いていないが、ケーブルアンカー作りには最適"]
 			id: "7BCD721A386D6E71"
 			rewards: [{
 				id: "46D9E106B16455D0"
@@ -4019,7 +4019,7 @@
 		}
 		{
 			dependencies: ["7BCD721A386D6E71"]
-			description: ["&7These little guys are used to seperate cables. Sometimes you dont want to have a cable touch another, so you use one of these."]
+			description: ["&7こいつらはケーブル同士を分けるのに使う。ケーブル同士を接触させたくないときに、これを使おう。"]
 			id: "1D4ADBA7D05B0956"
 			rewards: [{
 				id: "38E6AAA689B1E472"
@@ -4036,7 +4036,7 @@
 		}
 		{
 			dependencies: ["1D4ADBA7D05B0956"]
-			description: ["&7Don't like Cables everywhere? Every block can be made into a Facade, so you can hide cables efficiently."]
+			description: ["&7ケーブルがそこらじゅうにあるのは嫌？どんなブロックでも外装にできるので、ケーブルを効率よく隠せる。"]
 			id: "213BDCCBB6F814D6"
 			rewards: [{
 				id: "6EB657C03BE510E8"
@@ -4059,7 +4059,7 @@
 		}
 		{
 			dependencies: ["06A587267F284FC8"]
-			description: ["&7Now you may ponder as to how you can charge your Terminal effectively. The Easiest way is a Battery Box from Tech reborn. Once you have made it Quantum entangled, you no longer need to charge it, as it draws power from the AE2 System itself."]
+			description: ["&7さて、ターミナルを効率よく充電する方法が気になっているかもしれない。最も簡単なのはTech Rebornの低圧蓄電装置だ。量子もつれ化してしまえば、AE2システム自体から電力を引くので、もう充電の必要はない。"]
 			icon: {
 				Count: 1
 				id: "ae2:energy_cell"
@@ -4089,7 +4089,7 @@
 		}
 		{
 			dependencies: ["0A623086FF2017E3"]
-			description: ["&7Filling the Matter condenser is best done with one of the Infinity Item Cells, as you don't need much to make them. They are not only great to export infinite cobble or water into the Matter condenser, but also great for a Recycler Setup from Tech Reborn. Highly recommended for making more than 1 Singularity."]
+			description: ["&7マターコンデンサーを満たすには、無限セルを使うのが一番だ。作るのに大した材料もいらない。無限の丸石や水をマターコンデンサーへエクスポートするのに最適なだけでなく、Tech Rebornの資源再生機のセットアップにも最適だ。シンギュラリティを2個以上作るなら強く推奨する。"]
 			icon: {
 				Count: 1
 				id: "extendedae:infinity_cell"
@@ -4148,7 +4148,7 @@
 		}
 		{
 			dependencies: ["566A147DB00F3067"]
-			description: ["&7There is two main ways of storing power. Many Players opt into not storing any, but the Energy Cells from AE2 or the Ender Cells(insert a Battery into them!) are the most commonly used ways to store."]
+			description: ["&7電力の貯蔵には主に2つの方法がある。多くのプレイヤーは貯蔵しない選択をするが、AE2のエナジーセルやエンダーセル（中にバッテリーを入れよう！）が最もよく使われる貯蔵手段だ。"]
 			icon: {
 				Count: 1
 				id: "ae2:energy_cell"
@@ -4183,7 +4183,7 @@
 		}
 		{
 			dependencies: ["0A623086FF2017E3"]
-			description: ["&7And not as bad for the environment."]
+			description: ["&7しかも環境にもそれほど悪くない。"]
 			id: "3495FBC4E864C0CE"
 			rewards: [{
 				id: "22B154CEE01591D1"
@@ -4201,7 +4201,7 @@
 		}
 		{
 			dependencies: ["3495FBC4E864C0CE"]
-			description: ["&7The Matter Cannon is a fun Ranged weapon that scales with Ranged damage."]
+			description: ["&7マターキャノンは遠距離ダメージに応じて威力が上がる、楽しい遠距離武器だ。"]
 			id: "386A729E1C52BA2F"
 			rewards: [{
 				id: "3E20308664532973"
@@ -4224,7 +4224,7 @@
 		{
 			can_repeat: true
 			dependencies: ["6BA81EEC6176D279"]
-			description: ["&7If you feel lucky, you may get your storage upgrade, or maybe not."]
+			description: ["&7運が良ければストレージのアップグレードが手に入るかも。手に入らないかも。"]
 			icon: {
 				Count: 1
 				id: "prominent:loot_box"
@@ -4285,6 +4285,6 @@
 			y: -6.0d
 		}
 	]
-	subtitle: ["AE2 and all of it's Addons!"]
+	subtitle: ["AE2とそのすべてのアドオン！"]
 	title: "&9 Applied Energistics 2"
 }

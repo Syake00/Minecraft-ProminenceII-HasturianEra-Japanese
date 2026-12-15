@@ -1330,7 +1330,7 @@
 		}
 		{
 			dependencies: ["6DFEDDFC27B1708C"]
-			description: ["&7You will need to kill these Creatures if you wanna Resummon the Decaying King again. Simply Smelt their Hearts into &4Demonite Chunks.&r"]
+			description: ["&7朽ち果てた王を再び召喚したいなら、この怪物たちを倒す必要がある。奴らの心臓を精錬するだけで&4デモナイトチャンクになる。&r"]
 			icon: "soulsweapons:withered_demon_heart"
 			id: "4BCD1F2BA84D70D7"
 			rewards: [{
@@ -1433,7 +1433,7 @@
 		}
 		{
 			dependencies: ["46D0AAEEB69E28B3"]
-			description: ["&7There is plenty of Bosses you can fight in the Nether, some lesser, some more of a Threat."]
+			description: ["&7ネザーには戦えるボスがたくさんいる。弱めのものもいれば、より大きな脅威となるものもいる。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "6DFEDDFC27B1708C"
@@ -1514,7 +1514,7 @@
 		}
 		{
 			dependencies: ["56D3A3CFEF28BF91"]
-			description: ["&ePyrite&r &7is one of the most important Ores in Prominence. You will need Pyrite to reforge your items to a better Tier. Be sure to mine as much as you can."]
+			description: ["&e黄鉄鉱&r&7は、プロミネンスで最も重要な鉱石の一つだ。アイテムをより上のティアへリフォージするには黄鉄鉱が必要になる。できるだけたくさん採掘しておこう。"]
 			id: "106CC409603CF580"
 			rewards: [
 				{
@@ -1541,7 +1541,7 @@
 		}
 		{
 			dependencies: ["56D3A3CFEF28BF91"]
-			description: ["&7Cinnabar is a crucial Component to most Aspiring Engineers and Network Designers."]
+			description: ["&7辰砂は、志高きエンジニアやネットワーク設計者の多くにとって欠かせない素材だ。"]
 			id: "2BC22D85AC835C6D"
 			rewards: [{
 				count: 32
@@ -1584,7 +1584,7 @@
 		}
 		{
 			dependencies: ["56D3A3CFEF28BF91"]
-			description: ["&7Though Lapis can be found in the Nether, its Reserves are quite limited, you find out."]
+			description: ["&7ラピスはネザーでも見つかるが、その埋蔵量はかなり限られていることに気づくだろう。"]
 			id: "24799CCC326B5B68"
 			rewards: [
 				{
@@ -1611,7 +1611,7 @@
 		}
 		{
 			dependencies: ["56D3A3CFEF28BF91"]
-			description: ["&7You know what this is, you know what you use it for."]
+			description: ["&7これが何かは知っているはずだ。何に使うかもわかっているだろう。"]
 			id: "6AE07BBF58A0BE64"
 			rewards: [{
 				count: 16
@@ -1630,7 +1630,7 @@
 		}
 		{
 			dependencies: ["56D3A3CFEF28BF91"]
-			description: ["&7You feel like you've seen this Material before, a long time ago, you dont know where it is from or what it does, but you do feel some sort of Nostalgia when touching it. It warms your Heart in an odd way."]
+			description: ["&7この素材は、ずっと昔にどこかで見たことがある気がする。どこから来たのか、何に使うのかはわからないが、触れるとどこか懐かしさを覚える。不思議な形で心が温まる。"]
 			id: "5D07AE294BBFED13"
 			rewards: [
 				{
@@ -1657,7 +1657,7 @@
 		}
 		{
 			dependencies: ["56D3A3CFEF28BF91"]
-			description: ["&7Sphalerite is a Ore containing Zinc and Sulfur, great for both, the stench is horrible though."]
+			description: ["&7閃亜鉛鉱は亜鉛と硫黄を含む鉱石で、どちらの入手にも最適だ。ただし悪臭はひどい。"]
 			id: "16DB148BA3164A6C"
 			rewards: [
 				{
@@ -1683,7 +1683,7 @@
 		}
 		{
 			dependencies: ["56D3A3CFEF28BF91"]
-			description: ["&7This Metal can be used just like Iron, it also has some own special uses."]
+			description: ["&7この金属は鉄と同じように使えるうえ、独自の特別な用途もある。"]
 			id: "6C2351611B49C31B"
 			rewards: [
 				{
@@ -1709,7 +1709,7 @@
 		}
 		{
 			dependencies: ["5C9B685683F1F505"]
-			description: ["&7This Assortment of Towers holds great Treasures inside for you to loot. Though, its current residents would disagree on who the Owner of that loot is."]
+			description: ["&7この塔の集まりの中には、略奪すべき素晴らしい財宝が眠っている。もっとも、今の住人たちは、その財宝の持ち主が誰かについて異論があるだろうが。"]
 			icon: "minecraft:polished_blackstone_bricks"
 			id: "4ADF894FEEDD93E4"
 			rewards: [
@@ -1811,7 +1811,7 @@
 		}
 		{
 			dependencies: ["0108C54E8DFF4373"]
-			description: ["&7Too annoying to barter? Just rob them, not just of their Gold but also of their life!"]
+			description: ["&7物々交換が面倒？なら奪えばいい。金だけでなく、命もな！"]
 			id: "05BDE171AC03527B"
 			rewards: [
 				{
@@ -1900,7 +1900,7 @@
 		}
 		{
 			dependencies: ["4ADF894FEEDD93E4"]
-			description: ["&7Kill as many as you can, some of these may have the Gilded Blackstone shards you need."]
+			description: ["&7できるだけ多く倒そう。必要な金メッキのブラックストーンの破片を持っているかもしれない。"]
 			icon: {
 				Count: 1
 				id: "minecraft:golden_axe"
@@ -2045,7 +2045,7 @@
 		}
 		{
 			dependencies: ["6DFEDDFC27B1708C"]
-			description: ["&7To find the Arena, simply explore the Nether near the Lava level."]
+			description: ["&7アリーナを見つけるには、ネザーの溶岩の高さ付近を探索しよう。"]
 			id: "26115F67C5E799DF"
 			rewards: [{
 				id: "3FE5F1F498A4720F"
@@ -2066,7 +2066,7 @@
 		}
 		{
 			dependencies: ["6DFEDDFC27B1708C"]
-			description: ["&7The Decaying Kingdom spawns in any Nether Biome. Use a Moonstone Compass to locate him!"]
+			description: ["&7朽ち果てた王国は、ネザーのどのバイオームにも生成される。ムーンストーンコンパスを使って彼の居場所を突き止めよう！"]
 			icon: "soulsweapons:boss_compass"
 			id: "50EA81AA3B7714E9"
 			rewards: [
@@ -2104,7 +2104,7 @@
 		}
 		{
 			dependencies: ["0108C54E8DFF4373"]
-			description: ["&7Blood Trinkets can be found in Bastion Remnants, these Trinkets are Vital for any Tank or Blood Death Knight and anything inbetween."]
+			description: ["&7血のトリンケットは砦の遺跡で見つかる。これらのトリンケットは、タンクや血のデスナイト、そしてその中間のあらゆるビルドにとって欠かせない。"]
 			id: "5D08172CBB91A031"
 			rewards: [
 				{
@@ -2129,7 +2129,7 @@
 		}
 		{
 			dependencies: ["5C9B685683F1F505"]
-			description: ["&7You've seen them all, thats it, book a better Tour guide next time! There is still much to find and explore!"]
+			description: ["&7これで全部見て回った。以上だ。次はもっといいツアーガイドを予約しよう！まだまだ見つけて探検すべきものはたくさんある！"]
 			id: "4A50D2B7B078220F"
 			rewards: [
 				{
@@ -2219,7 +2219,7 @@
 		}
 		{
 			dependencies: ["5C9B685683F1F505"]
-			description: ["&7Did Aliens build these?"]
+			description: ["&7これ、宇宙人が建てたのか？"]
 			icon: "minecraft:netherrack"
 			id: "08CB4E635F213187"
 			rewards: [
@@ -2260,7 +2260,7 @@
 		}
 		{
 			dependencies: ["56D3A3CFEF28BF91"]
-			description: ["&7These Gems are essential for any Tank Player. They give off an Aura as if it reflects your touch."]
+			description: ["&7この宝石は、あらゆるタンクプレイヤーにとって必須だ。まるで触れたものを映し返すかのようなオーラを放っている。"]
 			id: "6117CFB58B0046FA"
 			rewards: [
 				{
@@ -2286,7 +2286,7 @@
 		}
 		{
 			dependencies: ["46D0AAEEB69E28B3"]
-			description: ["&7There is plenty of Structures you can find that are fun to explore and can yield a lot of Resources. Try to find them all!"]
+			description: ["&7探検して楽しく、大量の資源を得られる構造物がたくさんある。すべて見つけてみよう！"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "5C9B685683F1F505"
@@ -2305,7 +2305,7 @@
 		}
 		{
 			dependencies: ["5C9B685683F1F505"]
-			description: ["&7An old Warrior, long past his Peak lays here. Best to not disturb. Or... is it?"]
+			description: ["&7全盛期をとうに過ぎた老戦士がここに眠る。邪魔しないのが一番だ。それとも……？"]
 			icon: "graveyard:lying_wither_skeleton"
 			id: "6B6F6C7F9DCDF904"
 			rewards: [
@@ -2407,7 +2407,7 @@
 		}
 		{
 			dependencies: ["3E63250DCB35FA89"]
-			description: ["&7What do you need this for? Power???? "]
+			description: ["&7これを何に使うって？パワー？？？？"]
 			id: "37471F11BB69BA89"
 			rewards: [
 				{
@@ -2460,7 +2460,7 @@
 		}
 		{
 			dependencies: ["08A63F0788D096E5"]
-			description: ["&7They spit at you, just how Llamas are, weird... maybe some distant Cousin."]
+			description: ["&7唾を吐きかけてくる。ラマと同じだ。変なの……遠い親戚かな。"]
 			id: "2D5AA976A898764D"
 			rewards: [
 				{

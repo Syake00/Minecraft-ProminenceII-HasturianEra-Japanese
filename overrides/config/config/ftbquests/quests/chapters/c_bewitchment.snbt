@@ -84,7 +84,7 @@
 		}
 		{
 			dependencies: ["5B558DB5BB091F2C"]
-			description: ["&7All Seeds can be obtained by breaking grass with a Hoe."]
+			description: ["&7すべての種は、クワで草を壊すと手に入る。"]
 			icon: "enchanted:blood_poppy"
 			id: "7B9DEDD5472F5240"
 			rewards: [{
@@ -571,7 +571,7 @@
 		}
 		{
 			dependencies: ["5B558DB5BB091F2C"]
-			description: ["&7One of the essential skills for a Witch is being able to create brews in cauldrons and kettles. "]
+			description: ["&7魔女にとって欠かせない技能のひとつは、大釜やケトルで薬を醸造できることだ。 "]
 			icon: "enchanted:witch_cauldron"
 			id: "522A912346A57666"
 			rewards: [{
@@ -645,7 +645,7 @@
 		}
 		{
 			dependencies: ["5B558DB5BB091F2C"]
-			description: ["&7Many resources used in the art of Witchcraft or other magical practices requires the extraction of magical properties or materials from seemingly mundane objects. This part details the two main processes; fume collection and distillation."]
+			description: ["&7魔術やその他の魔法の実践に使われる多くの資源は、一見ありふれた物から魔法の性質や素材を抽出することを必要とする。この部では、2つの主要な工程、煙の採集と蒸留について解説する。"]
 			icon: "enchanted:distillery"
 			id: "24DE04A86FFBCD7F"
 			tasks: [{
@@ -658,7 +658,7 @@
 		}
 		{
 			dependencies: ["03960BA1D1F04078"]
-			description: ["&7This brew can be thrown to cause all nearby animals to become infatuated."]
+			description: ["&7この薬を投げると、周囲の動物たちが皆恋に落ちる。"]
 			id: "6DB688073F8B6A2B"
 			rewards: [{
 				id: "20A9FE2C77E61E05"
@@ -676,7 +676,7 @@
 		}
 		{
 			dependencies: ["03960BA1D1F04078"]
-			description: ["&7This brew can be thrown to cause a branch to sprout from the ground where it lands."]
+			description: ["&7この薬を投げると、着地した地面から枝が生えてくる。"]
 			id: "1CAA0EB4954DA383"
 			rewards: [{
 				id: "0F25D540D98FB94B"
@@ -693,7 +693,7 @@
 		}
 		{
 			dependencies: ["03960BA1D1F04078"]
-			description: ["&7Drinking this brew will grant the ability to breathe underwater for a few minutes."]
+			description: ["&7この薬を飲むと、数分間水中で呼吸できるようになる。"]
 			id: "262A5DB9C87A0854"
 			rewards: [{
 				id: "5FBA15EAE0F14791"
@@ -951,7 +951,7 @@
 		}
 		{
 			dependencies: ["23C2C4580B40658E"]
-			description: ["&7Drop of luck is a liquid which enhances the luck of anybody who drinks it, and can be used in rites or the creation of magickal items. Its main uses are in brews."]
+			description: ["&7幸運の一滴は、飲んだ者の幸運を高める液体で、儀式や魔法のアイテムの作成にも使える。主な用途は薬の醸造だ。"]
 			id: "017FC45D6B891C91"
 			rewards: [
 				{
@@ -975,7 +975,7 @@
 		}
 		{
 			dependencies: ["23C2C4580B40658E"]
-			description: ["&7Golden Chalk is used to create the Heart Glyph of a magic circle, which must be right click to be activated. No rite will function without a heart glyph."]
+			description: ["&7金のチョークは魔法陣の中心となる「ハートグリフ」を描くのに使う。起動するには右クリックが必要だ。ハートグリフがなければ、どんな儀式も機能しない。"]
 			id: "13423182590A5B84"
 			rewards: [{
 				id: "661D441624FDB75D"
@@ -1057,7 +1057,7 @@
 		}
 		{
 			dependencies: ["23C2C4580B40658E"]
-			description: ["&7Otherwhere Chalk is a rich purple chalk, typically used for rites involving teleportation/transposition, relocation or the End of time(End)."]
+			description: ["&7異界のチョークは濃い紫色のチョークで、主にテレポート／転移、移動、あるいは時の終わり（エンド）に関わる儀式に使われる。"]
 			id: "1B8AC63851FE70A2"
 			rewards: [{
 				id: "3977C7C7C9DF4FBD"
@@ -1080,7 +1080,7 @@
 		}
 		{
 			dependencies: ["24DE04A86FFBCD7F"]
-			description: ["&7This section details the Witch Oven and its byproducts used for magical purposes."]
+			description: ["&7この節では、魔女のオーブンと、魔法の用途に使われるその副産物について解説する。"]
 			icon: "enchanted:fume_funnel"
 			id: "156FC17E34F3328E"
 			rewards: [
@@ -1135,7 +1135,7 @@
 		}
 		{
 			dependencies: ["50C40DFDA5D0FDFF"]
-			description: ["&7Birch is a tree of healing and protection. Due to its silvery appearance, this tree is sometimes called the \"White Lady of the Woods\" and is associated with the Goddess Brigid."]
+			description: ["&7シラカバは癒しと守護の木だ。その銀色の見た目から「森の白き貴婦人」と呼ばれることもあり、女神ブリギッドと結びつけられている。"]
 			id: "1BFA28FC4984B705"
 			rewards: [{
 				id: "2BDC5522410F081B"
@@ -1286,7 +1286,7 @@
 		}
 		{
 			dependencies: ["24DE04A86FFBCD7F"]
-			description: ["&7The Distillery and the ways it can be used to create magickal substances are detailed in this section."]
+			description: ["&7この節では、蒸留機と、それを使って魔法の物質を作る方法について解説する。"]
 			id: "392DD827C1A89426"
 			rewards: [
 				{
@@ -1388,7 +1388,7 @@
 		}
 		{
 			dependencies: ["392DD827C1A89426"]
-			description: ["&7Whilst mining Glowstone Dust is still an effective way, you can also create it with the Distillery."]
+			description: ["&7グロウストーンダストは採掘で入手するのも依然として有効だが、蒸留機で作ることもできる。"]
 			id: "19C640D645BCCFF5"
 			rewards: [{
 				id: "6E496702CC1E0EC7"
@@ -1562,7 +1562,7 @@
 		}
 		{
 			dependencies: ["3B45C160EDC3E1D7"]
-			description: ["&7This section details the process used to perform a circle magic rite."]
+			description: ["&7この節では、魔法陣の儀式を行う手順について解説する。"]
 			icon: {
 				Count: 1
 				id: "enchanted:golden_chalk"
@@ -1586,7 +1586,7 @@
 		}
 		{
 			dependencies: ["5B558DB5BB091F2C"]
-			description: ["&7Circle Magic is the Practice of using Chalk Circles or other materials in combination with foci items to collect magical energy from the environment and achieve the intended effect."]
+			description: ["&7魔法陣術とは、チョークで描いた魔法陣やその他の素材を焦点となるアイテムと組み合わせ、周囲から魔力を集めて目的の効果を得る術である。"]
 			icon: {
 				Count: 1
 				id: "enchanted:circle_talisman"
@@ -1660,7 +1660,7 @@
 		}
 		{
 			dependencies: ["4596FE789462F045"]
-			description: ["&7This section details rites intended to bind a magical effect or property to an object."]
+			description: ["&7この節では、魔法の効果や性質を物体に結びつける儀式について解説する。"]
 			icon: "minecraft:chain"
 			id: "307C0DD2A98811B5"
 			rewards: [{
@@ -1678,7 +1678,7 @@
 		}
 		{
 			dependencies: ["307C0DD2A98811B5"]
-			description: ["&7Use this rite to bind a familiar to yourself, which can give bonuses to witches."]
+			description: ["&7この儀式で使い魔を自分に結びつけよう。使い魔は魔女にボーナスを与えてくれる。"]
 			icon: {
 				Count: 1
 				id: "enchanted:arthana"
@@ -1697,7 +1697,7 @@
 		}
 		{
 			dependencies: ["307C0DD2A98811B5"]
-			description: ["&7This rite of binding is used to bind chalk circles of the correct configuration to a Circle Talisman. These circles can be placed in another location using the talisman, and the bound circle is released into the world."]
+			description: ["&7この束縛の儀式は、正しい配置のチョークの魔法陣を円環のタリスマンに結びつけるのに使う。結びつけた魔法陣はタリスマンを使って別の場所に設置でき、その魔法陣が世界に解き放たれる。"]
 			icon: "enchanted:circle_talisman"
 			id: "0C06A9C24B21904F"
 			rewards: [{
@@ -1715,7 +1715,7 @@
 		}
 		{
 			dependencies: ["4596FE789462F045"]
-			description: ["&7Using magicks to power an imbued object is known as charging. This works on players, creatures and inanimate objects."]
+			description: ["&7魔力を用いて力を宿した物体に力を与えることを「充填」という。これはプレイヤー、生き物、無生物のいずれにも作用する。"]
 			icon: "enchanted:attuned_stone"
 			id: "41D1D201D61A0913"
 			rewards: [{
@@ -1733,7 +1733,7 @@
 		}
 		{
 			dependencies: ["41D1D201D61A0913"]
-			description: ["&7Gather Power to imbue an attuned stone with magical energy. This stone can be used for various purposes such as substituting an altar or creating magical objects."]
+			description: ["&7力を集め、同調の石に魔力を注ぎ込む。この石は祭壇の代わりや魔法の物品の作成など、さまざまな用途に使える。"]
 			id: "07F0EF02D2614E5D"
 			rewards: [
 				{
@@ -1758,7 +1758,7 @@
 		}
 		{
 			dependencies: ["4596FE789462F045"]
-			description: ["&7Creature rites are used to change or limit the behaviour of creatures affected by the circle. Rites of this type can often be used for warding."]
+			description: ["&7生物の儀式は、魔法陣の影響下にある生き物の行動を変えたり制限したりするのに使う。この種の儀式は結界として使えることも多い。"]
 			icon: "minecraft:bat_spawn_egg"
 			id: "1597CAC3E8A7377E"
 			rewards: [{
@@ -1839,7 +1839,7 @@
 		}
 		{
 			dependencies: ["4596FE789462F045"]
-			description: ["&7Curses are a malicious form of circle magic intended to cause harm to a specific person over a sustained period of time."]
+			description: ["&7呪いは魔法陣術の悪意ある形態であり、特定の人物に長期間にわたって害を与えることを目的とする。"]
 			icon: "endrem:cursed_eye"
 			id: "51E951EE8CE87653"
 			rewards: [{
@@ -1857,7 +1857,7 @@
 		}
 		{
 			dependencies: ["51E951EE8CE87653"]
-			description: ["&7Curses at their core are the same as any other circle magic, however the level of the curse is increased by the skill of the caster. Witches and Warlokcs with a cat familiar or those who perform the rite with a coven will be more skilled at cursing others."]
+			description: ["&7呪いも本質的には他の魔法陣術と同じだが、呪いの強さは術者の技量によって高まる。猫の使い魔を持つ魔女やウォーロック、あるいは魔女集会と共に儀式を行う者は、より巧みに他者を呪える。"]
 			icon: "minecraft:skeleton_skull"
 			id: "279BB02B704D8149"
 			rewards: [{
@@ -1875,7 +1875,7 @@
 		}
 		{
 			dependencies: ["51E951EE8CE87653"]
-			description: ["&7The only known ways to lift a curse from an afflicted person are to perform the appropriate rite of curse removal."]
+			description: ["&7呪われた者から呪いを解く唯一知られた方法は、しかるべき解呪の儀式を行うことだ。"]
 			icon: "betterarcheology:creeper_fossil_head"
 			id: "14301CB90C114A3A"
 			rewards: [{
@@ -1893,7 +1893,7 @@
 		}
 		{
 			dependencies: ["4596FE789462F045"]
-			description: ["&7Some objects can be imbued with magickal properties to help the user. This is called an infusion."]
+			description: ["&7一部の物体には、使用者を助ける魔法の性質を宿らせることができる。これを「注入」という。"]
 			icon: "soulsweapons:infused_blackstone"
 			id: "5C6FEDC36F9CDCA3"
 			rewards: [{
@@ -1932,7 +1932,7 @@
 		}
 		{
 			dependencies: ["1597CAC3E8A7377E"]
-			description: ["&7Summon the familiar bound to the caster of the rite, causing them to teleport to the casting circle. This rite is capable of summoning dismissed or deceased familiars."]
+			description: ["&7儀式の術者に結びついた使い魔を召喚し、儀式の魔法陣へテレポートさせる。この儀式は、解放した使い魔や死んだ使い魔も召喚できる。"]
 			icon: "mcwholidays:cat_wall_deco_1"
 			id: "40DC2AD2DDB5CB21"
 			rewards: [{
@@ -1950,7 +1950,7 @@
 		}
 		{
 			dependencies: ["4596FE789462F045"]
-			description: ["&7Translocation Rites are aimed to transport objects from y to z. "]
+			description: ["&7転移の儀式は、物体をyからzへ運ぶことを目的とする。 "]
 			icon: {
 				Count: 1
 				id: "enchanted:otherwhere_chalk"
@@ -1974,7 +1974,7 @@
 		}
 		{
 			dependencies: ["7ECECF07C599F6CD"]
-			description: ["&7Transpose all usefull iron from underneath the circle to the surface, leaving behind the stone."]
+			description: ["&7魔法陣の真下にある有用な鉄をすべて地表へ転移させ、石だけを後に残す。"]
 			icon: "minecraft:raw_iron"
 			id: "748177D51D81616D"
 			rewards: [

@@ -45,7 +45,7 @@
   "spell.archers_expansion.frozen_pact.name": "凍結の契約",
   "spell.archers_expansion.frozen_pact.description": "対象の凍結ティックに応じてダメージを与え、{effect_duration}秒間その攻撃力を低下させる。",
   "spell.archers_expansion.frozen_shot.name": "凍結の一射",
-  "spell.archers_expansion.frozen_shot.description": "パッシブ: 対象に{effect_duration}秒間、霜効果を重ねがけする。",
+  "spell.archers_expansion.frozen_shot.description": "パッシブ: 対象に{effect_duration}秒間、霜効果をスタックさせる。",
   "spell.archers_expansion.winters_grip.name": "§5冬の握り",
   "spell.archers_expansion.winters_grip.description": "冬のトーテムを出現させ、敵を鈍化させる。死亡時に周囲の敵を凍結させる。",
   "effect.archers_expansion.enchanted_crystal_arrow": "クリスタルの矢",

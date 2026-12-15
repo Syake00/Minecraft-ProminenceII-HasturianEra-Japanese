@@ -241,7 +241,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &cネザーの第一の使者、ガントレット"
+			title: "&f &cネザーの第一の使者、ガントレット"
 			x: -12.204761904761916d
 			y: 2.3214285714285765d
 		}
@@ -339,7 +339,7 @@
 					value: 1L
 				}
 			]
-			title: "&f &9王の中の王、ナイトリッチ"
+			title: "&f &9王の中の王、ナイトリッチ"
 			x: -13.5d
 			y: -1.5d
 		}
@@ -442,7 +442,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &cブラックストーンゴーレム"
+			title: "&f &cブラックストーンゴーレム"
 			x: -11.949829931972808d
 			y: 4.00595238095238d
 		}
@@ -524,7 +524,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &9古の王者の遺品"
+			title: "&f &9古の王者の遺品"
 			x: -7.470068027210893d
 			y: 4.0d
 		}
@@ -600,7 +600,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &d虚無の柱、オブシディリス"
+			title: "&f &d虚無の柱、オブシディリス"
 			x: -7.470068027210893d
 			y: 2.0d
 		}
@@ -692,7 +692,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &dエルドリッチの眼"
+			title: "&f &dエルドリッチの眼"
 			x: -3.6384353741496867d
 			y: 2.030612244897938d
 		}
@@ -760,7 +760,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &9監獄の番人、コンジャンクティヴィウス"
+			title: "&f &9監獄の番人、コンジャンクティヴィウス"
 			x: -9.470068027210893d
 			y: 5.0d
 		}
@@ -865,7 +865,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &d堕ちし竜、ジャン"
+			title: "&f &d堕ちし竜、ジャン"
 			x: -9.470068027210893d
 			y: 2.5d
 		}
@@ -1556,7 +1556,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &d虚無のエッセンス、ヌル"
+			title: "&f &d虚無のエッセンス、ヌル"
 			x: -11.570068027210892d
 			y: 9.975d
 		}
@@ -1715,7 +1715,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &9&l顔なき者"
+			title: "&f &9&l顔なき者"
 			x: -4.758333333333333d
 			y: 15.607142857142861d
 		}
@@ -1791,7 +1791,7 @@
 					type: "dimension"
 				}
 			]
-			title: "&f &b大魔術師、メイガス"
+			title: "&f &b大魔術師、メイガス"
 			x: -13.18690476190477d
 			y: 12.714285714285708d
 		}
@@ -2032,7 +2032,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &c朽ち果てた王"
+			title: "&f &c朽ち果てた王"
 			x: -11.0d
 			y: -1.5d
 		}
@@ -2077,7 +2077,7 @@
 				"5B31D4D4029F1891"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&eMeet S'kellak at Vaaz to discuss the events after the Fallen Kings."]
+			description: ["&eヴァーズでスケラクと会い、堕ちし王たちの後の出来事について話し合おう。"]
 			hide_until_deps_complete: true
 			icon: "prominent:skellak_spawn_egg"
 			id: "7907D42E7950D773"
@@ -2217,7 +2217,7 @@
 		}
 		{
 			dependencies: ["6EEFBD329C02E34A"]
-			description: ["&7Resetting the Artifact skill tree can be done with the Primordial Scroll, similar to the Knowledge Scroll. You will need to buy this item from &6S'kellak&7 himself using a Cinderstone Trophy."]
+			description: ["&7アーティファクトのスキルツリーは、知識の巻物と同様に原初の巻物でリセットできる。このアイテムは&6スケラク&7本人からシンダーストーンのトロフィーで購入する必要がある。"]
 			id: "70718BBE282CD31E"
 			rewards: [{
 				id: "3907E20CB6E46FB3"

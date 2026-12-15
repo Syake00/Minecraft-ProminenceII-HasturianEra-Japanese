@@ -42,7 +42,7 @@
   "item.archers.ruby_heavy_crossbow": "ルビーの重クロスボウ",
   "item.archers.archer_spell_book": "弓術教本",
   "spell.archers.power_shot.name": "パワーショット",
-  "spell.archers.power_shot.description": "パッシブスキル: 矢が対象に{effect_duration}秒間「狩人の印」を付与し、被ダメージを5%%増加させる。最大{effect_amplifier}回まで重複する。",
+  "spell.archers.power_shot.description": "パッシブスキル: 矢が対象に{effect_duration}秒間「狩人の印」を付与し、被ダメージを5%%増加させる。最大{effect_amplifier}回までスタックする。",
   "effect.archers.hunters_mark": "マーク",
   "effect.archers.hunters_mark.description": "あらゆるダメージ源から受けるダメージが5%%増加する",
   "spell.archers.entangling_roots.name": "絡みつく根",

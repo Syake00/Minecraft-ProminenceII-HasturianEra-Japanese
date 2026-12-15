@@ -1,8 +1,8 @@
 {
   "item.sbprom.gu_mas_spawn_egg": "グマスのスポーンエッグ",
   "item.sbprom.scarecrow_spawn_egg": "サー・スカークロウのスポーンエッグ",
-  "item.sbprom.scarecrow_mythic_spawn_egg": "神話級サー・スカークロウのスポーンエッグ",
+  "item.sbprom.scarecrow_mythic_spawn_egg": "ミシック・サー・スカークロウのスポーンエッグ",
   "entity.sbprom.hasturmagus": "堕ちた大魔導師グマス",
   "entity.sbprom.scarecrow": "サー・スカークロウ",
-  "entity.sbprom.scarecrow_mythic": "サー・スカークロウ（神話級）"
+  "entity.sbprom.scarecrow_mythic": "サー・スカークロウ（ミシック）"
 }

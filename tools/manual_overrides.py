@@ -18,9 +18,10 @@ MANUAL = {
   'command.puffish_skills.skills.reset.success.single': '%2$sの%1$sカテゴリのタレントをすべてリセットしました',
   'command.puffish_skills.skills.reset.success.multiple': '%2$s人のプレイヤーの%1$sカテゴリのタレントをすべてリセットしました',
  },
- # Enhanced Boss Bars hides these names (the bar texture shows them), so they must stay empty in Japanese too.
+ # Enhanced Boss Bars replaces these names with custom-font glyphs (the boss-bar artwork) or empties them;
+ # Japanese must use the very same values, otherwise the vanilla ja_jp names would cover the artwork.
  'minecraft': {
-  'event.minecraft.raid': '', 'entity.minecraft.wither': '', 'entity.minecraft.ender_dragon': '',
+  'event.minecraft.raid': '\ue903', 'entity.minecraft.wither': '\ue901', 'entity.minecraft.ender_dragon': '\ue902',
   'event.minecraft.raid.raiders_remaining': '', 'event.minecraft.raid.victory': '', 'event.minecraft.raid.defeat': '',
  },
 }
@@ -48,7 +49,7 @@ MANUAL['simplyswords'] = {
  'item.simplyswords.empty_runic_slot': '◇§7  ルーンソケット',
  'item.simplyswords.empty_nether_slot': '◇§7  ネザーソケット',
  'item.simplyswords.filled_runic_slot': '[ ルーン融合の宝石 ]',
- **{f'item.simplyswords.{k}sworditem.tooltip1': f'固有スキル：{v}' for k, v in _UNIQUE.items()},
+ **{f'item.simplyswords.{k}sworditem.tooltip1': f'ユニーク効果：{v}' for k, v in _UNIQUE.items()},
  **{f'item.simplyswords.{k}sworditem.tooltip1': f'ルーンの力：{v}' for k, v in _RUNIC.items()},
 }
 

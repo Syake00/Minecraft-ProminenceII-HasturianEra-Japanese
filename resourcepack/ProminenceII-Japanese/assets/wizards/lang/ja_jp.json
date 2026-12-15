@@ -53,7 +53,7 @@
   "spell.wizards.arcane_missile.name": "秘術の弾",
   "spell.wizards.arcane_missile.description": "{pierce}体の対象を貫通するエネルギーの矢を2本放ち、{damage}の秘術呪文ダメージを与える。",
   "spell.wizards.arcane_blast.name": "秘術の炸裂",
-  "spell.wizards.arcane_blast.description": "対象を炸裂させ、{damage}の秘術ダメージを与える。秘術のチャージを付与し、{effect_amplifier}回まで重複する。",
+  "spell.wizards.arcane_blast.description": "対象を炸裂させ、{damage}の秘術ダメージを与える。秘術のチャージを付与し、{effect_amplifier}回までスタックする。",
   "effect.wizards.arcane_charge": "秘術のチャージ",
   "effect.wizards.arcane_charge.description": "秘術の呪文ダメージを増加させる",
   "spell.wizards.arcane_beam.name": "秘術のビーム",

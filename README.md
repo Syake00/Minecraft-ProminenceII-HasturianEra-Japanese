@@ -70,6 +70,11 @@ CurseForge の Modpack **Prominence™ II: Hasturian Era v4.1.12**（Minecraft 1
 | Kingdom of Vaaz | ヴァーズ王国 |
 | Cinders | シンダー |
 | Talent / Artifact | タレント / アーティファクト |
+| Common / Uncommon / Rare / Epic / Legendary / Mythic / Unique | コモン / アンコモン / レア / エピック / レジェンダリー / ミシック / ユニーク |
+| Rarity / Reforge / Affix / Socket | レアリティ / リフォージ / アフィックス / ソケット |
+| Critical / Haste / Buff / Debuff / Stack | クリティカル / ヘイスト / バフ / デバフ / スタック |
+
+ゲームで一般的に使われる用語はカタカナで統一しています（詳細は `docs/glossary.md`）。
 
 ## 再ビルド（開発者向け）
 `tools/` のスクリプトで再生成できます（作業データの準備が必要）。

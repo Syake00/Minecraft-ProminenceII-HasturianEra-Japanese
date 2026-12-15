@@ -427,6 +427,6 @@
   "emi_loot.archaeology.minecraft:archaeology/desert_well": "砂漠の井戸",
   "emi_loot.archaeology.minecraft:archaeology/ocean_ruin_cold": "冷たい海の海底遺跡",
   "emi_loot.archaeology.minecraft:archaeology/ocean_ruin_warm": "暖かい海の海底遺跡",
-  "emi_loot.archaeology.minecraft:archaeology/trail_ruins_common": "一般的なトレイル遺跡",
-  "emi_loot.archaeology.minecraft:archaeology/trail_ruins_rare": "希少なトレイル遺跡"
+  "emi_loot.archaeology.minecraft:archaeology/trail_ruins_common": "トレイル遺跡（コモン）",
+  "emi_loot.archaeology.minecraft:archaeology/trail_ruins_rare": "トレイル遺跡（レア）"
 }

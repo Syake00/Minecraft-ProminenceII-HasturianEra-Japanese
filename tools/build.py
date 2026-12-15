@@ -20,6 +20,7 @@ Writes:
 import json, os, re, sys, glob, shutil, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from manual_overrides import MANUAL, UPSTREAM_MISSING
+import icons
 
 W, R = sys.argv[1], sys.argv[2]
 M = json.load(open(f'{W}/merged.json'))
@@ -71,8 +72,7 @@ for uid, ja in tr.items():
     if en is None:
         continue
     ja = fix_json_wrap(en, ja)
-    if sorted(PUA.findall(en)) != sorted(PUA.findall(ja)) and not PUA.sub('', en).strip():
-        ja = en  # icon-only string (custom font glyphs): keep as is
+    ja = icons.repair(en, ja)  # restore custom-font icon glyphs
     check_pua(en, ja, uid)
     out[ns][k] = ja
     for other in dups.get(uid, []):
@@ -139,7 +139,7 @@ if os.path.isdir(f'{W}/books_eff'):
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import quests_tool as qt
 QD = f'{W}/ws/overrides/config/ftbquests/quests'
-qunits = json.load(open(f'{W}/quest_units.json'))
+qunits = json.load(open(f'{W}/quest_units_v2.json'))
 by_file = collections.defaultdict(dict)
 for uid, en in qunits.items():
     rel, line, kind = uid.split('#')
@@ -147,7 +147,7 @@ for uid, en in qunits.items():
     if ja is None:
         issues['quest_missing'] += 1
         continue
-    ja = fix_json_wrap(en, ja)
+    ja = icons.repair(en, fix_json_wrap(en, ja))
     by_file[rel][int(line)] = (kind, en, ja)
 for dst_root in (f'{R}/overrides/config/ftbquests/quests', f'{R}/overrides/config/config/ftbquests/quests'):
     if os.path.isdir(dst_root):

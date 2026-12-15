@@ -76,7 +76,7 @@
 		}
 		{
 			dependencies: ["0AD9BE143D39268F"]
-			description: ["You may also hold the channeler in your off hand and a block of your chosen metal to work."]
+			description: ["チャネラーをオフハンドに持ち、選んだ金属のブロックを手に持っても機能する。"]
 			id: "1780D396DC014BA0"
 			rewards: [
 				{
@@ -446,7 +446,7 @@
 		}
 		{
 			dependencies: ["4CA7E7DA58B3B6C7"]
-			description: ["The ingredients to summon the bosses are in your Grimoire."]
+			description: ["ボスを召喚するための素材はグリモワールに載っている。"]
 			id: "719EE06DB5C14C73"
 			rewards: [{
 				id: "3BB1615C5B551B58"

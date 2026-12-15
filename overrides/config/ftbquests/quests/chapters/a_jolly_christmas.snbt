@@ -178,7 +178,7 @@
 		}
 		{
 			dependencies: ["33961F7EE650AA60"]
-			description: ["&7Finish the Getting started Chapter to start this."]
+			description: ["&7「はじめに」の章を終えると開始できる。"]
 			icon: "supplementaries:present_blue"
 			id: "5B9554845637A3A5"
 			rewards: [
@@ -227,7 +227,7 @@
 				"1307A8EF388ECDB3"
 				"3A8C4B633BAF1EFF"
 			]
-			description: ["&7Hope you dont have a nut allergy!"]
+			description: ["&7ナッツアレルギーじゃないといいけど！"]
 			hide_dependency_lines: true
 			icon: "supplementaries:present_green"
 			id: "61AAC3E69CD1C096"
@@ -339,7 +339,7 @@
 		}
 		{
 			dependencies: ["6284194862D6FBA9"]
-			description: ["&7The Prominence Team thanks you for playing the Pack. We wish you a Merry Christmas and a great end of the Year!"]
+			description: ["&7このパックを遊んでくれて、プロミネンスチーム一同心より感謝している。メリークリスマス、そして良い年末を！"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			icon: "minecraft:nether_star"

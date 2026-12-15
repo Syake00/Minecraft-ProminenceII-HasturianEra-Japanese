@@ -255,7 +255,7 @@
 		}
 		{
 			dependencies: ["0D23A31DAF3866F4"]
-			description: ["&eCan be cell crafted with Guts and Monster Cells."]
+			description: ["&e臓物とモンスターセルを使ってセルクラフトできる。"]
 			id: "447E7AA3CB192FE4"
 			rewards: [{
 				count: 10
@@ -493,7 +493,7 @@
 		}
 		{
 			dependencies: ["7FA12D0EE258394E"]
-			description: ["&7Getting to Concierge means finding the Portal to the Black Bridge."]
+			description: ["&7コンシェルジュのもとへ行くには、黒の橋へ通じるポータルを見つける必要がある。"]
 			icon: "minecells:hardstone"
 			id: "5D643BB63647DB8A"
 			tasks: [{
@@ -506,7 +506,7 @@
 		}
 		{
 			dependencies: ["5D643BB63647DB8A"]
-			description: ["&7There is not much in this Dimension. Only a Bridge and something to kill. The question is, is it you, or him?"]
+			description: ["&7このディメンションにはほとんど何もない。あるのは橋と、倒すべき相手だけだ。問題は、倒れるのはお前か、それとも奴か、だ。"]
 			icon: {
 				Count: 1
 				id: "minecells:black_bridge_doorway"
@@ -622,7 +622,7 @@
 		}
 		{
 			dependencies: ["3C8D91F2793CECAD"]
-			description: ["&7Like the Elevators in Minecells? You can make them yourself!"]
+			description: ["&7Minecellsのエレベーターが気に入った？自分で作ることもできる！"]
 			id: "033D13B0BF22DB3D"
 			rewards: [{
 				id: "0875AA681088B43A"

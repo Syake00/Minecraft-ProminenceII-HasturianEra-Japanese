@@ -20,7 +20,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["&eOnly available through October 20th to November 12th"]
+			description: ["&e10月20日から11月12日までの期間限定"]
 			hide_until_deps_complete: true
 			id: "2A009494CC293B5B"
 			shape: "hexagon"
@@ -385,7 +385,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &e&lサー・スカークロウ"
+			title: "&f &e&lサー・スカークロウ"
 			x: 7.5d
 			y: -2.1428571428571423d
 		}
@@ -492,7 +492,7 @@
 		}
 		{
 			dependencies: ["078928DAA8041116"]
-			description: ["&7Kill mythic Scarcrow inside of the mythic challenges."]
+			description: ["&7ミシックチャレンジでミシックのかかしを倒そう。"]
 			id: "761B36B26BD29164"
 			rewards: [
 				{
@@ -524,13 +524,13 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&4神話級チャレンジ：神話級のかかしを倒せ"
+			title: "&4ミシックチャレンジ：ミシックのかかしを倒せ"
 			x: 7.5d
 			y: -6.5d
 		}
 		{
 			dependencies: ["761B36B26BD29164"]
-			description: ["&7You have defeated him in the hourglass!"]
+			description: ["&7砂時計の中で彼を倒した！"]
 			id: "3835E61640C18A50"
 			rewards: [
 				{

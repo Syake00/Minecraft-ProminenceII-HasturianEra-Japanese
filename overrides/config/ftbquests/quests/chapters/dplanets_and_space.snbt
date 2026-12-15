@@ -107,7 +107,7 @@
 	quests: [
 		{
 			dependencies: ["42FC53378D56597B"]
-			description: ["&7To get Oxygen into Oxygen Tanks, you will need to make an Oxygen Loader (or blow really hard into the Oxygen tank)."]
+			description: ["&7酸素ボンベに酸素を入れるには、酸素充填機を作る必要がある（あるいは酸素ボンベに思いっきり息を吹き込むか）。"]
 			id: "53B4836305AC0168"
 			rewards: [
 				{
@@ -132,7 +132,7 @@
 		}
 		{
 			dependencies: ["747BCE95831AF745"]
-			description: ["&7Space is a very Hostile place to be. To be safe and to be able to breathe, you will need a Space Suit. This space suit can later be upgraded to even have a Jet Propulsion system, handy!"]
+			description: ["&7宇宙はとても過酷な場所だ。安全に、そして呼吸できるようにするには宇宙服が必要になる。この宇宙服は後でジェット推進システムまで搭載できるようアップグレードできる。便利！"]
 			id: "3C29BA7613157D20"
 			rewards: [{
 				id: "319BC89EC3932E07"
@@ -196,7 +196,7 @@
 				"2012F2D2C2F62460"
 				"3C29BA7613157D20"
 			]
-			description: ["&7Congrats on making your first rocket! This thing will bring you into Orbit and to the moon if you want to. Any planet has an orbit so you can make a Space Station in any of them. To make a Space Station, simply bring enough steel, ostrum or desh with you. Different Space Stations above different planets need different amounts of Resources."]
+			description: ["&7初めてのロケット完成おめでとう！これがあれば軌道上へ、望むなら月へも行ける。どの惑星にも軌道があるので、どこにでも宇宙ステーションを作れる。宇宙ステーションを作るには、十分な量の鋼鉄、オストラム、またはデッシュを持っていけばいい。惑星ごとに、その上空の宇宙ステーションに必要な資源の量は異なる。"]
 			id: "646AB33B769E10F0"
 			rewards: [{
 				id: "0E754DF514384978"
@@ -212,13 +212,13 @@
 				}
 				type: "item"
 			}]
-			title: "&2一等級ロケット"
+			title: "&2ティア1ロケット"
 			x: -3.0d
 			y: -18.5d
 		}
 		{
 			dependencies: ["747BCE95831AF745"]
-			description: ["&7This neat and handy helper can load Rockets with fuel so you dont have to!"]
+			description: ["&7この気の利いた便利な助っ人が、代わりにロケットへ燃料を補給してくれる！"]
 			id: "21BC243BF1FABADD"
 			rewards: [
 				{
@@ -257,7 +257,7 @@
 		}
 		{
 			dependencies: ["1ACCF86D17FF8A56"]
-			description: ["&7The Nasa Workbench is used to craft Rockets. All Rockets use the same Recipe Layout, the only thing that changes is the level of material."]
+			description: ["&7ロケット作業台はロケットのクラフトに使う。すべてのロケットはレシピの配置が同じで、変わるのは素材のランクだけだ。"]
 			id: "367AFF3976F8FB3B"
 			rewards: [{
 				id: "42F2D5F398173BB2"
@@ -276,7 +276,7 @@
 		}
 		{
 			dependencies: ["4C291EE69F12BEE7"]
-			description: ["&7You will need a ton of these things. They are used for nearly all Recipes."]
+			description: ["&7これは大量に必要になる。ほぼすべてのレシピに使われる。"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "1ACCF86D17FF8A56"
@@ -307,7 +307,7 @@
 		}
 		{
 			dependencies: ["6E9F5146EA3F505F"]
-			description: ["&7Well you're already here, right?"]
+			description: ["&7まあ、もうここにいるよね？"]
 			id: "60526E15B6F891CB"
 			rewards: [{
 				id: "1C105076D7FCAB36"
@@ -326,7 +326,7 @@
 		}
 		{
 			dependencies: ["60526E15B6F891CB"]
-			description: ["&7Find an Earth Globe"]
+			description: ["&7地球の模型を見つける"]
 			id: "64A24BA1CE6EBC76"
 			rewards: [{
 				id: "3D63815DFC6F744D"
@@ -343,7 +343,7 @@
 		}
 		{
 			dependencies: ["60526E15B6F891CB"]
-			description: ["&7Ah Oil, this sticky liquid is used to make Fuels of many kinds, you will need a lot of this to reach all the Planets."]
+			description: ["&7ああ、石油。このねばねばした液体はさまざまな燃料の原料になる。すべての惑星に到達するには大量に必要だ。"]
 			id: "7A1306391AFACB4A"
 			rewards: [
 				{
@@ -387,7 +387,7 @@
 		}
 		{
 			dependencies: ["379855C491135950"]
-			description: ["&7There is many ways of getting Iron and Steel Compressed. Best one is using the Tech Reborn Compressor, as you can overclock it to ludicrous speeds."]
+			description: ["&7鉄や鋼鉄を圧縮する方法はたくさんある。最良なのはTech Rebornの圧縮機を使うことで、オーバークロックすればとんでもない速度になる。"]
 			hide_until_deps_complete: true
 			id: "4C291EE69F12BEE7"
 			rewards: [
@@ -463,7 +463,7 @@
 		}
 		{
 			dependencies: ["1ACCF86D17FF8A56"]
-			description: ["&7Similar to its thicker Counterpart, these are essential Components to your progression."]
+			description: ["&7より太い相方と同じく、これも進行に欠かせない部品だ。"]
 			hide_until_deps_complete: true
 			icon: "modern_industrialization:steel_rod"
 			id: "236CCB0ADACB8818"
@@ -493,7 +493,7 @@
 		}
 		{
 			dependencies: ["4C291EE69F12BEE7"]
-			description: ["&7You can Obtain Steel by smelting Iron in a Blast Furnace. There is other ways but this is the best way by far as its cheap and easy."]
+			description: ["&7鋼鉄は溶鉱炉で鉄を精錬すると入手できる。他の方法もあるが、安くて簡単なので、これが断然ベストだ。"]
 			id: "72493396FD36826B"
 			rewards: [{
 				id: "75A757016DF6E33D"
@@ -511,7 +511,7 @@
 		}
 		{
 			dependencies: ["379855C491135950"]
-			description: ["&7Getting Power can be a tricky endeavor. Start with a Coal Generator."]
+			description: ["&7電力の確保は厄介な仕事になりがちだ。まずは火力発電機から始めよう。"]
 			id: "72CB4FBC4005E9EE"
 			rewards: [
 				{
@@ -537,7 +537,7 @@
 		}
 		{
 			dependencies: ["379855C491135950"]
-			description: ["&7Ad Astra Machines work with any Power from any other Mod. You do not have to rely on Ad Astra's Power generation. Best Cables for you to use are Tech Reborn's, preferably their Glass Fiber Cables "]
+			description: ["&7Ad Astraの機械は、他のどのMODの電力でも動く。Ad Astraの発電に頼る必要はない。使うならTech Rebornのケーブル、できればガラスファイバーケーブルが最適だ "]
 			icon: "create:electron_tube"
 			id: "52DA21D7B8633C9F"
 			rewards: [{
@@ -562,7 +562,7 @@
 		}
 		{
 			dependencies: ["1ACCF86D17FF8A56"]
-			description: ["&7To use all of that Oil you got, you will need to make a Fuel Refinery. Make sure to make quite a lot as you will need it later."]
+			description: ["&7手に入れた石油を使うには、燃料精製機を作る必要がある。後で必要になるので、かなりの量を作っておこう。"]
 			id: "25C25B9F2A214DF5"
 			rewards: [
 				{
@@ -643,7 +643,7 @@
 		}
 		{
 			dependencies: ["23AAC569624355D8"]
-			description: ["&7These things hold gases, not so great for liquids though."]
+			description: ["&7これは気体を保持する。液体にはあまり向いていないけど。"]
 			id: "1DC44922FC0C2FB0"
 			rewards: [{
 				id: "641A34AFF38225E6"
@@ -677,7 +677,7 @@
 		}
 		{
 			dependencies: ["23AAC569624355D8"]
-			description: ["&7The problem with other Planets is that they don't have Oxygen, i know, shocker - this is why you will need Oxygen Tanks, they supply you with the needed Oygen to be able to explore the planetss"]
+			description: ["&7他の惑星の問題点は、酸素がないことだ。わかってる、衝撃の事実だよね。だから酸素ボンベが必要になる。惑星を探索するのに必要な酸素を供給してくれる"]
 			id: "540BFBB8E54C128D"
 			rewards: [{
 				id: "33FF7D4A4B90DB94"
@@ -758,7 +758,7 @@
 		}
 		{
 			dependencies: ["236CCB0ADACB8818"]
-			description: ["&7Fans will become more useful once you have visited your first Celestial Body. Two of them will do for now."]
+			description: ["&7ファンは最初の天体を訪れた後で、もっと役に立つようになる。今のところは2つあれば十分だ。"]
 			id: "42FC53378D56597B"
 			rewards: [
 				{
@@ -785,7 +785,7 @@
 		}
 		{
 			dependencies: ["236CCB0ADACB8818"]
-			description: ["&7The Engine Frame is the main component for the Steel Engine, make sure to make a couple engine frames."]
+			description: ["&7エンジンフレームは鋼鉄のエンジンの主要な部品だ。エンジンフレームはいくつか作っておこう。"]
 			id: "410B3889B1ABF0C6"
 			rewards: [{
 				id: "6AF9BF9EA696CEAB"
@@ -822,7 +822,7 @@
 		}
 		{
 			dependencies: ["1ACCF86D17FF8A56"]
-			description: ["&7Every Rocket requires 4 Fins - that makes 16 Fins for all 4 Rocket Tiers."]
+			description: ["&7ロケット1機につきフィンが4枚必要。つまり4つのティアすべてで16枚になる。"]
 			id: "24B07E71BD4FEF9E"
 			rewards: [{
 				id: "32FB5AC1B480E6AB"
@@ -841,7 +841,7 @@
 		}
 		{
 			dependencies: ["1ACCF86D17FF8A56"]
-			description: ["&7This is an integral part of all Rockets. You will need a total of 4 - one for each Tier of Rocket."]
+			description: ["&7これはすべてのロケットに不可欠な部品だ。ロケットのティアごとに1つ、合計4つ必要になる。"]
 			id: "255F7DB992A1A107"
 			rewards: [{
 				id: "691807D59D828758"
@@ -859,7 +859,7 @@
 		}
 		{
 			dependencies: ["747BCE95831AF745"]
-			description: ["&7Storing large quantities of Gas can be annoying as it would take multiple buckets. This item solves that issue."]
+			description: ["&7大量の気体を保管しようとすると、バケツが何個も必要で面倒だ。このアイテムがその問題を解決してくれる。"]
 			id: "5490F24ED175C3FC"
 			rewards: [{
 				id: "1E14948C108BF0F7"
@@ -880,7 +880,7 @@
 		}
 		{
 			dependencies: ["747BCE95831AF745"]
-			description: ["&7Whilst we live in a World full of Technology, there is also the power of magic. There is no need to fly every time when you can just bring a waystone."]
+			description: ["&7テクノロジーに満ちた世界に生きていても、魔法の力だってある。ウェイストーンを持っていけば、毎回飛んでいく必要はない。"]
 			id: "75C444F1E41D68C0"
 			rewards: [{
 				id: "13A41FFA0971B79B"
@@ -907,7 +907,7 @@
 		}
 		{
 			dependencies: ["747BCE95831AF745"]
-			description: ["&7If you wanna be the first one to the moon, you also gotta be the one to bring a flag. Otherwise noone would believe you. "]
+			description: ["&7月に一番乗りしたいなら、旗を持っていくのも自分でなきゃ。じゃないと誰も信じてくれないぞ。 "]
 			id: "7D60EFCB85D1FEEE"
 			rewards: [{
 				id: "76612CCA7C937B02"
@@ -932,7 +932,7 @@
 		}
 		{
 			dependencies: ["646AB33B769E10F0"]
-			description: ["&7Always has been."]
+			description: ["&7最初からずっとそうだったさ。"]
 			icon: "ad_astra:moon_globe"
 			id: "0F91CAABA5D00AF7"
 			rewards: [
@@ -1000,7 +1000,7 @@
 		}
 		{
 			dependencies: ["0F91CAABA5D00AF7"]
-			description: ["&7Just like the Villagers in the Overworld, something like a plague must have corrupted these beings. This \"Infection\" seems a bit more Eldritch in nature, best to not get close and pick them off from a distance."]
+			description: ["&7オーバーワールドの村人と同じく、疫病のようなものがこの者たちを蝕んだに違いない。この「感染」はより冒涜的な性質を帯びているようだ。近づかず、遠くから仕留めるのが一番だ。"]
 			icon: {
 				Count: 1
 				id: "ae2:fluix_sword"
@@ -1042,7 +1042,7 @@
 		}
 		{
 			dependencies: ["0F91CAABA5D00AF7"]
-			description: ["&7There is the proof that Cheese exists on the moon! And they called you a luna-tic..."]
+			description: ["&7月にチーズがあるという証拠がここに！それなのにみんな、君のことを「月に憑かれた変人（ルナティック）」呼ばわりしたんだ…"]
 			icon: "ad_astra:moon_cheese_ore"
 			id: "3AA20BECA0A67EFF"
 			rewards: [
@@ -1073,7 +1073,7 @@
 		}
 		{
 			dependencies: ["0F91CAABA5D00AF7"]
-			description: ["&7Desh can only be found on the Moon. It is a crucial Resource needed to get Tier 2 Rockets."]
+			description: ["&7デッシュは月でしか見つからない。ティア2ロケットを手に入れるのに欠かせない資源だ。"]
 			id: "73CD8E75D73EBF77"
 			rewards: [
 				{
@@ -1185,7 +1185,7 @@
 		}
 		{
 			dependencies: ["1ACCF86D17FF8A56"]
-			description: ["&7This Radio can actually play live music, great for ambience or a Party!"]
+			description: ["&7このラジオは実際にライブ音楽を流せる。雰囲気作りやパーティーに最適！"]
 			id: "4384A653D6DB590A"
 			rewards: [{
 				id: "0D06FFFD97D0E449"
@@ -1292,7 +1292,7 @@
 				}
 				type: "item"
 			}]
-			title: "&3二等級ロケット"
+			title: "&3ティア2ロケット"
 			x: -3.0d
 			y: -30.5d
 		}
@@ -1492,7 +1492,7 @@
 				"434CEEF75CA0F9DD"
 				"0E82BE6796216A9B"
 			]
-			description: ["&7This Tier of Rocket will enable you to go to Mercury and to Venus, whilst Mercury is quite uneventful, Venus holds a lot of riches."]
+			description: ["&7このティアのロケットで水星と金星へ行けるようになる。水星はかなり退屈な場所だが、金星には多くの富が眠っている。"]
 			id: "142DA24413D40E4E"
 			rewards: [{
 				id: "3A389C7F2F79A50E"
@@ -1508,7 +1508,7 @@
 				}
 				type: "item"
 			}]
-			title: "&4三等級ロケット"
+			title: "&4ティア3ロケット"
 			x: -3.0d
 			y: -45.0d
 		}
@@ -1796,7 +1796,7 @@
 				"696BFCF82A1548B3"
 				"643C958E7FDE2566"
 			]
-			description: ["&7This is the last tier of Rocket. With this thing, you can visit other Solar Systems."]
+			description: ["&7これが最後のティアのロケットだ。これがあれば、他の恒星系を訪れることができる。"]
 			id: "78329681F2A34FE3"
 			rewards: [{
 				id: "211D75BEA9B1C990"
@@ -1812,13 +1812,13 @@
 				}
 				type: "item"
 			}]
-			title: "&6四等級ロケット"
+			title: "&6ティア4ロケット"
 			x: -7.0d
 			y: -57.5d
 		}
 		{
 			dependencies: ["78329681F2A34FE3"]
-			description: ["&7This System features a quite unique Sun."]
+			description: ["&7この星系には、かなり独特な太陽がある。"]
 			icon: "ad_astra:glacio_globe"
 			id: "1EE01E51C7059707"
 			rewards: [{
@@ -2008,7 +2008,7 @@
 		}
 		{
 			dependencies: ["5DA393D255FB9F2F"]
-			description: ["&7This Set of Armor gives you flight! its one of two Armors that do so. "]
+			description: ["&7この防具一式を着ると飛べる！飛行できる防具は2種類あり、これはそのひとつだ。 "]
 			icon: {
 				Count: 1
 				id: "ad_astra:jet_suit_helmet"
@@ -2245,7 +2245,7 @@
 		{
 			dependencies: ["37B1A85BBE83CE80"]
 			dependency_requirement: "all_started"
-			description: ["&7The Zip gun can be filled with Oxygen to propel you through places where gravity is a bit less than 1g, like orbit."]
+			description: ["&7宇宙銃は酸素を充填でき、軌道上など重力が1gより少し弱い場所で自分を推進できる。"]
 			id: "19D7523D237BCCE9"
 			rewards: [{
 				id: "0676B41D49B28D4A"
@@ -2268,7 +2268,7 @@
 		}
 		{
 			dependencies: ["646AB33B769E10F0"]
-			description: ["&7You can Make a space Station in any Orbit around any Celestial body. Simply bring the proper ingredients with you on the flight. Once there, feel free to build whatever you want. Keep in mind that water freezes there."]
+			description: ["&7宇宙ステーションは、どの天体の周回軌道上にも作れる。必要な材料を持って飛び立とう。到着したら、好きなものを自由に建てていい。ただし、そこでは水が凍ることに注意。"]
 			hide_dependency_lines: true
 			icon: "ad_astra:glowing_steel_pillar"
 			id: "37B1A85BBE83CE80"

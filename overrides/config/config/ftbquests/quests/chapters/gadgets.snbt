@@ -319,7 +319,7 @@
 		}
 		{
 			dependencies: ["51186DDE3C82D092"]
-			description: ["&7These Plates can be made by striking them with Lightning."]
+			description: ["&7このプレートは、雷を落とすことで作れる。"]
 			id: "4C73E9CCD2C8DEFC"
 			optional: true
 			rewards: [{
@@ -369,7 +369,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["(there's more than just Player filters)"]
+			description: ["（プレイヤーフィルター以外にもいろいろある）"]
 			id: "105CE0D106AEF623"
 			rewards: [{
 				id: "27D2B1FEDF40CD34"
@@ -421,7 +421,7 @@
 		}
 		{
 			dependencies: ["33C2B1CC10CF07D1"]
-			description: ["&7Plates do not apply Enchants, but your Weapon does. This Plate damages mobs until they have 1 HP left, perfect for that Looting 4 Sword."]
+			description: ["&7プレートはエンチャントの効果を発揮しないが、自分の武器なら発揮する。このプレートはモブの体力が残り1になるまでダメージを与えるので、ドロップ増加IVの剣にぴったりだ。"]
 			id: "218B8D291E7E03CC"
 			rewards: [{
 				id: "7927BE89AEDD31D4"
@@ -439,7 +439,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7Don't Like hand feeding your animals? Thing Trough will take that work off you."]
+			description: ["&7動物に手でエサをやるのが面倒？餌箱がその手間を引き受けてくれる。"]
 			id: "0752F260D9482517"
 			rewards: [{
 				id: "6E683934287BA0D9"
@@ -456,7 +456,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7Great way to find out if that wall is 1 block too long 2 hours too late."]
+			description: ["&7その壁が1ブロック長すぎることに、2時間経ってから気づくための素晴らしい方法。"]
 			id: "76126702A53ACAD5"
 			rewards: [{
 				id: "392BA00E8D746CC7"
@@ -474,7 +474,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7Gliders are one of the best ways to fly before going to the End. These things are affordable and incredibly useful for traversing large areas of land."]
+			description: ["&7グライダーは、エンドに行く前に空を飛ぶための最良の手段の一つだ。手頃なコストで作れ、広大な土地を移動するのにとても役立つ。"]
 			icon: {
 				Count: 1
 				id: "kibe:white_glider"
@@ -507,7 +507,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7The Trash Can is the Apex Predator of an Unorganized Base. Don't need 4000 Stone Swords? Trashy will enjoy the meal!"]
+			description: ["&7ゴミ箱は、散らかった拠点の頂点捕食者だ。石の剣が4000本もいらない？ゴミ箱くんが美味しくいただいてくれる！"]
 			id: "32C20FDE9BB4F43C"
 			rewards: [{
 				count: 8
@@ -525,7 +525,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7This Staff can be used to Wax certain blocks, instead of doing it manually."]
+			description: ["&7この杖を使えば、手作業の代わりに特定のブロックを蝋引きできる。"]
 			id: "47AD2D244D3DB9AC"
 			rewards: [{
 				id: "6A753B70D6DAC757"
@@ -577,7 +577,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7This block gives a very limited Area of Creative flight. Other Alternatives are the Flügel Tiara and Gravichestplate."]
+			description: ["&7このブロックは、ごく限られた範囲でクリエイティブ飛行を可能にする。ほかの選択肢には、フリューゲルのティアラやグラヴィチェストプレートがある。"]
 			id: "69EE5CD66CD38E4E"
 			rewards: [{
 				id: "6233CE0A71094D28"
@@ -594,7 +594,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7Ever Wanted to go through a wall without hurting your head for once? This item is just perfect for you!"]
+			description: ["&7たまには頭を痛めずに壁を通り抜けてみたいと思ったことはない？このアイテムはまさにうってつけだ！"]
 			id: "0E280434A6732E11"
 			rewards: [{
 				id: "664CA45146FC92A5"
@@ -617,7 +617,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7Are you an Archer who doesn't know where to put your Arrows? This Quiver is great for Storing tons of arrows."]
+			description: ["&7矢の置き場所に困っているアーチャー？この矢筒なら大量の矢を収納できる。"]
 			id: "58469ECD7976AB8A"
 			rewards: [{
 				count: 20
@@ -641,7 +641,7 @@
 		}
 		{
 			dependencies: ["32C20FDE9BB4F43C"]
-			description: ["&7No Trash Slot in your inventory or backpack? Just carry a comically large Trash Can in your hand, for some reason Don't Question it too long."]
+			description: ["&7インベントリやバックパックにゴミ捨てスロットがない？なぜかは知らないが、バカでかいゴミ箱を手に持ち歩けばいい。あまり深く考えるな。"]
 			id: "15BB544C1D7D5ACC"
 			rewards: [{
 				id: "48F33A2C317BCD19"
@@ -658,7 +658,7 @@
 		}
 		{
 			dependencies: ["01BF1397DC5B4906"]
-			description: ["&7This Torch can stop any Hostile Spawns in a large area. Great for your base."]
+			description: ["&7このトーチは、広範囲で敵対モブのスポーンを止められる。拠点にぴったりだ。"]
 			id: "3A0D1D453519DE78"
 			rewards: [
 				{
@@ -682,7 +682,7 @@
 		}
 		{
 			dependencies: ["3A0D1D453519DE78"]
-			description: ["&7Don't like Animals spawning? Just use this torch. You monster."]
+			description: ["&7動物がスポーンするのが嫌？このトーチを使えばいい。この人でなし。"]
 			id: "5B7E6F6DD11B7606"
 			rewards: [{
 				id: "1388398AC64935FB"
@@ -699,7 +699,7 @@
 		}
 		{
 			dependencies: ["3A0D1D453519DE78"]
-			description: ["&7This Torch will stop fish and other Aquatic animals from spawning, not sure why but this would be a great for a Trident farm."]
+			description: ["&7このトーチは、魚などの水生動物のスポーンを止める。理由はよくわからないが、トライデント集めのトラップには最適だろう。"]
 			id: "5E7B9EA964BBE5A5"
 			rewards: [{
 				id: "2C838CA28329B54E"

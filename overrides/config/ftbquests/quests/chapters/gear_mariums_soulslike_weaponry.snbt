@@ -11,7 +11,7 @@
 	quests: [
 		{
 			dependencies: ["5DFDAAA27B3775A3"]
-			description: ["These stones can be found below the earth, somewhere in the deepslate layers, they aren't really common though."]
+			description: ["これらの石は地下深く、深層岩の層のどこかで見つかる。ただし、それほどありふれたものではない。"]
 			disable_toast: true
 			id: "26C8BD551FCBAF73"
 			rewards: [{
@@ -1495,7 +1495,7 @@
 		}
 		{
 			dependencies: ["26C8BD551FCBAF73"]
-			description: ["Stabbing yourself to stab them more? Not sure if that is a good idea but sure, go ahead, bleed so you can make them bleed."]
+			description: ["敵をもっと刺すために自分を刺す？いい考えかどうかはわからないが、まあいい、やってみな。相手を出血させるために、自ら血を流せ。"]
 			id: "490BC191FDC469D8"
 			rewards: [{
 				id: "38AF5BE848FB84BE"
@@ -1519,7 +1519,7 @@
 		}
 		{
 			dependencies: ["26C8BD551FCBAF73"]
-			description: ["YOU SHOULD MAKE LIGHTING NOW!!!"]
+			description: ["今すぐ稲妻を作れ！！！"]
 			id: "46992F5363E4577C"
 			tasks: [{
 				id: "7147563E5166FD42"

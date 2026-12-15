@@ -90,7 +90,7 @@
 		}
 		{
 			dependencies: ["6E9F5146EA3F505F"]
-			description: ["To open the &2Quest Chapters&r screen, close this quest and move your cursor to the left. Each chapter has a different set of quests that fit into that theme."]
+			description: ["&2クエストチャプター&r画面を開くには、このクエストを閉じてカーソルを左へ動かそう。各チャプターには、そのテーマに沿ったクエストがまとめられている。"]
 			icon: "minecraft:filled_map"
 			id: "33961F7EE650AA60"
 			rewards: [{
@@ -293,7 +293,7 @@
 		}
 		{
 			dependencies: ["33961F7EE650AA60"]
-			description: ["&7All tools will have a random &erarity&7. This will affect their stats. To improve the rarity, you can &ereforge the tools&7 using the second tab in the anvil. You will require &ea tool-specific material&7 and &eone of the 3 ores&7 to successfully change its rarity. &cYou can read the \"Reforging\" tutorial for more info!"]
+			description: ["&7すべてのツールにはランダムな&eレアリティ&7が付き、ステータスに影響する。レアリティを上げるには、金床の2つ目のタブで&eツールをリフォージ&7しよう。レアリティを変えるには、&eツールごとの専用素材&7と&e3種類の鉱石のいずれか&7が必要だ。&c詳しくは「リフォージ」のチュートリアルを読もう！"]
 			icon: {
 				Count: 1
 				id: "ftbquests:custom_icon"

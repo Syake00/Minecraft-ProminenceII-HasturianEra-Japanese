@@ -105,7 +105,7 @@
   "spell.invoke.hijack.name": "ハイジャック",
   "spell.invoke.hijack.description": "ターゲットの名前が書かれたエンダーパールを投げる。",
   "spell.invoke.arcaneoverdrive.name": "秘術の棍棒",
-  "spell.invoke.arcaneoverdrive.description": "ノヴァを放ち、周囲の敵に{damage}の秘術ダメージを与え、自身に重複する攻撃速度強化を付与する。命中時に発動することもできる。",
+  "spell.invoke.arcaneoverdrive.description": "ノヴァを放ち、周囲の敵に{damage}の秘術ダメージを与え、自身にスタックする攻撃速度バフを付与する。命中時に発動することもできる。",
   "spell.invoke.sonicboom.name": "ソニックブーム",
   "spell.invoke.sonicboom.description": "狙った方向へソニックブームを放ち、最初に命中した敵に{damage}の秘術呪文ダメージを与える。",
   "spell.invoke.nullinvoke.name": "インヴォケーション：ヌル",

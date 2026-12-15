@@ -4,7 +4,8 @@ extract: python3 quests_tool.py extract <quests dir> <out.json>"""
 import re, json, os, sys
 KEYLINE = re.compile(r'^(\s*)(title|subtitle|lock_message): "((?:[^"\\]|\\.)*)"(\s*)$')
 STRLINE = re.compile(r'^(\s*)"((?:[^"\\]|\\.)*)"(\s*)$')
-HOVER1 = re.compile(r'^(\s*hover: \[")((?:[^"\\]|\\.)*)("\]\s*)$')
+HOVER1 = re.compile(r'^(\s*(?:hover|description|subtitle|title): \[")((?:[^"\\]|\\.)*)("\]\s*)$')
+GROUP = re.compile(r'^(\s*\{ id: "[0-9A-F]+", title: ")((?:[^"\\]|\\.)*)(" \}\s*)$')
 NAME = re.compile(r'(Name: ")((?:[^"\\]|\\.)*)(")')
 def unesc(s): return re.sub(r'\\(.)', r'\1', s)
 def esc(s): return s.replace('\\', '\\\\').replace('"', '\\"')
@@ -29,6 +30,8 @@ def scan(text):
             continue
         m = HOVER1.match(line)
         if m: units.append((i, 'hover1', unesc(m.group(2))))
+        m = GROUP.match(line)
+        if m: units.append((i, 'group', unesc(m.group(2))))
         for m in NAME.finditer(line):
             try:
                 j = json.loads(unesc(m.group(2)))
@@ -48,6 +51,9 @@ def apply(text, tr):
             lines[i] = f'{m.group(1)}"{esc(ja)}"{m.group(3)}'
         elif kind == 'hover1':
             m = HOVER1.match(line); assert m and unesc(m.group(2)) == en, (i, line)
+            lines[i] = f'{m.group(1)}{esc(ja)}{m.group(3)}'
+        elif kind == 'group':
+            m = GROUP.match(line); assert m and unesc(m.group(2)) == en, (i, line)
             lines[i] = f'{m.group(1)}{esc(ja)}{m.group(3)}'
         elif kind == 'name':
             def rep(m):

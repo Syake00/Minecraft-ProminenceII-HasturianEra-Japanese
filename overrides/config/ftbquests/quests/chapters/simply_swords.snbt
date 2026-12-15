@@ -332,7 +332,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["&6&lSimply Swords&r &7offers over &a&l15&r &7weapons types for the player to utilize."]
+			description: ["&6&lSimply Swords&r&7には、プレイヤーが使える&a&l15&r&7種類以上の武器タイプがある。"]
 			icon: {
 				Count: 1
 				id: "patchouli:guide_book"
@@ -494,7 +494,7 @@
 		}
 		{
 			dependencies: ["07DAFC04179A4DA0"]
-			description: ["&7What will you choose? Will you regret your choices?"]
+			description: ["&7お前は何を選ぶ？その選択を後悔することになるか？"]
 			id: "1A59D35015E0BB3F"
 			rewards: [{
 				id: "60CB3191CAB85C48"
@@ -518,7 +518,7 @@
 		}
 		{
 			dependencies: ["6A8665FBC017A00F"]
-			description: ["&7'Cause Man is a Wolf to another Man"]
+			description: ["&7なぜなら、人は人にとって狼なのだから"]
 			id: "6B35F27EE277F880"
 			rewards: [
 				{
@@ -549,7 +549,7 @@
 		}
 		{
 			dependencies: ["5209EC117C51D5D5"]
-			description: ["&7This blades stares at you with a sense of a Holy purpose. Something greater than it could even comprehend. "]
+			description: ["&7この刃は聖なる目的の気配をもってお前を見つめている。刃自身にさえ理解の及ばぬ、より大いなる何かを。"]
 			id: "79714A89BF6B05FC"
 			rewards: [
 				{
@@ -586,7 +586,7 @@
 		}
 		{
 			dependencies: ["3940465EE60C2554"]
-			description: ["&7Two Storms, chained together by a single Handle. You can feel how volatile it is."]
+			description: ["&7一本の柄でつながれた二つの嵐。その不安定さがひしひしと伝わってくる。"]
 			id: "3B1D7C24AC35261C"
 			rewards: [
 				{
@@ -617,7 +617,7 @@
 		}
 		{
 			dependencies: ["3940465EE60C2554"]
-			description: ["&7Let the Land thunder with my Storm!"]
+			description: ["&7我が嵐で大地を轟かせよ！"]
 			id: "08AEEA46BD870294"
 			rewards: [
 				{
@@ -648,7 +648,7 @@
 		}
 		{
 			dependencies: ["07DAFC04179A4DA0"]
-			description: ["&7There is a charm about the forbidden that makes it unspeakably desirable."]
+			description: ["&7禁じられたものには、言いようもなく欲しくさせる魅力がある。"]
 			id: "5B8F694F41090641"
 			rewards: [
 				{
@@ -684,7 +684,7 @@
 		}
 		{
 			dependencies: ["5209EC117C51D5D5"]
-			description: ["&7A delicate pair of Eyes, set on this blade, to forever judge the kills you do with it. Who are you to decide about life or death?"]
+			description: ["&7この刃にはめ込まれた繊細な一対の眼が、これで奪った命を永遠に裁き続ける。生死を決めるお前は何者だ？"]
 			id: "0C2D472551252C55"
 			rewards: [
 				{
@@ -721,7 +721,7 @@
 		}
 		{
 			dependencies: ["5AC50DF4F52A548F"]
-			description: ["&7Whoever wielded this, didnt make it long. How will you fare against yourself? The Blades is as disgusting as it is sharp. The Blade's inscription tells that the Title of Plaguelord was bestowed upon the poor soul that accepted it."]
+			description: ["&7これを振るった者は長くはもたなかった。お前は己自身を相手にどこまで耐えられる？この刃は鋭くもあり、同じくらいおぞましい。刃に刻まれた銘によれば、これを受け入れた哀れな魂には「疫病の君主」の称号が授けられたという。"]
 			id: "5C6755620140F16B"
 			rewards: [
 				{
@@ -764,7 +764,7 @@
 		}
 		{
 			dependencies: ["18C4F3367A04B882"]
-			description: ["&7Whoever wronged the Wielder shall pay the Price tenfold."]
+			description: ["&7振るう者に仇なした者は、その代償を十倍にして払うことになる。"]
 			id: "4636BDC0E4B33561"
 			rewards: [
 				{
@@ -806,7 +806,7 @@
 		}
 		{
 			dependencies: ["6A8665FBC017A00F"]
-			description: ["&7No Evil thinks it is evil. Noone chooses Evil because it is Evil, they only mistake it for the the good one seeks. "]
+			description: ["&7悪は自らを悪と思わない。悪だから悪を選ぶ者などいない。人はただ、それを自らの求める善と取り違えるだけだ。"]
 			id: "3343B7550C09C341"
 			rewards: [
 				{
@@ -837,7 +837,7 @@
 		}
 		{
 			dependencies: ["306AAF14EBD13866"]
-			description: ["&7Too many Beings, not enough Souls."]
+			description: ["&7存在はあまりに多く、魂はあまりに少ない。"]
 			id: "666D6FFBD5FD2306"
 			rewards: [
 				{
@@ -868,7 +868,7 @@
 		}
 		{
 			dependencies: ["07DAFC04179A4DA0"]
-			description: ["&7Any Betrayal you can see, is trivial. Whoever killed with this, did it for the sport or their own gain. Once a Straight Blade, this Weapon now mimicks the twisted mind of its Creator."]
+			description: ["&7目に見える裏切りなど取るに足らない。これで命を奪った者は、遊びか私利のためにそうしたのだ。かつてはまっすぐな刃だったこの武器は、今や作り手のねじれた心を映している。"]
 			id: "32C591A42D8C3C2E"
 			rewards: [
 				{
@@ -914,7 +914,7 @@
 		}
 		{
 			dependencies: ["306AAF14EBD13866"]
-			description: ["&7This blade reeks of a Betrayal that has changed this Weapon forever. A Betrayal so heartbreaking, it cannot even be forgotten by the ones that don't know it. The Souls in this Weapon ooze guilt."]
+			description: ["&7この刃には、武器を永遠に変えてしまった裏切りの臭いが染みついている。あまりに痛ましく、それを知らぬ者さえ忘れられないほどの裏切りが。この武器に宿る魂たちからは罪悪感がにじみ出ている。"]
 			id: "3CFAA0BF10CBEAFD"
 			rewards: [
 				{
@@ -951,7 +951,7 @@
 		}
 		{
 			dependencies: ["306AAF14EBD13866"]
-			description: ["&7All Power demands Sacrifice and Pain."]
+			description: ["&7あらゆる力は、犠牲と苦痛を要求する。"]
 			id: "1299DA76794F4557"
 			rewards: [
 				{
@@ -988,7 +988,7 @@
 		}
 		{
 			dependencies: ["306AAF14EBD13866"]
-			description: ["&7Like a Magnet for Souls. Loves sewing them together as if they were Fabric. "]
+			description: ["&7魂を引き寄せる磁石のようだ。まるで布のように、魂を縫い合わせるのを好む。"]
 			id: "5B267B7674F91DE8"
 			rewards: [
 				{
@@ -1025,7 +1025,7 @@
 		}
 		{
 			dependencies: ["547DCAE28B3968ED"]
-			description: ["&7Which one do you dread more, the Echo or the answer. Howl your Melancholic Question."]
+			description: ["&7お前がより恐れるのは、こだまか、それとも答えか。その憂いに満ちた問いを吠えよ。"]
 			id: "54A18E7973F870B7"
 			rewards: [
 				{
@@ -1056,7 +1056,7 @@
 		}
 		{
 			dependencies: ["6A8665FBC017A00F"]
-			description: ["&7You are mesmerized by the flowing Lava on this Blade. It reminds you of something..."]
+			description: ["&7刃を流れる溶岩に魅了される。何かを思い出させる……"]
 			id: "0D8A8981385BAF73"
 			rewards: [
 				{
@@ -1092,7 +1092,7 @@
 		}
 		{
 			dependencies: ["547DCAE28B3968ED"]
-			description: ["&7Forged out of the remains of a great cold being, you can feel how it fought its last Battle with every swing."]
+			description: ["&7偉大なる冷たき存在の亡骸から鍛えられた刃。振るうたびに、それが最後の戦いをどう戦ったかが伝わってくる。"]
 			id: "2D894DA57337C966"
 			rewards: [
 				{
@@ -1123,7 +1123,7 @@
 		}
 		{
 			dependencies: ["547DCAE28B3968ED"]
-			description: ["&7There is a Encryption on this Weapon by one of its previous Wielders. You can make out the first two letters. \"Br-\". The handle still oozes with a heat you wouldn't expect from such a oddly cold weapon. While holding it you feel as if someone made a joke a couple hundred times too much."]
+			description: ["&7この武器には、かつての使い手の一人が刻んだ暗号がある。最初の2文字は読み取れる。「ブロ-」。これほど妙に冷たい武器だというのに、柄には意外な熱が今も残っている。握っていると、誰かが同じジョークを数百回ほど言いすぎたような気分になる。"]
 			id: "556C78463DB00269"
 			rewards: [
 				{
@@ -1165,7 +1165,7 @@
 		}
 		{
 			dependencies: ["5209EC117C51D5D5"]
-			description: ["&7Once bestowed by a great Arcane Mage. This Blade has seen more than most."]
+			description: ["&7かつて偉大なる秘術のメイジから授けられた刃。この刃は、たいていの者より多くを見てきた。"]
 			id: "3A333A884ED801AE"
 			rewards: [
 				{
@@ -1202,7 +1202,7 @@
 		}
 		{
 			dependencies: ["5AC50DF4F52A548F"]
-			description: ["&7Even the calmest minds, have a Storm brewing in them. But it is up to the mind to learn when to unleash it."]
+			description: ["&7どれほど穏やかな心にも、嵐は渦巻いている。だが、いつそれを解き放つべきかを学ぶのは、心次第だ。"]
 			id: "177CE07DA601DF07"
 			rewards: [
 				{
@@ -1233,7 +1233,7 @@
 		}
 		{
 			dependencies: ["3940465EE60C2554"]
-			description: ["&7A sign of intelligence is an awareness of one's own ignorance."]
+			description: ["&7己の無知を自覚していることこそ、知性の証である。"]
 			id: "17FA5AE32F7A22DD"
 			rewards: [
 				{
@@ -1275,7 +1275,7 @@
 		}
 		{
 			dependencies: ["547DCAE28B3968ED"]
-			description: ["&7You can feel Death when wielding this Weapon. No living or dead creature wants to be near you. You can feel that this Weapon craves something. It wants to wake up."]
+			description: ["&7この武器を振るうと死を感じる。生きているものも死んでいるものも、お前に近づこうとしない。この武器が何かを渇望しているのがわかる。目覚めたがっているのだ。"]
 			id: "1C6075524C120092"
 			rewards: [
 				{
@@ -1311,7 +1311,7 @@
 		}
 		{
 			dependencies: ["5AC50DF4F52A548F"]
-			description: ["&7The only thing that will always follow you, is your Shadow."]
+			description: ["&7いつもお前についてくる唯一のもの、それは己の影だ。"]
 			id: "4DD812D8096B5BB7"
 			rewards: [
 				{
@@ -1342,7 +1342,7 @@
 		}
 		{
 			dependencies: ["3940465EE60C2554"]
-			description: ["&7A Thirst that cannot be satiated is a Thirst that you will die of."]
+			description: ["&7満たされぬ渇きは、やがてお前を死に至らしめる渇きだ。"]
 			id: "7F9DAA4B9D84E3DC"
 			rewards: [
 				{
@@ -1378,7 +1378,7 @@
 		}
 		{
 			dependencies: ["6A8665FBC017A00F"]
-			description: ["&7To become something higher, is the loneliest Achievement of them all."]
+			description: ["&7より高みの存在になること、それはあらゆる偉業の中で最も孤独なものだ。"]
 			id: "3ADBA2BF57A23E05"
 			rewards: [
 				{
@@ -1420,7 +1420,7 @@
 		}
 		{
 			dependencies: ["18C4F3367A04B882"]
-			description: ["&7Our hearts are monsters. That's why our ribs are cages."]
+			description: ["&7我らの心は怪物だ。だからこそ肋骨は檻なのだ。"]
 			id: "1C33DCFADBD4B13F"
 			rewards: [
 				{
@@ -1456,7 +1456,7 @@
 		}
 		{
 			dependencies: ["03E7D9E3CD29B32F"]
-			description: ["&7It seems that you are not the only one interested in the weapon. You should not make the Hive angry, or at least give them someone else to be angry about."]
+			description: ["&7この武器に興味を持っているのは、お前だけではないようだ。巣を怒らせないほうがいい。せめて、怒りの矛先を別の誰かに向けさせよう。"]
 			id: "34BACF93066559BD"
 			rewards: [
 				{
@@ -1504,7 +1504,7 @@
 		}
 		{
 			dependencies: ["5209EC117C51D5D5"]
-			description: ["&7Is your Ache known to the Gods?"]
+			description: ["&7お前の痛みは、神々に知られているか？"]
 			id: "7272D65052D97F66"
 			rewards: [
 				{
@@ -1546,7 +1546,7 @@
 		}
 		{
 			dependencies: ["18C4F3367A04B882"]
-			description: ["&7You will never be able to escape from your heart. So it's better to listen to what it has to say."]
+			description: ["&7己の心からは決して逃れられない。ならば、心の声に耳を傾けたほうがいい。"]
 			id: "02D16E97B12EEA41"
 			rewards: [
 				{
@@ -1577,7 +1577,7 @@
 		}
 		{
 			dependencies: ["18C4F3367A04B882"]
-			description: ["&7Nature knows no Kings and Queens. They all die the same."]
+			description: ["&7自然は王も女王も知らない。皆、同じように死ぬ。"]
 			id: "222ECAF5058016B3"
 			rewards: [
 				{
@@ -1613,7 +1613,7 @@
 		}
 		{
 			dependencies: ["03E7D9E3CD29B32F"]
-			description: ["&7A Fire only rises as high as its Fuel lets it to."]
+			description: ["&7炎は、燃料が許す高さまでしか燃え上がらない。"]
 			id: "1E43CA1D1052238D"
 			rewards: [
 				{
@@ -1706,7 +1706,7 @@
 		}
 		{
 			dependencies: ["574677AD427E33FB"]
-			description: ["&7How much do you have to lose to be new? How much makes you you?"]
+			description: ["&7新しくなるために、どれほど失わねばならない？どれだけ残れば、お前はお前でいられる？"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "2B21952A37C6B9A9"
@@ -1742,7 +1742,7 @@
 		}
 		{
 			dependencies: ["574677AD427E33FB"]
-			description: ["&7To go against what you know is to invent. But will that Reward be high enough?"]
+			description: ["&7己の知ることに逆らうこと、それが発明だ。だが、その報いは十分に大きいだろうか？"]
 			hide_dependency_lines: true
 			id: "372B6EB1F66455B8"
 			invisible: true
@@ -1782,7 +1782,7 @@
 		}
 		{
 			dependencies: ["574677AD427E33FB"]
-			description: ["&7A Question never asked, will always be never answered."]
+			description: ["&7問われぬ問いは、永遠に答えられることはない。"]
 			hide_dependency_lines: true
 			id: "730BC7042CFC5627"
 			invisible: true
@@ -1822,7 +1822,7 @@
 		}
 		{
 			dependencies: ["574677AD427E33FB"]
-			description: ["&7This Weapon has seen the Rise of the Deep Dark. It gives off a pulse of Joy when it sees its Home."]
+			description: ["&7この武器はディープダークの勃興を見届けてきた。故郷を目にすると、喜びの脈動を放つ。"]
 			hide_dependency_lines: true
 			id: "46EE656C1F9E5CD5"
 			invisible: true
@@ -1862,7 +1862,7 @@
 		}
 		{
 			dependencies: ["5AC50DF4F52A548F"]
-			description: ["&7Forever Cursed and Blessed to walk two Realms, one might only pity these poor Souls."]
+			description: ["&7永遠に呪われ、そして祝福され、二つの世界を彷徨う運命。この哀れな魂たちには、憐れみを向けることしかできない。"]
 			id: "0E959953F768C259"
 			rewards: [
 				{
@@ -1941,7 +1941,7 @@
 		}
 		{
 			dependencies: ["771507AA08194DE6"]
-			description: ["&7You wear vengeance like armor, but it corrodes from within. You will become what you destroy."]
+			description: ["&7お前は復讐を鎧のようにまとうが、それは内側から蝕んでいく。お前は、自らが滅ぼすものそのものになるだろう。"]
 			hide_until_deps_complete: true
 			id: "18C4F3367A04B882"
 			rewards: [{
@@ -1961,7 +1961,7 @@
 		}
 		{
 			dependencies: ["771507AA08194DE6"]
-			description: ["&7Some say that the Soul is the most important part. Some say all you are is a mess of Hormones and impulses. What if you are neither and both at the same time?"]
+			description: ["&7魂こそが最も大切だと言う者もいる。お前など、ホルモンと衝動の寄せ集めに過ぎないと言う者もいる。もしお前が、そのどちらでもなく、同時にどちらでもあるとしたら？"]
 			hide_until_deps_complete: true
 			id: "306AAF14EBD13866"
 			rewards: [{
@@ -1981,7 +1981,7 @@
 		}
 		{
 			dependencies: ["771507AA08194DE6"]
-			description: ["&7Ever so learning. Ever so studying. All these things knew was taught. Their only instinct was to learn."]
+			description: ["&7絶えず学び、絶えず研究する。彼らの知るすべては教えられたものだった。彼らの唯一の本能は、学ぶことだった。"]
 			hide_until_deps_complete: true
 			id: "5209EC117C51D5D5"
 			rewards: [{
@@ -2001,7 +2001,7 @@
 		}
 		{
 			dependencies: ["771507AA08194DE6"]
-			description: ["&7The more you take, the less you'll have. You will starve surrounded by Gold."]
+			description: ["&7奪えば奪うほど、残るものは少なくなる。お前は黄金に囲まれて飢え死にするだろう。"]
 			hide_until_deps_complete: true
 			id: "07DAFC04179A4DA0"
 			rewards: [{
@@ -2021,7 +2021,7 @@
 		}
 		{
 			dependencies: ["771507AA08194DE6"]
-			description: ["&7The records were well kept, but the nature of these weapons makes everything decay with time. Noone really knows where these came from or who made them, what we know is that when you see someone wield these, they are most likely doomed to fail."]
+			description: ["&7記録は丁寧に保管されていたが、これらの武器の性質ゆえに、あらゆるものが時とともに朽ちていく。これらがどこから来たのか、誰が作ったのかを知る者はいない。わかっているのは、これを振るう者を見かけたら、その者はおそらく破滅する運命にあるということだ。"]
 			hide_until_deps_complete: true
 			id: "5AC50DF4F52A548F"
 			rewards: [{
@@ -2041,7 +2041,7 @@
 		}
 		{
 			dependencies: ["771507AA08194DE6"]
-			description: ["&7A Promise broken is a stab in the Heart. A Guarantee broken is a stab in the Brain. A Heart broken is a stab in the Soul."]
+			description: ["&7破られた約束は、心臓への一突き。破られた保証は、脳への一突き。破れた心は、魂への一突き。"]
 			hide_until_deps_complete: true
 			id: "03E7D9E3CD29B32F"
 			rewards: [{
@@ -2061,7 +2061,7 @@
 		}
 		{
 			dependencies: ["771507AA08194DE6"]
-			description: ["&7Forever is a dangerous word. How can a Mortal offer Eternity?"]
+			description: ["&7「永遠」とは危険な言葉だ。定命の者が、どうして永遠を差し出せよう？"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "6A8665FBC017A00F"
@@ -2082,7 +2082,7 @@
 		}
 		{
 			dependencies: ["03E7D9E3CD29B32F"]
-			description: ["&7Guess what? It stabs a bit further than just wielding it. Hope the Stick doesnt break. Disgrace."]
+			description: ["&7なんと、普通に振るうより少しだけ遠くまで刺せる。棒が折れないといいね。恥さらしめ。"]
 			id: "45163F8A6463C455"
 			rewards: [
 				{
@@ -2129,7 +2129,7 @@
 		}
 		{
 			dependencies: ["0D8A8981385BAF73"]
-			description: ["&7Feed it."]
+			description: ["&7糧を与えよ。"]
 			hide_text_until_complete: true
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
@@ -2172,7 +2172,7 @@
 		}
 		{
 			dependencies: ["7272D65052D97F66"]
-			description: ["&7Do you really want a night without any confirmation that you're not alone? Fine. Have it your way."]
+			description: ["&7独りではないという証が何ひとつない夜を、本当に望むのか？いいだろう。好きにするがいい。"]
 			id: "508A68D4C7383920"
 			invisible: true
 			rewards: [
@@ -2206,7 +2206,7 @@
 				"0C2D472551252C55"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&7Kill what you hold dear. Kill what sees you. Do you see your reflection in your own doing?"]
+			description: ["&7大切なものを殺せ。お前を見るものを殺せ。己の所業に、己の姿が映って見えるか？"]
 			icon: "eldritch_end:ominous_eye"
 			id: "17B5281769381237"
 			invisible: true
@@ -2271,7 +2271,7 @@
 		}
 		{
 			dependencies: ["5AA2A1E358A18B4E"]
-			description: ["&7This thing will be of some use, best to keep it with you while you explore the World!"]
+			description: ["&7これは何かの役に立つ。世界を探索する間は持ち歩いておくのが一番だ！"]
 			hide_until_deps_complete: true
 			id: "127BAE862AB60CFB"
 			rewards: [
@@ -2302,7 +2302,7 @@
 		}
 		{
 			dependencies: ["574677AD427E33FB"]
-			description: ["&7Be not scared of the Betrayal you see, but the one you cannot see."]
+			description: ["&7目に見える裏切りを恐れるな。恐れるべきは、目に見えぬ裏切りだ。"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "46554095B939F28C"
@@ -2368,7 +2368,7 @@
 		}
 		{
 			dependencies: ["306AAF14EBD13866"]
-			description: ["&7We are all Wolves."]
+			description: ["&7我らは皆、狼なのだ。"]
 			id: "20B8DA22CFDC2F26"
 			rewards: [
 				{
@@ -2429,7 +2429,7 @@
 		}
 		{
 			dependencies: ["07DAFC04179A4DA0"]
-			description: ["&7Endless conflixt lies beyond the Throne."]
+			description: ["&7玉座の彼方には、果てなき争いが待つ。"]
 			id: "27669556B598EB65"
 			rewards: [
 				{
@@ -2460,7 +2460,7 @@
 		}
 		{
 			dependencies: ["6A8665FBC017A00F"]
-			description: ["&7The horizon never felt so tranquil."]
+			description: ["&7地平線がこれほど穏やかに感じられたことはない。"]
 			id: "380C4A4D42C73F40"
 			rewards: [
 				{
@@ -2521,7 +2521,7 @@
 		}
 		{
 			dependencies: ["3940465EE60C2554"]
-			description: ["&7They will regret opposing you."]
+			description: ["&7奴らは、お前に逆らったことを後悔するだろう。"]
 			id: "3A78E8CED2DBB989"
 			rewards: [
 				{

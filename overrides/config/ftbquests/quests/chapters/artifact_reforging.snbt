@@ -70,7 +70,7 @@
 				"&7溶融コアは、シンダーストーンの火山の深淵で作られた強力なアーティファクトだ。その火山の名は&cヴァーズ&7。"
 				"&7これを使えば、特殊能力を持つ強力で唯一無二のアーティファクト武器をクラフトできる。武器は魂に紐づけられ、鍛えた本人にしか使えない。"
 				""
-				"&b封じられた残滓&7はこれらの武器の修理と再鍛造に使える。&6硬化触媒&7も作って、壊れないようにしておくといい。"
+				"&b封じられた残滓&7はこれらの武器の修理とリフォージに使える。&6硬化触媒&7も作って、壊れないようにしておくといい。"
 			]
 			icon: "prominent:molten_core"
 			id: "6AD67E7C8CD78371"
@@ -159,7 +159,7 @@
 		}
 		{
 			dependencies: ["6AD67E7C8CD78371"]
-			description: ["&eCan be forged using a Demonic Essence and a Soulrender, along with the Molten Core."]
+			description: ["&e悪魔のエッセンスとソウルレンダーに、溶融コアを加えて鍛造できる。"]
 			id: "5D03084D09D2A997"
 			shape: "hexagon"
 			subtitle: "&7アズハルはスケラクが鍛えた大鎌に封じられた悪魔であり、このソウルファイアの武器は決して味方ではない。使う際は気をつけよ、隙あらば汝を裏切ろうとするだろう。"
@@ -179,7 +179,7 @@
 		}
 		{
 			dependencies: ["6AD67E7C8CD78371"]
-			description: ["&eCan be forged using the Essence of Glory and a Starforge, along with the Molten Core."]
+			description: ["&e栄光のエッセンスとスターフォージに、溶融コアを加えて鍛造できる。"]
 			id: "1CE7763C1889255C"
 			shape: "hexagon"
 			subtitle: "死にゆく星の残骸から鍛えられたスーパーノヴァは、あらゆる魔法属性でダメージを与え、星の爆発であらゆる標的を消し去る星界の武器である。"
@@ -199,7 +199,7 @@
 		}
 		{
 			dependencies: ["6AD67E7C8CD78371"]
-			description: ["&eCan be forged using an Essence of Wrath and a Fist of Fury, along with the Molten Core."]
+			description: ["&e憤怒のエッセンスと怒りの拳に、溶融コアを加えて鍛造できる。"]
 			id: "211326D6B6C33A25"
 			shape: "hexagon"
 			subtitle: "このソウルファイアの拳は、姉妹武器である怒りの拳も併せて装備すると、誰であれ激昂させる。敵の魂を焼く強力な拳撃を繰り出し、格闘家にとって致命的な選択肢となる。"
@@ -219,7 +219,7 @@
 		}
 		{
 			dependencies: ["6AD67E7C8CD78371"]
-			description: ["&eCan be forged using a Demonic Essence and a Thunderbrand, along with the Molten Core."]
+			description: ["&e悪魔のエッセンスとサンダーブランドに、溶融コアを加えて鍛造できる。"]
 			id: "50EB37F863EA810B"
 			shape: "hexagon"
 			subtitle: "シンダーストーンとノクティスチールで作られ、雷を宿した溶岩の長柄武器。今は亡きセルコニド族の長が用いていた。"
@@ -239,7 +239,7 @@
 		}
 		{
 			dependencies: ["6AD67E7C8CD78371"]
-			description: ["&eCan be forged using an Essence of Glory and an Essence of Wrath. To unleash the twin swords, one must use the Essence of Ash'edar."]
+			description: ["&e栄光のエッセンスと憤怒のエッセンスで鍛造できる。双剣の力を解き放つには、アシェダルのエッセンスを使わねばならない。"]
 			id: "29425DCD7396CE49"
 			shape: "hexagon"
 			subtitle: "&7太陽と月の力を宿し、秘術と炎の力を操る星界の双剣。"
@@ -306,7 +306,7 @@
 				""
 				"&7どのアップグレードツリーにも選択可能なノードが最大&67つ&7あり、進む道はさまざまだ。"
 				""
-				"&7ノードをアンロックするには、&6溶融の残滓&7でアーティファクトを強化する必要がある。溶融の残滓はクエストの報酬で得られるほか、神話のエッセンスからクラフトもできる。"
+				"&7ノードをアンロックするには、&6溶融の残滓&7でアーティファクトを強化する必要がある。溶融の残滓はクエストの報酬で得られるほか、ミシックエッセンスからクラフトもできる。"
 			]
 			icon: "prominent:molten_remnant"
 			id: "3453FD3CA0E3233A"
@@ -363,7 +363,7 @@
 				"0ACF3A88C52C2F6E"
 				"36916D6575BB39B7"
 			]
-			description: ["&8You've forged all Artifact Weapons and unlocked their Mastery. You've held all kinds of power. So let me ask you, what are you going to do with this knowledge?"]
+			description: ["&8汝はすべてのアーティファクト武器を鍛え、その極意を解き放った。あらゆる力をその手に握ってきた。ならば問おう、この知識をもって汝は何を為す？"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
 			icon: {
@@ -423,7 +423,7 @@
 		}
 		{
 			dependencies: ["6AD67E7C8CD78371"]
-			description: ["&eOh Granny, this is delicious!"]
+			description: ["&eおばあちゃん、これすっごくおいしいよ！"]
 			icon: {
 				Count: 1
 				id: "prominent:skillet"
@@ -475,7 +475,7 @@
 		}
 		{
 			dependencies: ["1CE7763C1889255C"]
-			description: ["&eYou proved your worth with Supernova by defeating 10 Mythical Challenges"]
+			description: ["&eスーパーノヴァでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "7E00ACC74ECC5E1D"
 			invisible: true
 			rewards: [{
@@ -496,7 +496,7 @@
 				}
 				id: "689F97A82495BC11"
 				stat: "prominent:hck_supernova"
-				title: "&dスーパーノヴァで達成した神話級チャレンジ"
+				title: "&dスーパーノヴァで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -506,7 +506,7 @@
 		}
 		{
 			dependencies: ["50EB37F863EA810B"]
-			description: ["&eYou proved your worth with Thunderwrath by defeating 10 Mythical Challenges"]
+			description: ["&eサンダーラスでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "1D001B61D62F0C01"
 			invisible: true
 			rewards: [{
@@ -527,7 +527,7 @@
 				}
 				id: "3A9375419742883C"
 				stat: "prominent:hck_thunderwrath"
-				title: "&dサンダーラスで達成した神話級チャレンジ"
+				title: "&dサンダーラスで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -537,7 +537,7 @@
 		}
 		{
 			dependencies: ["6313DD656A95E8C0"]
-			description: ["&eYou proved your worth with Ekavar by defeating 10 Mythical Challenges"]
+			description: ["&eエカヴァルでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "0B7839A1622323AE"
 			invisible: true
 			rewards: [{
@@ -558,7 +558,7 @@
 				}
 				id: "114FC153EA628253"
 				stat: "prominent:hck_ekavar"
-				title: "&dエカヴァルで達成した神話級チャレンジ"
+				title: "&dエカヴァルで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -568,7 +568,7 @@
 		}
 		{
 			dependencies: ["341DB238063321BF"]
-			description: ["&eYou proved your worth with Frostmourne by defeating 10 Mythical Challenges"]
+			description: ["&eフロストモーンでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "0B892A8A2394EB7C"
 			invisible: true
 			rewards: [{
@@ -589,7 +589,7 @@
 				}
 				id: "34D1DFEFC3811ACF"
 				stat: "prominent:hck_frostmourne"
-				title: "&dフロストモーンで達成した神話級チャレンジ"
+				title: "&dフロストモーンで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -599,7 +599,7 @@
 		}
 		{
 			dependencies: ["211326D6B6C33A25"]
-			description: ["&eYou proved your worth with Fury of a Thousand Fists by defeating 10 Mythical Challenges"]
+			description: ["&e千拳の怒りでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "61CEEB526443BFBE"
 			invisible: true
 			rewards: [{
@@ -620,7 +620,7 @@
 				}
 				id: "2D509079109121BC"
 				stat: "prominent:hck_fury_of_a_thousand_fists"
-				title: "&d千拳の怒りで達成した神話級チャレンジ"
+				title: "&d千拳の怒りで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -630,7 +630,7 @@
 		}
 		{
 			dependencies: ["077B4D52C71E918E"]
-			description: ["&eYou proved your worth with Vaazkar by defeating 10 Mythical Challenges"]
+			description: ["&eヴァーズカルでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "78AAA28EC532AD64"
 			invisible: true
 			rewards: [{
@@ -651,7 +651,7 @@
 				}
 				id: "174961978515852E"
 				stat: "prominent:hck_vaazkar"
-				title: "&dヴァーズカルで達成した神話級チャレンジ"
+				title: "&dヴァーズカルで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -661,7 +661,7 @@
 		}
 		{
 			dependencies: ["4C2EFCB93288D047"]
-			description: ["&eYou proved your worth with Orion by defeating 10 Mythical Challenges"]
+			description: ["&eオリオンでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "5B27C3D3E677563D"
 			invisible: true
 			rewards: [{
@@ -682,7 +682,7 @@
 				}
 				id: "362AF7764A395640"
 				stat: "prominent:hck_orion"
-				title: "&dオリオンで達成した神話級チャレンジ"
+				title: "&dオリオンで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -692,7 +692,7 @@
 		}
 		{
 			dependencies: ["29425DCD7396CE49"]
-			description: ["&eYou proved your worth with Ash'edar by defeating 10 Mythical Challenges"]
+			description: ["&eアシェダルでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "3310DA8006063D56"
 			invisible: true
 			rewards: [
@@ -720,7 +720,7 @@
 				}
 				id: "4AE9CB829D6B6111"
 				stat: "prominent:hck_ashedar"
-				title: "&dアシェダルで達成した神話級チャレンジ"
+				title: "&dアシェダルで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -730,7 +730,7 @@
 		}
 		{
 			dependencies: ["6D1B83D633AB7558"]
-			description: ["&eYou proved your worth with Fyr'alath by defeating 10 Mythical Challenges"]
+			description: ["&eフィララスでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "3D8ECB6FDDF81AD9"
 			invisible: true
 			rewards: [{
@@ -751,7 +751,7 @@
 				}
 				id: "6F71CF32ABA0F784"
 				stat: "prominent:hck_fyralath"
-				title: "&dフィララスで達成した神話級チャレンジ"
+				title: "&dフィララスで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -761,7 +761,7 @@
 		}
 		{
 			dependencies: ["5D03084D09D2A997"]
-			description: ["&eYou proved your worth with A'zhar by defeating 10 Mythical Challenges"]
+			description: ["&eアズハルでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "5D6E6FEA75B80066"
 			invisible: true
 			rewards: [{
@@ -782,7 +782,7 @@
 				}
 				id: "7D91B899C686279C"
 				stat: "prominent:hck_azhar"
-				title: "&dアズハルで達成した神話級チャレンジ"
+				title: "&dアズハルで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -812,7 +812,7 @@
 		}
 		{
 			dependencies: ["4775EFD3B854946E"]
-			description: ["&eYou proved your worth with Gh'aj by defeating 10 Mythical Challenges"]
+			description: ["&eグハージでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "1E19147A29D45714"
 			invisible: true
 			rewards: [{
@@ -833,7 +833,7 @@
 				}
 				id: "6A182FF8D6012B23"
 				stat: "prominent:hck_ghaj"
-				title: "&dグハージで達成した神話級チャレンジ"
+				title: "&dグハージで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
@@ -876,7 +876,7 @@
 		}
 		{
 			dependencies: ["0ACF3A88C52C2F6E"]
-			description: ["&eYou proved your worth with Apophis by defeating 10 Mythical Challenges"]
+			description: ["&eアポフィスでミシックチャレンジを10回制覇し、その真価を証明した"]
 			id: "36916D6575BB39B7"
 			invisible: true
 			rewards: [{
@@ -897,7 +897,7 @@
 				}
 				id: "404CB33532E2BFA8"
 				stat: "prominent:hck_apophis"
-				title: "&dアポフィスで達成した神話級チャレンジ"
+				title: "&dアポフィスで達成したミシックチャレンジ"
 				type: "stat"
 				value: 10
 			}]
