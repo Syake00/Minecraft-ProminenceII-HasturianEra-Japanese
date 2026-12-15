@@ -4,6 +4,8 @@ extract: patchouli_tool.py extract <books dir> <units.json>
   <books dir>/<origin>/assets/<ns>/patchouli_books/<book>/en_us/... (effective files)
 apply:   patchouli_tool.py apply <books dir> <translations json files...> --out <resourcepack dir>"""
 import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import icons
 TEXTKEYS = {'name', 'title', 'text', 'description', 'subtitle', 'landing_text', 'header'}
 def is_text(v):
     return isinstance(v, str) and re.search(r'[A-Za-z]', v) and not re.fullmatch(r'[a-z0-9_.:/#-]+', v)
@@ -44,7 +46,7 @@ def apply(root, trfiles, outdir):
         lst = []; walk(d, [], lst); hit = 0
         for path, v in lst:
             u = ra + '|' + json.dumps(path)
-            if u in tr and tr[u] != v: setp(d, path, tr[u]); n += 1; hit += 1
+            if u in tr and tr[u] != v: setp(d, path, icons.repair(v, tr[u])); n += 1; hit += 1
         if not hit: continue  # nothing translated: Patchouli falls back to en_us
         dst = os.path.join(outdir, ra.replace('/en_us/', '/ja_jp/', 1))
         os.makedirs(os.path.dirname(dst), exist_ok=True)

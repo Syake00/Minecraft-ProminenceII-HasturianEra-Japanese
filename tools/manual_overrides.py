@@ -48,7 +48,7 @@ MANUAL['simplyswords'] = {
  'item.simplyswords.empty_runic_slot': '◇§7  ルーンソケット',
  'item.simplyswords.empty_nether_slot': '◇§7  ネザーソケット',
  'item.simplyswords.filled_runic_slot': '[ ルーン融合の宝石 ]',
- **{f'item.simplyswords.{k}sworditem.tooltip1': f'固有スキル：{v}' for k, v in _UNIQUE.items()},
+ **{f'item.simplyswords.{k}sworditem.tooltip1': f'ユニーク効果：{v}' for k, v in _UNIQUE.items()},
  **{f'item.simplyswords.{k}sworditem.tooltip1': f'ルーンの力：{v}' for k, v in _RUNIC.items()},
 }
 

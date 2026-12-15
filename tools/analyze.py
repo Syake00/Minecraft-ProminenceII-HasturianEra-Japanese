@@ -34,6 +34,10 @@ for p in rp:
     elif p=='prominent:magic_resistance_name': order.append(('Prominent-GLOBAL-MC1.20.1-4.1.12.jar','resourcepacks/magic_resistance_name'))
     elif p.endswith('.zip'):
         order.append(('paxi-resourcepacks__'+p,''))
+# Paxi loads every pack in config/paxi/resourcepacks regardless of options.txt: append the ones not listed
+for f in sorted(os.listdir(f'{W}/ws/overrides/config/paxi/resourcepacks')):
+    key=('paxi-resourcepacks__'+f,'')
+    if key not in order: order.append(key)
 packset={o for o in order}
 modlevel=[r for r in recs if not r['prefix'] and (r['origin'].split('/')[0],'') not in packset and not r['origin'].startswith('paxi-')]
 packlevel=collections.defaultdict(list)

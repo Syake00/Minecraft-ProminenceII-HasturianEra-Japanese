@@ -1489,7 +1489,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &6堕ちた大魔導師、グマス"
+			title: "&f &6堕ちた大魔導師、グマス"
 			x: 2.25d
 			y: 2.25d
 		}
@@ -1733,7 +1733,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &2不浄の妖術師、アマグル"
+			title: "&f &2不浄の妖術師、アマグル"
 			x: 13.5d
 			y: 0.0d
 		}
@@ -1937,7 +1937,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "&f &e獣、アラクネ"
+			title: "&f &e獣、アラクネ"
 			x: 7.5d
 			y: 5.25d
 		}
